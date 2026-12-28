@@ -5,13 +5,19 @@ __pycache__/
 .pytest_cache/
 .mypy_cache/
 .ruff_cache/
+.tox/
+.coverage
+htmlcov/
 *.egg-info/
 dist/
 build/
 
 # Virtual environments
 .venv/
+.venv_*/
 venv/
+env/
+ENV/
 *_env/
 conda-meta/
 
@@ -19,6 +25,8 @@ conda-meta/
 .env
 .env.*
 !.env.example
+*.pem
+*.key
 .idea/
 .vscode/
 
@@ -28,7 +36,10 @@ Thumbs.db
 System Volume Information/
 
 # Temporary, scratch & memory-mapped files
+*.log
 *.tmp
+*.bak
+*.swp
 *.memmap
 *.mmap
 *.part

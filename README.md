@@ -330,7 +330,7 @@ See [`LICENSE`](LICENSE) (initial commit MIT License — pending final team sign
 | Member 1 | Anirban Ray | [Contribution] | https://github.com/AnirbanRay20 | https://www.linkedin.com/in/anirban-ray-0336bb242/ |
 | Member 2 | Anusmita Ray Chaudhuri | [Contribution] | [GitHub URL] | [LinkedIn URL] |
 | Member 3 | Ankan Ghosh | [Contribution] | [GitHub URL] | [LinkedIn URL] |
-| Member 4 | Abir Pramanick | [Contribution] | [GitHub URL] | [LinkedIn URL] |
+| Member 4 | Abir Pramanick | [Contribution] | https://github.com/Abir-2005 | https://www.linkedin.com/in/abir-pramanick-bb663a31b/ |
 
 ### Project Supervisor
 
@@ -347,3 +347,15 @@ See [`LICENSE`](LICENSE) (initial commit MIT License — pending final team sign
 **Corresponding Author:** Dr. Amrita Namtirtha
 
 **Email:** amrita.namtirth@jiscollege.ac.in
+
+---
+
+## Local Development Environment and Git Safety
+
+- **Virtual environments:** Local Python virtual environments (such as `.venv/`, `.venv_cola/`, other `.venv_*/` folders, `venv/`, `env/`, `ENV/`, `*_env/`, and `conda-meta/`) are strictly local and must not be committed or pushed to the repository.
+- **Python caches & temporary files:** Bytecode caches (`__pycache__/`, `*.py[cod]` covering `.pyc`/`.pyo`/`.pyd`), tooling/test caches (`.pytest_cache/`, `.mypy_cache/`, `.ruff_cache/`, `.tox/`, `.coverage`, `htmlcov/`), and temporary/log files (`*.log`, `*.tmp`, `*.bak`, `*.swp`, `*.memmap`, `*.mmap`, `*.part`, `.DS_Store`, `Thumbs.db`) are excluded from Git via `.gitignore`.
+- **Secrets & personal editor config:** Personal `.env` files (`.env`, `.env.*`, excluding `!.env.example`), key/certificate files (`*.pem`, `*.key`), and local IDE settings (`.idea/`, `.vscode/`) must not be committed.
+- **Datasets & local generated artifacts:** Follow the repository's existing data-management rules—raw archives under `datasets/raw/`, processed tensors under `datasets/processed/`, cloned upstream baselines and extracted archives under `local_archive/`, `recovery/`, `checkpoints/`, bulky binary arrays, and `results/runs/` are ignored by default (only `.gitkeep` placeholders remain tracked).
+- **Preserve original project files:** Existing source code, configurations, documentation, historical logs, and tracked research results under `results/`, `configs/`, `src/`, `baselines/`, `docs/`, and `tests/` must be preserved intact.
+- **Already-tracked files:** `.gitignore` only prevents *untracked* files from being staged; it does not untrack or delete files that are already tracked by Git.
+- **No unauthorized commits or pushes:** Local setup edits (including environment files, downloaded datasets, and personal repository tweaks) must not be committed or pushed to the upstream repository without authorization.
