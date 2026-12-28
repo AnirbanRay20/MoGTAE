@@ -327,16 +327,16 @@ See [`LICENSE`](LICENSE) (initial commit MIT License — pending final team sign
 
 | Member | Name | Role and Contribution | GitHub | LinkedIn |
 |---|---|---|---|---|
-| Member 1 | [Name] | [Contribution] | [GitHub URL] | [LinkedIn URL] |
+| Member 1 | Anirban Ray | [Contribution] | https://github.com/AnirbanRay20 | https://www.linkedin.com/in/anirban-ray-0336bb242/ |
 | Member 2 | [Name] | [Contribution] | [GitHub URL] | [LinkedIn URL] |
 | Member 3 | [Name] | [Contribution] | [GitHub URL] | [LinkedIn URL] |
 | Member 4 | [Name] | [Contribution] | [GitHub URL] | [LinkedIn URL] |
 
 ### Project Supervisor
 
-**Name:** [Supervisor Name]
+**Name:** Dr. Amrita Namtirtha
 
-**Designation:** [Designation]
+**Designation:** Associate Professor
 
 **Department:** Computer Science and Engineering
 
@@ -344,6 +344,6 @@ See [`LICENSE`](LICENSE) (initial commit MIT License — pending final team sign
 
 ### Contact
 
-**Corresponding Author:** [Name]
+**Corresponding Author:** Dr. Amrita Namtirtha
 
-**Email:** [Email Address]
+**Email:** amrita.namtirth@jiscollege.ac.in
