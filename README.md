@@ -328,9 +328,9 @@ See [`LICENSE`](LICENSE) (initial commit MIT License — pending final team sign
 | Member | Name | Role and Contribution | GitHub | LinkedIn |
 |---|---|---|---|---|
 | Member 1 | Anirban Ray | [Contribution] | https://github.com/AnirbanRay20 | https://www.linkedin.com/in/anirban-ray-0336bb242/ |
-| Member 2 | [Name] | [Contribution] | [GitHub URL] | [LinkedIn URL] |
-| Member 3 | [Name] | [Contribution] | [GitHub URL] | [LinkedIn URL] |
-| Member 4 | [Name] | [Contribution] | [GitHub URL] | [LinkedIn URL] |
+| Member 2 | Anusmita Ray Chaudhuri | [Contribution] | [GitHub URL] | [LinkedIn URL] |
+| Member 3 | Ankan Ghosh | [Contribution] | [GitHub URL] | [LinkedIn URL] |
+| Member 4 | Abir Pramanick | [Contribution] | [GitHub URL] | [LinkedIn URL] |
 
 ### Project Supervisor
 
