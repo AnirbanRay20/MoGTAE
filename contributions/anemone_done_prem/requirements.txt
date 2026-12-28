@@ -1,0 +1,9 @@
+# Runtime dependencies imported by scripts/ in this independent contribution.
+# Exact versions tested during the original Model Run experiments were not locked separately;
+# all scripts use standard PyTorch + scientific Python (no DGL required for the 6 CSV-producing scripts).
+torch
+numpy
+pandas
+scipy
+scikit-learn
+networkx

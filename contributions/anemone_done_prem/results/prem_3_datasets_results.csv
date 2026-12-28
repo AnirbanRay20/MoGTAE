@@ -1,0 +1,4 @@
+Dataset,Model,AUROC,AUPRC,AP,Best F1,Time
+Disney,PREM,56.92%,5.26%,6.70%,12.90%,5.13s
+Books,PREM,56.57%,2.57%,2.79%,9.02%,0.32s
+Reddit,PREM,57.50%,3.97%,4.00%,7.64%,1.28s

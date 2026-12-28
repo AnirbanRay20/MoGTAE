@@ -1,0 +1,5 @@
+Dataset,Model,AUROC,AUPRC,AP,Best F1,Time
+BlogCatalog,ANEMONE-Enhanced,81.73%,50.03%,50.05%,59.01%,15.02s
+Epinions,ANEMONE-Enhanced,83.67%,48.42%,48.42%,54.34%,19.77s
+WikiTalk,ANEMONE-Enhanced,88.22%,49.62%,49.62%,55.79%,1354.78s
+Email,ANEMONE-Enhanced,86.29%,50.08%,50.12%,59.18%,6.48s

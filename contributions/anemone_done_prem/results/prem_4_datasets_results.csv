@@ -1,0 +1,5 @@
+Dataset,Model,AUROC,AUPRC,AP,Best F1,Time
+BlogCatalog,PREM-Enhanced,82.64%,45.50%,45.52%,58.30%,15.66s
+Epinions,PREM-Enhanced,87.83%,43.99%,44.00%,49.71%,12.77s
+WikiTalk,PREM-Enhanced,91.19%,43.01%,43.01%,48.88%,795.40s
+Email,PREM-Enhanced,80.42%,45.72%,45.77%,58.74%,4.38s

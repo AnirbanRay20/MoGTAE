@@ -350,6 +350,43 @@ See [`LICENSE`](LICENSE) (initial commit MIT License — pending final team sign
 
 ---
 
+## Additional Model Contribution — Independent Experimental Results
+
+> **Independent Contribution Notice:** These results are contributed independently from `Model Run/` and preserved under [`contributions/anemone_done_prem/`](contributions/anemone_done_prem/README.md). Because their feature construction, anomaly injection, dataset files, and single-seed (`seed=42`, `n=1`) execution differ from the official Track 1 / Track 2 benchmark protocol, they are **not** part of the authoritative `MASTER_RESULTS` baseline comparison above and do not modify existing baseline, `ANIMATE`, or pending `MoGTAE-v2` records. Any future inclusion in the consolidated benchmark is subject to review by the benchmark-consolidation collaborator.
+
+**Models Evaluated:** `ANEMONE-Enhanced` / `ANEMONE`, `DONE`, and `PREM-Enhanced` / `PREM` (PyTorch implementations; full details, scripts, and upstream `GRAND-Lab/ANEMONE` provenance at commit `f5558a424ead7a5d7d283433123845821eb93ff5` are documented in [`contributions/anemone_done_prem/README.md`](contributions/anemone_done_prem/README.md)).
+
+**Methodology Summary:**
+- **4 Large Real-World Graphs (`BlogCatalog`, `Epinions`, `WikiTalk`, `Email`):** Raw edge lists with 16 in-memory features (`log1p(degree)` + 15D Gaussian), ~5% random synthetic anomalies (`seed=42`, half `N(0, 4.0)` feature noise + half `k=15` random cross-edges among anomaly nodes), `n=1`; `WikiTalk` routed to CPU mini-batching with reduced epochs (`18` / `15`).
+- **3 Organic Real-World Attributed Graphs (`Disney`, `Books`, `Reddit`):** Loaded from `.pt` files (`Disney.pt`, `Books.pt`, `Reddit.pt`), single seed (`seed=42`, `n=1`).
+- **Metrics:** `AUROC`, `AUPRC`, `AP`, oracle post-hoc `Best F1`, and wall-clock `Time` (copied verbatim from the source CSVs).
+
+| Suite | Dataset | Model | AUROC | AUPRC | AP | Best F1 | Time | Source CSV |
+|---|---|---|---:|---:|---:|---:|---:|---|
+| 4 Real-World (custom inj., n=1) | BlogCatalog | ANEMONE-Enhanced | 81.73% | 50.03% | 50.05% | 59.01% | 15.02s | [`anemone_4_datasets_results.csv`](contributions/anemone_done_prem/results/anemone_4_datasets_results.csv) |
+| 4 Real-World (custom inj., n=1) | Epinions | ANEMONE-Enhanced | 83.67% | 48.42% | 48.42% | 54.34% | 19.77s | [`anemone_4_datasets_results.csv`](contributions/anemone_done_prem/results/anemone_4_datasets_results.csv) |
+| 4 Real-World (custom inj., n=1) | WikiTalk | ANEMONE-Enhanced | 88.22% | 49.62% | 49.62% | 55.79% | 1354.78s | [`anemone_4_datasets_results.csv`](contributions/anemone_done_prem/results/anemone_4_datasets_results.csv) |
+| 4 Real-World (custom inj., n=1) | Email | ANEMONE-Enhanced | 86.29% | 50.08% | 50.12% | 59.18% | 6.48s | [`anemone_4_datasets_results.csv`](contributions/anemone_done_prem/results/anemone_4_datasets_results.csv) |
+| 4 Real-World (custom inj., n=1) | BlogCatalog | DONE | 82.24% | 54.16% | 54.17% | 62.96% | 5.38s | [`done_4_datasets_results.csv`](contributions/anemone_done_prem/results/done_4_datasets_results.csv) |
+| 4 Real-World (custom inj., n=1) | Epinions | DONE | 82.11% | 44.85% | 44.86% | 58.48% | 3.18s | [`done_4_datasets_results.csv`](contributions/anemone_done_prem/results/done_4_datasets_results.csv) |
+| 4 Real-World (custom inj., n=1) | WikiTalk | DONE | 97.78% | 65.87% | 65.87% | 62.63% | 70.72s | [`done_4_datasets_results.csv`](contributions/anemone_done_prem/results/done_4_datasets_results.csv) |
+| 4 Real-World (custom inj., n=1) | Email | DONE | 74.53% | 44.63% | 44.67% | 57.36% | 1.43s | [`done_4_datasets_results.csv`](contributions/anemone_done_prem/results/done_4_datasets_results.csv) |
+| 4 Real-World (custom inj., n=1) | BlogCatalog | PREM-Enhanced | 82.64% | 45.50% | 45.52% | 58.30% | 15.66s | [`prem_4_datasets_results.csv`](contributions/anemone_done_prem/results/prem_4_datasets_results.csv) |
+| 4 Real-World (custom inj., n=1) | Epinions | PREM-Enhanced | 87.83% | 43.99% | 44.00% | 49.71% | 12.77s | [`prem_4_datasets_results.csv`](contributions/anemone_done_prem/results/prem_4_datasets_results.csv) |
+| 4 Real-World (custom inj., n=1) | WikiTalk | PREM-Enhanced | 91.19% | 43.01% | 43.01% | 48.88% | 795.40s | [`prem_4_datasets_results.csv`](contributions/anemone_done_prem/results/prem_4_datasets_results.csv) |
+| 4 Real-World (custom inj., n=1) | Email | PREM-Enhanced | 80.42% | 45.72% | 45.77% | 58.74% | 4.38s | [`prem_4_datasets_results.csv`](contributions/anemone_done_prem/results/prem_4_datasets_results.csv) |
+| 3 Organic (`.pt`, n=1) | Disney | ANEMONE | 43.93% | 4.12% | 5.25% | 10.64% | 5.59s | [`exact_anemone_results.csv`](contributions/anemone_done_prem/results/exact_anemone_results.csv) |
+| 3 Organic (`.pt`, n=1) | Books | ANEMONE | 53.67% | 2.63% | 3.23% | 6.25% | 1.69s | [`exact_anemone_results.csv`](contributions/anemone_done_prem/results/exact_anemone_results.csv) |
+| 3 Organic (`.pt`, n=1) | Reddit | ANEMONE | 49.63% | 3.30% | 3.33% | 6.74% | 8.28s | [`exact_anemone_results.csv`](contributions/anemone_done_prem/results/exact_anemone_results.csv) |
+| 3 Organic (`.pt`, n=1) | Disney | DONE | 58.33% | 5.62% | 7.07% | 14.29% | 5.26s | [`done_3_datasets_results.csv`](contributions/anemone_done_prem/results/done_3_datasets_results.csv) |
+| 3 Organic (`.pt`, n=1) | Books | DONE | 53.72% | 2.23% | 2.40% | 6.28% | 1.51s | [`done_3_datasets_results.csv`](contributions/anemone_done_prem/results/done_3_datasets_results.csv) |
+| 3 Organic (`.pt`, n=1) | Reddit | DONE | 54.59% | 3.66% | 3.70% | 7.27% | 1.42s | [`done_3_datasets_results.csv`](contributions/anemone_done_prem/results/done_3_datasets_results.csv) |
+| 3 Organic (`.pt`, n=1) | Disney | PREM | 56.92% | 5.26% | 6.70% | 12.90% | 5.13s | [`prem_3_datasets_results.csv`](contributions/anemone_done_prem/results/prem_3_datasets_results.csv) |
+| 3 Organic (`.pt`, n=1) | Books | PREM | 56.57% | 2.57% | 2.79% | 9.02% | 0.32s | [`prem_3_datasets_results.csv`](contributions/anemone_done_prem/results/prem_3_datasets_results.csv) |
+| 3 Organic (`.pt`, n=1) | Reddit | PREM | 57.50% | 3.97% | 4.00% | 7.64% | 1.28s | [`prem_3_datasets_results.csv`](contributions/anemone_done_prem/results/prem_3_datasets_results.csv) |
+
+---
+
 ## Local Development Environment and Git Safety
 
 - **Virtual environments:** Local Python virtual environments (such as `.venv/`, `.venv_cola/`, other `.venv_*/` folders, `venv/`, `env/`, `ENV/`, `*_env/`, and `conda-meta/`) are strictly local and must not be committed or pushed to the repository.

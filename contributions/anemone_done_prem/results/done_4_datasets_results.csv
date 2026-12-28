@@ -1,0 +1,5 @@
+Dataset,Model,AUROC,AUPRC,AP,Best F1,Time
+BlogCatalog,DONE,82.24%,54.16%,54.17%,62.96%,5.38s
+Epinions,DONE,82.11%,44.85%,44.86%,58.48%,3.18s
+WikiTalk,DONE,97.78%,65.87%,65.87%,62.63%,70.72s
+Email,DONE,74.53%,44.63%,44.67%,57.36%,1.43s

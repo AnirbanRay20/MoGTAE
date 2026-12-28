@@ -1,0 +1,4 @@
+Dataset,Model,AUROC,AUPRC,AP,Best F1,Time
+Disney,ANEMONE,43.93%,4.12%,5.25%,10.64%,5.59s
+Books,ANEMONE,53.67%,2.63%,3.23%,6.25%,1.69s
+Reddit,ANEMONE,49.63%,3.30%,3.33%,6.74%,8.28s
