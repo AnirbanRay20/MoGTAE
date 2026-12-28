@@ -1,0 +1,51 @@
+{
+  "dataset": "Wiki-Talk",
+  "graph_device": "cuda:0",
+  "sample_chunk": 262144,
+  "total_vram_mib": 6140.5,
+  "headroom_limit_mib": 5219.43,
+  "candidates": [
+    {
+      "batch_size": 2048,
+      "status": "OK",
+      "train_nodes_per_sec": 186204.2,
+      "sample_nodes_per_sec": 2029679.0,
+      "nodes_per_sec": 170557.1,
+      "est_epoch_sec": 14.0386,
+      "peak_alloc_mib": 342.11,
+      "peak_reserved_mib": 380.0
+    },
+    {
+      "batch_size": 4096,
+      "status": "OK",
+      "train_nodes_per_sec": 448184.9,
+      "sample_nodes_per_sec": 2029679.0,
+      "nodes_per_sec": 367119.2,
+      "est_epoch_sec": 6.5221,
+      "peak_alloc_mib": 382.11,
+      "peak_reserved_mib": 416.0
+    },
+    {
+      "batch_size": 8192,
+      "status": "OK",
+      "train_nodes_per_sec": 741828.5,
+      "sample_nodes_per_sec": 2029679.0,
+      "nodes_per_sec": 543268.8,
+      "est_epoch_sec": 4.4074,
+      "peak_alloc_mib": 462.35,
+      "peak_reserved_mib": 498.0
+    },
+    {
+      "batch_size": 16384,
+      "status": "OK",
+      "train_nodes_per_sec": 923676.1,
+      "sample_nodes_per_sec": 2029679.0,
+      "nodes_per_sec": 634791.9,
+      "est_epoch_sec": 3.7719,
+      "peak_alloc_mib": 623.66,
+      "peak_reserved_mib": 672.0
+    }
+  ],
+  "selected_batch_size": 16384,
+  "selected_nodes_per_sec": 634791.9
+}

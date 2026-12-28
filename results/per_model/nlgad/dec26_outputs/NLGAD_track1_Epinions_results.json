@@ -1,0 +1,53 @@
+[
+  {
+    "model": "NLGAD",
+    "track": "track1",
+    "dataset": "Epinions",
+    "seed": 1,
+    "epochs_completed": 12,
+    "select_epoch": 5,
+    "selected_normal_nodes": 105462,
+    "best_epoch": 11,
+    "final_loss": 0.4032380585626975,
+    "best_loss": 0.4032380585626975,
+    "auc_test_rounds": 4,
+    "elapsed_sec": 434.265,
+    "peak_rss_mb": 676.93,
+    "hyperparameters": {
+      "embedding_dim": 64,
+      "lr": 0.001,
+      "weight_decay": 0.0,
+      "num_epoch": 12,
+      "select_epoch": 5,
+      "batch_size": 1024,
+      "subgraph_size": 4,
+      "readout": "avg",
+      "auc_test_rounds": 4,
+      "negsamp_ratio_patch": 6,
+      "negsamp_ratio_context": 1,
+      "alpha": 0.6,
+      "normality_keep_ratio": 0.8,
+      "sparse_subgraph_slicing": true
+    },
+    "metrics": {
+      "n_nodes": 131828,
+      "n_anomalies": 6600,
+      "anomaly_rate": 0.050065,
+      "non_finite_scores": 0,
+      "auroc": 0.9246622294268587,
+      "auprc": 0.468976187674842,
+      "ap": 0.46907436577081013,
+      "best_f1": 0.5169449289808123,
+      "best_f1_precision": 0.4389547185780787,
+      "best_f1_recall": 0.6286363636363637,
+      "best_f1_threshold": 0.06576603651046753,
+      "op5_alert_count": 6591,
+      "op5_precision": 0.5046275223790017,
+      "op5_recall": 0.5039393939393939,
+      "op5_f1": 0.5042832234099007,
+      "recall_at_k": 0.5045454545454545,
+      "str_auroc": 0.8737567583434243,
+      "attr_auroc": 0.9537610069165451
+    }
+  }
+]

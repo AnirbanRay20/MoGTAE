@@ -1,0 +1,81 @@
+{
+  "dataset": "BlogCatalog",
+  "graph_device": "cuda:0",
+  "sample_chunk": 88784,
+  "total_vram_mib": 6140.5,
+  "headroom_limit_mib": 5219.43,
+  "candidates": [
+    {
+      "batch_size": 64,
+      "status": "OK",
+      "train_nodes_per_sec": 9287.9,
+      "sample_nodes_per_sec": 1262300.0,
+      "nodes_per_sec": 9220.1,
+      "est_epoch_sec": 9.6294,
+      "peak_alloc_mib": 45.33,
+      "peak_reserved_mib": 64.0
+    },
+    {
+      "batch_size": 128,
+      "status": "OK",
+      "train_nodes_per_sec": 21729.8,
+      "sample_nodes_per_sec": 1262300.0,
+      "nodes_per_sec": 21362.1,
+      "est_epoch_sec": 4.1561,
+      "peak_alloc_mib": 46.67,
+      "peak_reserved_mib": 64.0
+    },
+    {
+      "batch_size": 256,
+      "status": "OK",
+      "train_nodes_per_sec": 34314.7,
+      "sample_nodes_per_sec": 1262300.0,
+      "nodes_per_sec": 33406.6,
+      "est_epoch_sec": 2.6577,
+      "peak_alloc_mib": 49.22,
+      "peak_reserved_mib": 66.0
+    },
+    {
+      "batch_size": 300,
+      "status": "OK",
+      "train_nodes_per_sec": 33038.1,
+      "sample_nodes_per_sec": 1262300.0,
+      "nodes_per_sec": 32195.5,
+      "est_epoch_sec": 2.7577,
+      "peak_alloc_mib": 50.09,
+      "peak_reserved_mib": 66.0
+    },
+    {
+      "batch_size": 512,
+      "status": "OK",
+      "train_nodes_per_sec": 48956.2,
+      "sample_nodes_per_sec": 1262300.0,
+      "nodes_per_sec": 47128.4,
+      "est_epoch_sec": 1.8839,
+      "peak_alloc_mib": 54.39,
+      "peak_reserved_mib": 68.0
+    },
+    {
+      "batch_size": 1024,
+      "status": "OK",
+      "train_nodes_per_sec": 165452.9,
+      "sample_nodes_per_sec": 1262300.0,
+      "nodes_per_sec": 146279.7,
+      "est_epoch_sec": 0.6069,
+      "peak_alloc_mib": 64.33,
+      "peak_reserved_mib": 84.0
+    },
+    {
+      "batch_size": 2048,
+      "status": "OK",
+      "train_nodes_per_sec": 301370.3,
+      "sample_nodes_per_sec": 1262300.0,
+      "nodes_per_sec": 243286.4,
+      "est_epoch_sec": 0.3649,
+      "peak_alloc_mib": 84.47,
+      "peak_reserved_mib": 100.0
+    }
+  ],
+  "selected_batch_size": 2048,
+  "selected_nodes_per_sec": 243286.4
+}

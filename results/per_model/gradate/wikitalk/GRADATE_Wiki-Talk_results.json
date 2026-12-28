@@ -1,0 +1,53 @@
+[
+  {
+    "model": "GRADATE",
+    "track": "track1",
+    "dataset": "Wiki-Talk",
+    "seed": 1,
+    "epochs_completed": 3,
+    "best_epoch": 2,
+    "auc_test_rounds": 1,
+    "train_sec": 1264.762,
+    "inference_sec": 151.337,
+    "elapsed_sec": 1424.364,
+    "peak_rss_mb": 710.08,
+    "final_loss": 0.6737667783375544,
+    "best_loss": 0.6737667783375544,
+    "hyperparameters": {
+      "embedding_dim": 64,
+      "lr": 0.001,
+      "weight_decay": 0.0,
+      "num_epoch": 3,
+      "batch_size": 2048,
+      "subgraph_size": 4,
+      "readout": "avg",
+      "auc_test_rounds": 1,
+      "negsamp_ratio_patch": 6,
+      "negsamp_ratio_context": 1,
+      "alpha": 0.1,
+      "beta": 0.1,
+      "edge_aug_ratio": 0.2,
+      "pure_csr_no_dicts": true
+    },
+    "metrics": {
+      "n_nodes": 2394385,
+      "n_anomalies": 119730,
+      "anomaly_rate": 0.050004,
+      "non_finite_scores": 0,
+      "auroc": 0.8810671585075809,
+      "auprc": 0.46730426676256015,
+      "ap": 0.46731308721486176,
+      "best_f1": 0.5423887587822013,
+      "best_f1_precision": 0.5481130868619675,
+      "best_f1_recall": 0.5367827612127286,
+      "best_f1_threshold": -0.08865343779325485,
+      "op5_alert_count": 119719,
+      "op5_precision": 0.5421779333272079,
+      "op5_recall": 0.542128121606949,
+      "op5_f1": 0.5421530263229329,
+      "recall_at_k": 0.5421448258581809,
+      "str_auroc": 0.7845576126256263,
+      "attr_auroc": 0.9580329990933241
+    }
+  }
+]

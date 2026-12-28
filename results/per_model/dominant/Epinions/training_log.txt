@@ -1,0 +1,51 @@
+[2026-12-27 10:26:20] ========================================================================
+[2026-12-27 10:26:20] ORIGINAL DOMINANT (GCN_AnomalyDetection_pytorch) — Epinions
+[2026-12-27 10:26:20] Mode=lowmem | seeds=[1, 2, 3, 4, 5] | epochs=100 | hid=64 | lr=0.005 | dropout=0.3 | alpha=0.8
+[2026-12-27 10:26:20] System: Python=3.10.11 | PyTorch=2.1.2+cpu | threads=12 | RAM avail=2.33 GB | RSS=256.9 MB
+[2026-12-27 10:26:20] Raw archive stats: nodes=131,828, raw_edges=841,372, undir_clean=711,210, self_loops=573, signed=True
+[2026-12-27 10:26:20] Signed edge counts preserved in 5 node features: {'-1': 123705, '1': 717667}
+[2026-12-27 10:26:20] Loaded D:\JIS Group Note\7th SEM\Major Project 1\my working\Experimental_Results\processed_datasets\track1_adapted\Epinions_injected.npz: N=131,828, F=19, anomalies=6,600 (5.007%), neg_feature_entries=1,688,791 (67.4%)
+[2026-12-27 10:26:20] Built sparse graphs in 0.45s: {'num_nodes': 131828, 'input_edge_pairs': 734307, 'self_loops_removed': 0, 'unique_undirected_edges': 734307, 'bidirectional_directed_edges': 1468614, 'isolated_nodes': 243, 'deg_min': 0.0, 'deg_mean': 11.140379905700684, 'deg_max': 3558.0, 'adj_label_nnz': 1600442, 'adj_norm_nnz': 1600442} | RSS=298.3 MB | avail=2.30 GB
+[2026-12-27 10:26:20] Sparse tensors ready (lowmem) | RSS=298.7 MB | avail=2.31 GB
+[2026-12-27 10:26:20] --- Starting Epinions seed=1 (1/5) | avail=2.31 GB ---
+[2026-12-27 10:26:23]   seed=1 epoch=001/100 loss=22.68796 struct=97.57322 attr=3.96664 elapsed=2.2s RSS=556.2MB peak=556.2MB
+[2026-12-27 10:27:04]   seed=1 epoch=020/100 loss=3.44086 struct=2.44987 attr=3.68860 elapsed=42.8s RSS=524.6MB peak=556.2MB
+[2026-12-27 10:27:46]   seed=1 epoch=040/100 loss=3.36212 struct=2.44987 attr=3.59018 elapsed=85.2s RSS=532.4MB peak=556.2MB
+[2026-12-27 10:28:28]   seed=1 epoch=060/100 loss=3.31209 struct=2.44987 attr=3.52764 elapsed=127.4s RSS=532.4MB peak=556.2MB
+[2026-12-27 10:29:10]   seed=1 epoch=080/100 loss=3.27706 struct=2.44987 attr=3.48385 elapsed=168.9s RSS=532.4MB peak=556.2MB
+[2026-12-27 10:29:52]   seed=1 epoch=100/100 loss=3.24086 struct=2.44987 attr=3.43861 elapsed=210.7s RSS=532.4MB peak=556.2MB
+[2026-12-27 10:29:53]   DONE seed=1 | AUROC=0.85946 AUPRC=0.33568 AP=0.33588 BestF1=0.42920 Op5F1=0.42529 StrAUC=0.72133 AttrAUC=0.97914 non_finite=0 time=211.4s peak_RSS=556.2MB
+[2026-12-27 10:29:53]   Saved anomaly_scores.csv (131,828 rows) from seed=1
+[2026-12-27 10:29:53] --- Starting Epinions seed=2 (2/5) | avail=2.77 GB ---
+[2026-12-27 10:29:55]   seed=2 epoch=001/100 loss=16.03637 struct=64.38149 attr=3.95009 elapsed=2.2s RSS=538.9MB peak=538.9MB
+[2026-12-27 10:30:35]   seed=2 epoch=020/100 loss=3.38156 struct=2.44987 attr=3.61449 elapsed=42.3s RSS=530.5MB peak=538.9MB
+[2026-12-27 10:31:12]   seed=2 epoch=040/100 loss=3.30924 struct=2.44987 attr=3.52408 elapsed=79.3s RSS=462.2MB peak=538.9MB
+[2026-12-27 10:31:57]   seed=2 epoch=060/100 loss=3.26477 struct=2.44987 attr=3.46849 elapsed=124.0s RSS=457.5MB peak=538.9MB
+[2026-12-27 10:32:43]   seed=2 epoch=080/100 loss=3.23936 struct=2.44987 attr=3.43674 elapsed=170.3s RSS=338.7MB peak=538.9MB
+[2026-12-27 10:33:29]   seed=2 epoch=100/100 loss=3.17820 struct=2.44987 attr=3.36029 elapsed=215.9s RSS=336.8MB peak=538.9MB
+[2026-12-27 10:33:30]   DONE seed=2 | AUROC=0.85877 AUPRC=0.37410 AP=0.37430 BestF1=0.47381 Op5F1=0.46880 StrAUC=0.71585 AttrAUC=0.98326 non_finite=0 time=216.7s peak_RSS=538.9MB
+[2026-12-27 10:33:30] --- Starting Epinions seed=3 (3/5) | avail=2.61 GB ---
+[2026-12-27 10:33:32]   seed=3 epoch=001/100 loss=20.48420 struct=86.66187 attr=3.93979 elapsed=2.2s RSS=362.9MB peak=362.9MB
+[2026-12-27 10:34:13]   seed=3 epoch=020/100 loss=3.46282 struct=2.44987 attr=3.71605 elapsed=43.5s RSS=457.8MB peak=457.8MB
+[2026-12-27 10:34:57]   seed=3 epoch=040/100 loss=3.40308 struct=2.44987 attr=3.64138 elapsed=87.2s RSS=457.8MB peak=457.8MB
+[2026-12-27 10:35:40]   seed=3 epoch=060/100 loss=3.38755 struct=2.44987 attr=3.62197 elapsed=130.5s RSS=457.8MB peak=457.8MB
+[2026-12-27 10:36:23]   seed=3 epoch=080/100 loss=3.35901 struct=2.44987 attr=3.58629 elapsed=173.1s RSS=457.8MB peak=457.8MB
+[2026-12-27 10:37:06]   seed=3 epoch=100/100 loss=3.30182 struct=2.44987 attr=3.51481 elapsed=216.4s RSS=457.8MB peak=457.8MB
+[2026-12-27 10:37:07]   DONE seed=3 | AUROC=0.84785 AUPRC=0.34543 AP=0.34563 BestF1=0.44028 Op5F1=0.43515 StrAUC=0.69845 AttrAUC=0.97939 non_finite=0 time=217.2s peak_RSS=457.8MB
+[2026-12-27 10:37:07] --- Starting Epinions seed=4 (4/5) | avail=2.80 GB ---
+[2026-12-27 10:37:10]   seed=4 epoch=001/100 loss=18.34905 struct=75.96027 attr=3.94624 elapsed=2.2s RSS=458.3MB peak=458.3MB
+[2026-12-27 10:37:49]   seed=4 epoch=020/100 loss=3.41414 struct=2.44987 attr=3.65520 elapsed=41.1s RSS=366.1MB peak=458.3MB
+[2026-12-27 10:38:18]   seed=4 epoch=040/100 loss=3.34763 struct=2.44987 attr=3.57207 elapsed=70.3s RSS=366.1MB peak=460.9MB
+[2026-12-27 10:38:47]   seed=4 epoch=060/100 loss=3.30373 struct=2.44987 attr=3.51720 elapsed=99.2s RSS=366.1MB peak=460.9MB
+[2026-12-27 10:39:29]   seed=4 epoch=080/100 loss=3.27703 struct=2.44987 attr=3.48382 elapsed=141.5s RSS=455.4MB peak=460.9MB
+[2026-12-27 10:40:13]   seed=4 epoch=100/100 loss=3.25902 struct=2.44987 attr=3.46131 elapsed=185.1s RSS=455.4MB peak=460.9MB
+[2026-12-27 10:40:14]   DONE seed=4 | AUROC=0.85669 AUPRC=0.34211 AP=0.34231 BestF1=0.43773 Op5F1=0.43348 StrAUC=0.71514 AttrAUC=0.97993 non_finite=0 time=185.9s peak_RSS=460.9MB
+[2026-12-27 10:40:14] --- Starting Epinions seed=5 (5/5) | avail=2.99 GB ---
+[2026-12-27 10:40:16]   seed=5 epoch=001/100 loss=23.27184 struct=100.66403 attr=3.92379 elapsed=2.1s RSS=455.5MB peak=455.5MB
+[2026-12-27 10:40:57]   seed=5 epoch=020/100 loss=3.46533 struct=2.44987 attr=3.71920 elapsed=43.7s RSS=455.5MB peak=455.5MB
+[2026-12-27 10:41:42]   seed=5 epoch=040/100 loss=3.41337 struct=2.44986 attr=3.65424 elapsed=88.0s RSS=455.5MB peak=455.5MB
+[2026-12-27 10:42:26]   seed=5 epoch=060/100 loss=3.36324 struct=2.44986 attr=3.59158 elapsed=132.7s RSS=454.2MB peak=455.5MB
+[2026-12-27 10:43:10]   seed=5 epoch=080/100 loss=3.33300 struct=2.44987 attr=3.55378 elapsed=176.4s RSS=454.2MB peak=455.5MB
+[2026-12-27 10:43:53]   seed=5 epoch=100/100 loss=3.31507 struct=2.44987 attr=3.53137 elapsed=219.5s RSS=454.2MB peak=455.5MB
+[2026-12-27 10:43:54]   DONE seed=5 | AUROC=0.85597 AUPRC=0.33206 AP=0.33226 BestF1=0.43167 Op5F1=0.42984 StrAUC=0.71456 AttrAUC=0.97909 non_finite=0 time=220.3s peak_RSS=455.5MB
+[2026-12-27 10:43:54] ALL REQUESTED SEEDS FINISHED for Epinions: n=5 completed.

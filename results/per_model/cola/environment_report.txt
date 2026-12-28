@@ -1,0 +1,57 @@
+=== CoLA GPU Environment Report ===
+Timestamp: 2026-12-27T16:24:23.299576
+Python: 3.10.11 (tags/v3.10.11:7d4cc5a, Apr  5 2023, 00:38:17) [MSC v.1929 64 bit (AMD64)]
+Executable: D:\CODE\my working\cola_gpu_env\Scripts\python.exe
+PyTorch: 2.1.2+cu121
+CUDA Available: True
+CUDA Version: 12.1
+DGL: Not installed (No module named 'dgl')
+
+=== nvidia-smi ===
+Sun Dec 27 16:24:23 2026       
++-----------------------------------------------------------------------------------------+
+| NVIDIA-SMI 621.24                 KMD Version: 621.24        CUDA UMD Version: 13.5     |
++-----------------------------------------+------------------------+----------------------+
+| GPU  Name                  Driver-Model | Bus-Id          Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
+|                                         |                        |               MIG M. |
+|=========================================+========================+======================|
+|   0  NVIDIA GeForce RTX 4050 ...  WDDM  |   00000000:01:00.0 Off |                  N/A |
+| N/A   41C    P0             15W /   95W |      73MiB /   6141MiB |      4%      Default |
+|                                         |                        |                  N/A |
++-----------------------------------------+------------------------+----------------------+
+
++-----------------------------------------------------------------------------------------+
+| Processes:                                                                              |
+|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |
+|        ID   ID                                                               Usage      |
+|=========================================================================================|
+|    0   N/A  N/A           11036      C   ...s\Python\Python310\python.exe      N/A      |
++-----------------------------------------------------------------------------------------+
+
+
+=== pip freeze ===
+cloudpickle==3.1.3
+colorama==0.4.6
+filelock==4.1.0
+fsspec==2026.9.0
+Jinja2==3.1.6
+joblib==1.6.0
+MarkupSafe==3.0.3
+mpmath==1.3.0
+networkx==3.4.2
+numpy==1.26.4
+pandas==2.3.3
+psutil==7.2.2
+python-dateutil==3.0.0
+pytz==2026.6
+scikit-learn==1.7.2
+scipy==1.15.3
+six==1.17.0
+sympy==1.14.0
+threadpoolctl==3.8.0
+torch==2.1.2+cu121
+tqdm==4.70.2
+typing_extensions==4.16.0
+tzdata==2026.6
+

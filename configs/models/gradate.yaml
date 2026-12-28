@@ -1,0 +1,20 @@
+display_name: GRADATE
+repo_url: https://github.com/FelixDJC/GRADATE.git
+local_dir: GRADATE
+commit: 08e5d91869ab662cdc7e638dd1c56c9d3a8a091f
+commit_date: '2023-12-01'
+license: UNKNOWN
+redistributable: false
+redistributed_in_repo: false
+reason_not_bundled: No LICENSE file in upstream repository
+paper_title: 'GRADATE: Graph Anomaly Detection via Multi-Scale Contrastive Learning'
+authors: Jingcan Duan, Siwei Wang, Pei Zhang, En Zhu, Jingtao Hu, Hu Jin, Yue Liu,
+  Zhibin Dong
+venue: AAAI 2023
+runners:
+- baselines/gradate/run_gradate.py
+- baselines/gradate/run_gradate_wikitalk.py
+environment: environments/gradate
+tracks:
+- track1
+- track2

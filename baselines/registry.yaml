@@ -1,0 +1,140 @@
+schema_version: 1
+project: MoGTAE
+upstream_local_root: local_archive/upstream_repos
+baselines:
+  gadam:
+    display_name: GADAM
+    repo_url: https://github.com/PasaLab/GADAM.git
+    local_dir: GADAM
+    commit: 5e77705f66a9bcb9aecc7cd60b066b069e722130
+    commit_date: "2024-01-17"
+    license: MIT
+    redistributable: true
+    redistributed_in_repo: false
+    reason_not_bundled: "Avoids nested .git repo and 10.28 MB data.rar; retrieved cleanly via fetch_baselines.py"
+    paper_title: "GADAM: Local-to-Global Anomaly Detection on Attributed Graphs"
+    authors: "PasaLab (JakChen797 et al.)"
+    venue: "See upstream repository README"
+    runners:
+      - baselines/gadam/run_gadam.py
+      - baselines/gadam/run_gadam_wikitalk.py
+    environment: environments/gadam
+    tracks: [track1, track2]
+
+  gradate:
+    display_name: GRADATE
+    repo_url: https://github.com/FelixDJC/GRADATE.git
+    local_dir: GRADATE
+    commit: 08e5d91869ab662cdc7e638dd1c56c9d3a8a091f
+    commit_date: "2023-12-01"
+    license: UNKNOWN
+    redistributable: false
+    redistributed_in_repo: false
+    reason_not_bundled: "No LICENSE file in upstream repository"
+    paper_title: "GRADATE: Graph Anomaly Detection via Multi-Scale Contrastive Learning"
+    authors: "Jingcan Duan, Siwei Wang, Pei Zhang, En Zhu, Jingtao Hu, Hu Jin, Yue Liu, Zhibin Dong"
+    venue: "AAAI 2023"
+    runners:
+      - baselines/gradate/run_gradate.py
+      - baselines/gradate/run_gradate_wikitalk.py
+    environment: environments/gradate
+    tracks: [track1, track2]
+
+  nlgad:
+    display_name: NLGAD
+    repo_url: https://github.com/FelixDJC/NLGAD.git
+    local_dir: NLGAD
+    commit: 1f6152461bbb161f2de4c64d86bc0d1d6bcdfce3
+    commit_date: "2023-12-01"
+    license: UNKNOWN
+    redistributable: false
+    redistributed_in_repo: false
+    reason_not_bundled: "No LICENSE file in upstream repository"
+    paper_title: "Normal-Likelihood Graph Anomaly Detection (NLGAD)"
+    authors: "Jingcan Duan et al."
+    venue: "See upstream repository README"
+    runners:
+      - baselines/nlgad/run_nlgad.py
+      - baselines/nlgad/run_nlgad_wikitalk.py
+    environment: environments/nlgad
+    tracks: [track1, track2]
+
+  vgod:
+    display_name: VGOD
+    repo_url: https://github.com/goldenNormal/vgod-github.git
+    local_dir: vgod-github
+    commit: d09884509759d068e0ee954ebc3f3499f83a64cf
+    commit_date: "2025-03-17"
+    license: Apache-2.0
+    redistributable: true
+    redistributed_in_repo: false
+    reason_not_bundled: "Avoids nested .git repo and bundled raw datasets (~28 MB); retrieved cleanly via fetch_baselines.py"
+    paper_title: "VGOD: Variance-Based Graph Outlier Detection"
+    authors: "Yulong Huang et al."
+    venue: "See upstream repository README"
+    runners:
+      - baselines/vgod/run_vgod.py
+      - baselines/vgod/run_vgod_wikitalk.py
+      - baselines/vgod/run_vgod_wikitalk_exact.py
+      - baselines/vgod/verify_equivalence.py
+    environment: environments/vgod
+    tracks: [track1, track2]
+
+  dominant:
+    display_name: DOMINANT
+    repo_url: https://github.com/kaize0409/GCN_AnomalyDetection_pytorch.git
+    local_dir: GCN_AnomalyDetection_pytorch
+    commit: 83fa93931164aee5386fdc74c12a5d5c46a5d62f
+    commit_date: "2021-09-12"
+    license: UNKNOWN
+    redistributable: false
+    redistributed_in_repo: false
+    reason_not_bundled: "No LICENSE file in upstream repository"
+    paper_title: "Deep Anomaly Detection on Attributed Networks"
+    authors: "Kaize Ding, Jundong Li, Rohit Bhanushali, Huan Liu"
+    venue: "SIAM SDM 2019"
+    runners:
+      - baselines/dominant/run_dominant_exact.py
+      - baselines/dominant/run_dominant_wikitalk_exact.py
+    environment: environments/dominant
+    tracks: [track1]
+
+  cola:
+    display_name: CoLA
+    repo_url: https://github.com/TrustAGI-Lab/CoLA.git
+    local_dir: CoLA
+    commit: c2b5273fe6368509dfc558a485764003f5f18ca3
+    commit_date: "2021-05-12"
+    license: MIT
+    redistributable: true
+    redistributed_in_repo: false
+    reason_not_bundled: "Avoids nested .git repo and bundled .mat datasets (~32 MB); retrieved cleanly via fetch_baselines.py"
+    paper_title: "Anomaly Detection on Attributed Networks via Contrastive Self-Supervised Learning"
+    authors: "Yixin Liu, Zhao Li, Shirui Pan, Chen Gong, Chuan Zhou, George Karypis"
+    venue: "IEEE TNNLS 2021"
+    runners:
+      - baselines/cola/cola_sampler.py
+      - baselines/cola/run_cola_gpu.py
+      - baselines/cola/hardware_and_env_check.py
+    environment: environments/cola
+    tracks: [track1]
+
+  animate:
+    display_name: ANIMATE
+    repo_url: https://github.com/hujingtao/ANIMATE.git
+    local_dir: ANIMATE
+    commit: 7fec407d2773bb4e2eac4dc980ef059a06160dc4
+    commit_date: "2024-07-22"
+    license: UNKNOWN
+    redistributable: false
+    redistributed_in_repo: false
+    reason_not_bundled: "No LICENSE file in upstream repository"
+    paper_title: "ANIMATE: Unsupervised Attributed Graph Anomaly Detection with Masked Graph Transformers"
+    authors: "Jingtao Hu, Yi Zhang, Chengzhang Zhu, Changsheng Hou, et al."
+    venue: "Sensors (MDPI), 2024"
+    runners:
+      - baselines/animate/animate_sampler.py
+      - baselines/animate/run_animate_gpu.py
+      - baselines/animate/hardware_check.py
+    environment: environments/animate
+    tracks: [track1]

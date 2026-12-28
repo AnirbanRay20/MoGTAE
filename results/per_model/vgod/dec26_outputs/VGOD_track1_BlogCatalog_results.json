@@ -1,0 +1,43 @@
+[
+  {
+    "model": "VGOD",
+    "track": "track1",
+    "dataset": "BlogCatalog",
+    "seed": 1,
+    "epochs": 100,
+    "str_epochs": 10,
+    "final_loss": 18.599302291870117,
+    "elapsed_sec": 1493.921,
+    "peak_rss_mb": 399.52,
+    "hyperparameters": {
+      "emb_dim": 128,
+      "lr": 0.005,
+      "weight_decay": 0.0001,
+      "epochs": 100,
+      "str_epoch": 10,
+      "alpha": 1.0,
+      "context_gnn": "GIN",
+      "self_loops_added": true
+    },
+    "metrics": {
+      "n_nodes": 88784,
+      "n_anomalies": 4440,
+      "anomaly_rate": 0.050009,
+      "non_finite_scores": 0,
+      "auroc": 0.5845953305339865,
+      "auprc": 0.21317556767276394,
+      "ap": 0.2133865695767573,
+      "best_f1": 0.33999195602627696,
+      "best_f1_precision": 0.4200066247101689,
+      "best_f1_recall": 0.2855855855855856,
+      "best_f1_threshold": 1.6091604232788086,
+      "op5_alert_count": 4439,
+      "op5_precision": 0.31561162423969363,
+      "op5_recall": 0.31554054054054054,
+      "op5_f1": 0.3155760783872058,
+      "recall_at_k": 0.31554054054054054,
+      "str_auroc": 0.8506360185100771,
+      "attr_auroc": 0.3142156186268057
+    }
+  }
+]

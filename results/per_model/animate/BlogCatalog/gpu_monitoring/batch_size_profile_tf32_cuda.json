@@ -1,0 +1,49 @@
+{
+  "dataset": "BlogCatalog",
+  "precision": "tf32",
+  "graph_device": "cuda:0",
+  "candidates": [
+    {
+      "batch_size": 128,
+      "status": "OK",
+      "nodes_per_sec": 3859.3,
+      "est_epoch_sec": 23.005,
+      "peak_alloc_mib": 144.66,
+      "peak_reserved_mib": 156.0
+    },
+    {
+      "batch_size": 256,
+      "status": "OK",
+      "nodes_per_sec": 8090.6,
+      "est_epoch_sec": 10.974,
+      "peak_alloc_mib": 225.08,
+      "peak_reserved_mib": 256.0
+    },
+    {
+      "batch_size": 512,
+      "status": "OK",
+      "nodes_per_sec": 11223.3,
+      "est_epoch_sec": 7.911,
+      "peak_alloc_mib": 386.92,
+      "peak_reserved_mib": 426.0
+    },
+    {
+      "batch_size": 1024,
+      "status": "OK",
+      "nodes_per_sec": 15612.5,
+      "est_epoch_sec": 5.687,
+      "peak_alloc_mib": 721.5,
+      "peak_reserved_mib": 814.0
+    },
+    {
+      "batch_size": 2048,
+      "status": "OK",
+      "nodes_per_sec": 15816.4,
+      "est_epoch_sec": 5.613,
+      "peak_alloc_mib": 1328.4,
+      "peak_reserved_mib": 1390.0
+    }
+  ],
+  "selected_batch_size": 2048,
+  "selected_nodes_per_sec": 15816.4
+}

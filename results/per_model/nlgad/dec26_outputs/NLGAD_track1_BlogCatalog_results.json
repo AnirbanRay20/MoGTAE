@@ -1,0 +1,53 @@
+[
+  {
+    "model": "NLGAD",
+    "track": "track1",
+    "dataset": "BlogCatalog",
+    "seed": 1,
+    "epochs_completed": 15,
+    "select_epoch": 6,
+    "selected_normal_nodes": 71027,
+    "best_epoch": 14,
+    "final_loss": 0.4959393309686209,
+    "best_loss": 0.4959393309686209,
+    "auc_test_rounds": 4,
+    "elapsed_sec": 472.008,
+    "peak_rss_mb": 794.81,
+    "hyperparameters": {
+      "embedding_dim": 64,
+      "lr": 0.001,
+      "weight_decay": 0.0,
+      "num_epoch": 15,
+      "select_epoch": 6,
+      "batch_size": 512,
+      "subgraph_size": 4,
+      "readout": "avg",
+      "auc_test_rounds": 4,
+      "negsamp_ratio_patch": 6,
+      "negsamp_ratio_context": 1,
+      "alpha": 0.6,
+      "normality_keep_ratio": 0.8,
+      "sparse_subgraph_slicing": true
+    },
+    "metrics": {
+      "n_nodes": 88784,
+      "n_anomalies": 4440,
+      "anomaly_rate": 0.050009,
+      "non_finite_scores": 0,
+      "auroc": 0.8982971441279086,
+      "auprc": 0.5479764359532712,
+      "ap": 0.548056289151093,
+      "best_f1": 0.5604745688234647,
+      "best_f1_precision": 0.5470726999785546,
+      "best_f1_recall": 0.5745495495495495,
+      "best_f1_threshold": 0.09914615750312805,
+      "op5_alert_count": 4439,
+      "op5_precision": 0.5589096643388151,
+      "op5_recall": 0.5587837837837838,
+      "op5_f1": 0.5588467169726321,
+      "recall_at_k": 0.5587837837837838,
+      "str_auroc": 0.8141300624939898,
+      "attr_auroc": 0.962034955858312
+    }
+  }
+]

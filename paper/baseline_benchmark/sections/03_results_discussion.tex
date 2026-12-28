@@ -1,0 +1,43 @@
+\section{Results and Discussion}
+\input{tables/track1_results.tex}
+\input{tables/track2_results.tex}
+
+\begin{figure*}[t]
+  \centering
+  \includegraphics[width=0.96\textwidth]{figures/pipeline_architecture.pdf}
+  \caption{End-to-end experimental and reproducibility architecture covering Track 1 and Track 2 pipelines, CPU and GPU baseline backends, post-hoc evaluation, and planned future integration.}
+  \label{fig:pipeline}
+\end{figure*}
+
+\begin{figure*}[t]
+  \centering
+  \includegraphics[width=0.92\textwidth]{figures/track1_auroc_comparison.png}
+  \caption{Track 1 AUROC across all seven executed baselines. Error bars denote $\pm 1$ sample SD ($n\ge 2$); asterisks mark single-seed runs ($n=1$); $^{\dagger}$marks ANIMATE Wiki-Talk reduced budget (20 epochs, 16 inference rounds).}
+  \label{fig:t1_auroc}
+\end{figure*}
+
+\begin{figure*}[t]
+  \centering
+  \includegraphics[width=0.95\textwidth]{figures/structural_vs_contextual_auroc.png}
+  \caption{Track 1 structural (clique) vs.\ contextual (attribute-swap) sub-type AUROC.}
+  \label{fig:str_ctx}
+\end{figure*}
+
+\textbf{Track 1 observations.} CoLA (full budget: 400 epochs, 256 inference rounds, GPU) achieved the highest observed mean across all 16 Track~1 dataset$\times$metric comparisons (AUROC 0.9492--0.9955, AUPRC 0.7071--0.9187, Best F1 0.6986--0.8526). DOMINANT achieved strong contextual AUROC (0.9802--0.9850) despite preserving the upstream final \texttt{F.relu} on negative z-scored features (57.6\%--81.7\% negative entries), while its single-layer \texttt{Structure\_Decoder} exhibited dead-ReLU collapse on several seeds under $\alpha=0.8$.
+
+\textbf{Track 2 observations.} Across the 12 dataset$\times$metric comparisons (AUROC, AUPRC, Best F1) for the four executed baselines, GADAM achieved the highest observed mean in 11/12 cells, with GRADATE obtaining the highest observed Reddit Best F1 (0.0964 vs.\ 0.0914, single run).
+
+\section{Computational Efficiency and Hardware}
+CPU baselines ran on a 16-logical-CPU Windows host with 16.80\,GB RAM (\texttt{torch 2.1.2+cpu}); GPU baselines (CoLA and ANIMATE) ran on a 12-logical-CPU Windows host with 15.27\,GB RAM and an NVIDIA GeForce RTX 4050 Laptop GPU (6,140.5\,MiB VRAM, CUDA~12.1, \texttt{torch 2.1.2+cu121}). Because hardware and epoch/inference budgets differ substantially, raw CPU vs.\ GPU wall-clock runtimes should not be interpreted directly as algorithmic efficiency comparisons. CoLA remained under 960\,MiB reserved VRAM even on Wiki-Talk (2.39M nodes), and ANIMATE peaked at 1,650\,MiB reserved VRAM.
+
+\section{Threats to Validity and Limitations}
+\begin{enumerate}
+  \item \textbf{Synthetic Track 1 labels:} High scores on synthetic clique and attribute-swap anomalies over topological features do not establish real-world intrusion-detection effectiveness.
+  \item \textbf{Unequal budgets and single-seed runs:} This is not an equal-budget benchmark. Wiki-Talk ran $n=1$ for 6 of 7 models, and ANIMATE Wiki-Talk used a reduced budget (20 epochs, 16 inference rounds vs.\ 50/64 elsewhere). Formal statistical significance claims are therefore withheld.
+  \item \textbf{Mixed Track 2 provenance:} \texttt{BlogCatalog\_5K} contains PyGOD synthetic anomalies; only \texttt{Books}, \texttt{Disney}, and \texttt{Reddit} are organic.
+  \item \textbf{Incomplete Track 2 matrix:} DOMINANT, CoLA, and ANIMATE were evaluated on Track~1 only.
+  \item \textbf{DOMINANT final \texttt{F.relu}:} Preserving upstream \texttt{F.relu} imposes a reconstruction floor on negative standardised features.
+\end{enumerate}
+
+\section{Conclusion and Future Work}
+We established a fully audited, reproducible 7-baseline GAD benchmark spanning 44 executed model--dataset cells and 290 verified seed runs up to 2.39M nodes, with exact scalability adaptations that preserve upstream architectures. Future work includes integrating the proposed Motif-Guided Graph Transformer Autoencoder (\textbf{MoGTAE-v2}), completing equal-budget multi-seed evaluations across both tracks, extending Track~2 coverage to DOMINANT/CoLA/ANIMATE, and hosting external datasets and trained weights publicly.

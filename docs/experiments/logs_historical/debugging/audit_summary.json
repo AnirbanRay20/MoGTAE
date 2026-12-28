@@ -1,0 +1,87 @@
+{
+  "audit_timestamp": "2026-12-26T22:34:24.728698",
+  "total_project_files_inspected": 349,
+  "venv_internal_files_summarized": {
+    "gadam_env": 21,
+    "gradate_env": 15,
+    "nlgad_env": 15,
+    "vgod_env": 17
+  },
+  "status_counts": {
+    "VERIFIED": 243,
+    "ACTIVE": 86,
+    "HISTORICAL": 10,
+    "TEMPORARY": 8,
+    "UNKNOWN": 2
+  },
+  "exact_duplicate_groups": 8,
+  "exact_duplicate_files": 8,
+  "duplicate_groups_detail": [
+    {
+      "sha256": "D9FE1B062DC6F219",
+      "size": 40,
+      "canonical": "NLGAD/requirements.txt",
+      "duplicates": [
+        "GRADATE/requirements.txt"
+      ]
+    },
+    {
+      "sha256": "1CA1A30DC01091DE",
+      "size": 763528,
+      "canonical": "NLGAD/dataset/cora.mat",
+      "duplicates": [
+        "GRADATE/dataset/cora.mat"
+      ]
+    },
+    {
+      "sha256": "9F54AF7E2445903F",
+      "size": 799186,
+      "canonical": "results/Combined_Graph_Anomaly_Detection_Experimental_Report.docx",
+      "duplicates": [
+        "results/backups/backup_20261226_201716/Combined_Graph_Anomaly_Detection_Experimental_Report.docx"
+      ]
+    },
+    {
+      "sha256": "947B4ACD4FEC1DE2",
+      "size": 530158,
+      "canonical": "results/combined_comparison_table.png",
+      "duplicates": [
+        "results/backups/backup_20261226_201716/combined_comparison_table.png"
+      ]
+    },
+    {
+      "sha256": "ED081F6A824596EA",
+      "size": 1465,
+      "canonical": "results/combined_results.csv",
+      "duplicates": [
+        "results/backups/backup_20261226_201716/combined_results.csv"
+      ]
+    },
+    {
+      "sha256": "F7AEA3B9178812E2",
+      "size": 307900,
+      "canonical": "results/model_performance_comparison.png",
+      "duplicates": [
+        "results/backups/backup_20261226_201716/model_performance_comparison.png"
+      ]
+    },
+    {
+      "sha256": "583F767C330F327E",
+      "size": 2764,
+      "canonical": "results/wikitalk_only/wikitalk_experiment_config.json",
+      "duplicates": [
+        "results/backups/backup_20261226_201716/wikitalk_experiment_config.json"
+      ]
+    },
+    {
+      "sha256": "6725494B68B9AE62",
+      "size": 714,
+      "canonical": "results/wikitalk_only/wikitalk_results.csv",
+      "duplicates": [
+        "results/backups/backup_20261226_201716/wikitalk_results.csv"
+      ]
+    }
+  ],
+  "pycache_files_moved_to_archive": 0,
+  "manifest_entries": 12
+}

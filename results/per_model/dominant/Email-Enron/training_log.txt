@@ -1,0 +1,130 @@
+[2026-12-27 10:12:43] ========================================================================
+[2026-12-27 10:12:43] ORIGINAL DOMINANT (GCN_AnomalyDetection_pytorch) — Email-Enron
+[2026-12-27 10:12:43] Mode=lowmem | seeds=[1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15] | epochs=100 | hid=64 | lr=0.005 | dropout=0.3 | alpha=0.8
+[2026-12-27 10:12:43] System: Python=3.10.11 | PyTorch=2.1.2+cpu | threads=12 | RAM avail=3.79 GB | RSS=257.6 MB
+[2026-12-27 10:12:43] Raw archive stats: nodes=36,692, raw_edges=367,662, undir_clean=183,831, self_loops=0, signed=False
+[2026-12-27 10:12:43] Loaded D:\JIS Group Note\7th SEM\Major Project 1\my working\Experimental_Results\processed_datasets\track1_adapted\Email-Enron_injected.npz: N=36,692, F=14, anomalies=1,830 (4.987%), neg_feature_entries=296,098 (57.6%)
+[2026-12-27 10:12:43] Built sparse graphs in 0.32s: {'num_nodes': 36692, 'input_edge_pairs': 190235, 'self_loops_removed': 0, 'unique_undirected_edges': 190235, 'bidirectional_directed_edges': 380470, 'isolated_nodes': 0, 'deg_min': 1.0, 'deg_mean': 10.369290351867676, 'deg_max': 1383.0, 'adj_label_nnz': 417162, 'adj_norm_nnz': 417162} | RSS=270.2 MB | avail=3.77 GB
+[2026-12-27 10:12:43] Sparse tensors ready (lowmem) | RSS=270.6 MB | avail=3.77 GB
+[2026-12-27 10:12:43] --- Starting Email-Enron seed=1 (1/15) | avail=3.77 GB ---
+[2026-12-27 10:12:44]   seed=1 epoch=001/100 loss=9.80257 struct=37.92275 attr=2.77253 elapsed=0.5s RSS=403.9MB peak=403.9MB
+[2026-12-27 10:12:55]   seed=1 epoch=020/100 loss=2.46727 struct=2.65370 attr=2.42066 elapsed=11.3s RSS=422.9MB peak=422.9MB
+[2026-12-27 10:13:06]   seed=1 epoch=040/100 loss=2.39570 struct=2.65619 attr=2.33057 elapsed=22.4s RSS=422.9MB peak=422.9MB
+[2026-12-27 10:13:17]   seed=1 epoch=060/100 loss=2.35506 struct=2.65619 attr=2.27978 elapsed=33.3s RSS=423.0MB peak=423.0MB
+[2026-12-27 10:13:28]   seed=1 epoch=080/100 loss=2.33026 struct=2.65619 attr=2.24878 elapsed=44.5s RSS=423.0MB peak=423.0MB
+[2026-12-27 10:13:39]   seed=1 epoch=100/100 loss=2.31674 struct=2.65619 attr=2.23188 elapsed=55.6s RSS=422.9MB peak=423.0MB
+[2026-12-27 10:13:40]   DONE seed=1 | AUROC=0.86508 AUPRC=0.42738 AP=0.42783 BestF1=0.56383 Op5F1=0.53151 StrAUC=0.72070 AttrAUC=0.99078 non_finite=0 time=55.8s peak_RSS=423.0MB
+[2026-12-27 10:13:40]   Saved anomaly_scores.csv (36,692 rows) from seed=1
+[2026-12-27 10:13:40] --- Starting Email-Enron seed=2 (2/15) | avail=3.47 GB ---
+[2026-12-27 10:13:40]   seed=2 epoch=001/100 loss=8.89037 struct=33.28736 attr=2.79113 elapsed=0.6s RSS=432.0MB peak=432.0MB
+[2026-12-27 10:13:49]   seed=2 epoch=020/100 loss=2.53494 struct=2.64834 attr=2.50659 elapsed=9.5s RSS=432.0MB peak=432.0MB
+[2026-12-27 10:14:00]   seed=2 epoch=040/100 loss=2.45598 struct=2.65600 attr=2.40598 elapsed=20.4s RSS=432.0MB peak=432.0MB
+[2026-12-27 10:14:11]   seed=2 epoch=060/100 loss=2.42666 struct=2.65619 attr=2.36928 elapsed=31.6s RSS=432.0MB peak=432.0MB
+[2026-12-27 10:14:22]   seed=2 epoch=080/100 loss=2.40785 struct=2.65619 attr=2.34577 elapsed=42.6s RSS=432.0MB peak=432.0MB
+[2026-12-27 10:14:34]   seed=2 epoch=100/100 loss=2.39792 struct=2.65619 attr=2.33335 elapsed=53.7s RSS=432.0MB peak=432.0MB
+[2026-12-27 10:14:34]   DONE seed=2 | AUROC=0.85364 AUPRC=0.35209 AP=0.35272 BestF1=0.49469 Op5F1=0.48513 StrAUC=0.70438 AttrAUC=0.98480 non_finite=0 time=53.9s peak_RSS=432.0MB
+[2026-12-27 10:14:34] --- Starting Email-Enron seed=3 (3/15) | avail=3.22 GB ---
+[2026-12-27 10:14:34]   seed=3 epoch=001/100 loss=9.22223 struct=34.94358 attr=2.79189 elapsed=0.6s RSS=432.3MB peak=432.3MB
+[2026-12-27 10:14:45]   seed=3 epoch=020/100 loss=2.49542 struct=2.65617 attr=2.45524 elapsed=11.1s RSS=432.3MB peak=432.3MB
+[2026-12-27 10:14:56]   seed=3 epoch=040/100 loss=2.36211 struct=2.65617 attr=2.28859 elapsed=22.1s RSS=432.3MB peak=432.3MB
+[2026-12-27 10:15:07]   seed=3 epoch=060/100 loss=2.32726 struct=2.65616 attr=2.24504 elapsed=33.3s RSS=432.3MB peak=432.3MB
+[2026-12-27 10:15:18]   seed=3 epoch=080/100 loss=2.31043 struct=2.65616 attr=2.22400 elapsed=44.4s RSS=432.3MB peak=432.3MB
+[2026-12-27 10:15:29]   seed=3 epoch=100/100 loss=2.29470 struct=2.65616 attr=2.20433 elapsed=55.5s RSS=432.3MB peak=432.3MB
+[2026-12-27 10:15:30]   DONE seed=3 | AUROC=0.88255 AUPRC=0.40294 AP=0.40357 BestF1=0.50667 Op5F1=0.50587 StrAUC=0.75814 AttrAUC=0.98739 non_finite=0 time=55.7s peak_RSS=432.3MB
+[2026-12-27 10:15:30] --- Starting Email-Enron seed=4 (4/15) | avail=3.27 GB ---
+[2026-12-27 10:15:30]   seed=4 epoch=001/100 loss=10.89504 struct=43.37797 attr=2.77431 elapsed=0.6s RSS=432.4MB peak=432.4MB
+[2026-12-27 10:15:41]   seed=4 epoch=020/100 loss=2.58809 struct=2.65619 attr=2.57106 elapsed=10.9s RSS=432.4MB peak=432.4MB
+[2026-12-27 10:15:52]   seed=4 epoch=040/100 loss=2.48896 struct=2.65619 attr=2.44715 elapsed=22.4s RSS=432.4MB peak=432.4MB
+[2026-12-27 10:16:03]   seed=4 epoch=060/100 loss=2.47078 struct=2.65619 attr=2.42442 elapsed=33.6s RSS=432.4MB peak=432.4MB
+[2026-12-27 10:16:14]   seed=4 epoch=080/100 loss=2.45517 struct=2.65619 attr=2.40491 elapsed=44.8s RSS=432.4MB peak=432.4MB
+[2026-12-27 10:16:26]   seed=4 epoch=100/100 loss=2.44269 struct=2.65619 attr=2.38932 elapsed=55.9s RSS=432.4MB peak=432.4MB
+[2026-12-27 10:16:26]   DONE seed=4 | AUROC=0.86116 AUPRC=0.33372 AP=0.33434 BestF1=0.42314 Op5F1=0.41528 StrAUC=0.72365 AttrAUC=0.98020 non_finite=0 time=56.1s peak_RSS=432.4MB
+[2026-12-27 10:16:26] --- Starting Email-Enron seed=5 (5/15) | avail=3.04 GB ---
+[2026-12-27 10:16:26]   seed=5 epoch=001/100 loss=9.31395 struct=35.44162 attr=2.78203 elapsed=0.5s RSS=432.4MB peak=432.4MB
+[2026-12-27 10:16:37]   seed=5 epoch=020/100 loss=2.55163 struct=2.65119 attr=2.52674 elapsed=11.1s RSS=432.4MB peak=432.4MB
+[2026-12-27 10:16:49]   seed=5 epoch=040/100 loss=2.44757 struct=2.65612 attr=2.39544 elapsed=22.9s RSS=432.4MB peak=432.4MB
+[2026-12-27 10:17:01]   seed=5 epoch=060/100 loss=2.35749 struct=2.65104 attr=2.28411 elapsed=35.1s RSS=365.2MB peak=432.4MB
+[2026-12-27 10:17:12]   seed=5 epoch=080/100 loss=2.32862 struct=2.65619 attr=2.24673 elapsed=46.2s RSS=365.2MB peak=432.4MB
+[2026-12-27 10:17:23]   seed=5 epoch=100/100 loss=2.31141 struct=2.65619 attr=2.22522 elapsed=57.2s RSS=365.2MB peak=432.4MB
+[2026-12-27 10:17:23]   DONE seed=5 | AUROC=0.88378 AUPRC=0.36148 AP=0.36210 BestF1=0.46120 Op5F1=0.44038 StrAUC=0.76482 AttrAUC=0.98311 non_finite=0 time=57.4s peak_RSS=432.4MB
+[2026-12-27 10:17:23] --- Starting Email-Enron seed=6 (6/15) | avail=3.04 GB ---
+[2026-12-27 10:17:24]   seed=6 epoch=001/100 loss=12.33332 struct=50.39941 attr=2.81680 elapsed=0.6s RSS=365.2MB peak=365.2MB
+[2026-12-27 10:17:34]   seed=6 epoch=020/100 loss=2.52311 struct=2.65760 attr=2.48949 elapsed=10.9s RSS=365.2MB peak=365.2MB
+[2026-12-27 10:17:45]   seed=6 epoch=040/100 loss=2.37575 struct=2.65161 attr=2.30678 elapsed=21.3s RSS=365.3MB peak=365.3MB
+[2026-12-27 10:17:55]   seed=6 epoch=060/100 loss=2.34238 struct=2.65228 attr=2.26490 elapsed=31.4s RSS=365.3MB peak=365.3MB
+[2026-12-27 10:18:05]   seed=6 epoch=080/100 loss=2.32281 struct=2.65448 attr=2.23989 elapsed=41.7s RSS=365.3MB peak=365.3MB
+[2026-12-27 10:18:15]   seed=6 epoch=100/100 loss=2.30445 struct=2.65121 attr=2.21776 elapsed=51.8s RSS=365.3MB peak=365.3MB
+[2026-12-27 10:18:15]   DONE seed=6 | AUROC=0.87907 AUPRC=0.39046 AP=0.39109 BestF1=0.49690 Op5F1=0.49495 StrAUC=0.75205 AttrAUC=0.98670 non_finite=0 time=51.9s peak_RSS=365.3MB
+[2026-12-27 10:18:16] --- Starting Email-Enron seed=7 (7/15) | avail=3.13 GB ---
+[2026-12-27 10:18:16]   seed=7 epoch=001/100 loss=5.94065 struct=18.48077 attr=2.80562 elapsed=0.5s RSS=365.3MB peak=365.3MB
+[2026-12-27 10:18:26]   seed=7 epoch=020/100 loss=2.59399 struct=2.65390 attr=2.57901 elapsed=10.4s RSS=365.3MB peak=365.3MB
+[2026-12-27 10:18:36]   seed=7 epoch=040/100 loss=2.55075 struct=2.65616 attr=2.52439 elapsed=20.5s RSS=365.3MB peak=365.3MB
+[2026-12-27 10:18:46]   seed=7 epoch=060/100 loss=2.53672 struct=2.65611 attr=2.50687 elapsed=30.8s RSS=365.3MB peak=365.3MB
+[2026-12-27 10:18:57]   seed=7 epoch=080/100 loss=2.49552 struct=2.65602 attr=2.45540 elapsed=41.0s RSS=365.3MB peak=365.3MB
+[2026-12-27 10:19:07]   seed=7 epoch=100/100 loss=2.46263 struct=2.65221 attr=2.41523 elapsed=51.2s RSS=365.3MB peak=365.3MB
+[2026-12-27 10:19:07]   DONE seed=7 | AUROC=0.84768 AUPRC=0.34430 AP=0.34492 BestF1=0.47015 Op5F1=0.44911 StrAUC=0.69385 AttrAUC=0.98373 non_finite=0 time=51.4s peak_RSS=365.3MB
+[2026-12-27 10:19:07] --- Starting Email-Enron seed=8 (8/15) | avail=3.12 GB ---
+[2026-12-27 10:19:08]   seed=8 epoch=001/100 loss=10.21358 struct=39.92719 attr=2.78518 elapsed=0.5s RSS=365.3MB peak=365.3MB
+[2026-12-27 10:19:17]   seed=8 epoch=020/100 loss=2.57573 struct=2.64745 attr=2.55780 elapsed=10.3s RSS=365.3MB peak=365.3MB
+[2026-12-27 10:19:28]   seed=8 epoch=040/100 loss=2.53147 struct=2.65357 attr=2.50095 elapsed=20.6s RSS=365.3MB peak=365.3MB
+[2026-12-27 10:19:38]   seed=8 epoch=060/100 loss=2.48010 struct=2.65768 attr=2.43571 elapsed=30.9s RSS=365.3MB peak=365.3MB
+[2026-12-27 10:19:48]   seed=8 epoch=080/100 loss=2.43929 struct=2.65113 attr=2.38633 elapsed=41.0s RSS=365.3MB peak=365.3MB
+[2026-12-27 10:19:58]   seed=8 epoch=100/100 loss=2.37286 struct=2.65229 attr=2.30301 elapsed=51.2s RSS=365.3MB peak=365.3MB
+[2026-12-27 10:19:58]   DONE seed=8 | AUROC=0.86613 AUPRC=0.37743 AP=0.37805 BestF1=0.47059 Op5F1=0.46057 StrAUC=0.72770 AttrAUC=0.98584 non_finite=0 time=51.4s peak_RSS=365.3MB
+[2026-12-27 10:19:58] --- Starting Email-Enron seed=9 (9/15) | avail=2.96 GB ---
+[2026-12-27 10:19:59]   seed=9 epoch=001/100 loss=11.47470 struct=46.29945 attr=2.76851 elapsed=0.5s RSS=365.4MB peak=365.4MB
+[2026-12-27 10:20:09]   seed=9 epoch=020/100 loss=2.63612 struct=2.65619 attr=2.63111 elapsed=10.2s RSS=365.4MB peak=365.4MB
+[2026-12-27 10:20:19]   seed=9 epoch=040/100 loss=2.58547 struct=2.65619 attr=2.56779 elapsed=20.4s RSS=365.4MB peak=365.4MB
+[2026-12-27 10:20:30]   seed=9 epoch=060/100 loss=2.51128 struct=2.65619 attr=2.47506 elapsed=31.2s RSS=356.3MB peak=365.4MB
+[2026-12-27 10:20:41]   seed=9 epoch=080/100 loss=2.48676 struct=2.65619 attr=2.44440 elapsed=42.1s RSS=356.3MB peak=365.4MB
+[2026-12-27 10:20:52]   seed=9 epoch=100/100 loss=2.47538 struct=2.65619 attr=2.43018 elapsed=53.1s RSS=356.3MB peak=365.4MB
+[2026-12-27 10:20:52]   DONE seed=9 | AUROC=0.86432 AUPRC=0.31325 AP=0.31385 BestF1=0.41442 Op5F1=0.39345 StrAUC=0.73252 AttrAUC=0.97749 non_finite=0 time=53.3s peak_RSS=365.4MB
+[2026-12-27 10:20:52] --- Starting Email-Enron seed=10 (10/15) | avail=2.75 GB ---
+[2026-12-27 10:20:52]   seed=10 epoch=001/100 loss=10.86069 struct=43.05280 attr=2.81267 elapsed=0.6s RSS=356.3MB peak=356.3MB
+[2026-12-27 10:21:03]   seed=10 epoch=020/100 loss=2.54298 struct=2.65159 attr=2.51583 elapsed=11.1s RSS=356.3MB peak=356.3MB
+[2026-12-27 10:21:14]   seed=10 epoch=040/100 loss=2.42688 struct=2.65146 attr=2.37074 elapsed=22.2s RSS=356.3MB peak=356.3MB
+[2026-12-27 10:21:25]   seed=10 epoch=060/100 loss=2.34047 struct=2.65150 attr=2.26271 elapsed=33.3s RSS=356.3MB peak=356.3MB
+[2026-12-27 10:21:36]   seed=10 epoch=080/100 loss=2.30690 struct=2.65051 attr=2.22100 elapsed=44.3s RSS=356.3MB peak=356.3MB
+[2026-12-27 10:21:47]   seed=10 epoch=100/100 loss=2.22824 struct=2.65189 attr=2.12233 elapsed=55.3s RSS=356.3MB peak=356.3MB
+[2026-12-27 10:21:47]   DONE seed=10 | AUROC=0.89356 AUPRC=0.42124 AP=0.42187 BestF1=0.51969 Op5F1=0.51569 StrAUC=0.77895 AttrAUC=0.98803 non_finite=0 time=55.5s peak_RSS=356.3MB
+[2026-12-27 10:21:48] --- Starting Email-Enron seed=11 (11/15) | avail=2.93 GB ---
+[2026-12-27 10:21:48]   seed=11 epoch=001/100 loss=8.14755 struct=29.67942 attr=2.76458 elapsed=0.5s RSS=356.4MB peak=356.4MB
+[2026-12-27 10:21:59]   seed=11 epoch=020/100 loss=2.50795 struct=2.65617 attr=2.47090 elapsed=11.0s RSS=356.4MB peak=356.4MB
+[2026-12-27 10:22:10]   seed=11 epoch=040/100 loss=2.41532 struct=2.65616 attr=2.35511 elapsed=22.0s RSS=356.4MB peak=356.4MB
+[2026-12-27 10:22:20]   seed=11 epoch=060/100 loss=2.36488 struct=2.65616 attr=2.29206 elapsed=32.9s RSS=356.4MB peak=356.4MB
+[2026-12-27 10:22:32]   seed=11 epoch=080/100 loss=2.33993 struct=2.65616 attr=2.26087 elapsed=43.9s RSS=352.6MB peak=356.4MB
+[2026-12-27 10:22:43]   seed=11 epoch=100/100 loss=2.32017 struct=2.65616 attr=2.23618 elapsed=55.0s RSS=352.7MB peak=356.4MB
+[2026-12-27 10:22:43]   DONE seed=11 | AUROC=0.86257 AUPRC=0.42248 AP=0.42308 BestF1=0.55990 Op5F1=0.53261 StrAUC=0.71594 AttrAUC=0.99066 non_finite=0 time=55.2s peak_RSS=356.4MB
+[2026-12-27 10:22:43] --- Starting Email-Enron seed=12 (12/15) | avail=3.36 GB ---
+[2026-12-27 10:22:43]   seed=12 epoch=001/100 loss=10.82339 struct=43.01736 attr=2.77489 elapsed=0.6s RSS=352.8MB peak=352.8MB
+[2026-12-27 10:22:53]   seed=12 epoch=020/100 loss=2.58991 struct=2.65356 attr=2.57399 elapsed=10.1s RSS=352.8MB peak=352.8MB
+[2026-12-27 10:23:03]   seed=12 epoch=040/100 loss=2.45935 struct=2.65272 attr=2.41101 elapsed=20.4s RSS=352.8MB peak=352.8MB
+[2026-12-27 10:23:13]   seed=12 epoch=060/100 loss=2.37989 struct=2.65214 attr=2.31183 elapsed=30.6s RSS=352.8MB peak=352.8MB
+[2026-12-27 10:23:24]   seed=12 epoch=080/100 loss=2.35102 struct=2.65071 attr=2.27610 elapsed=41.3s RSS=352.8MB peak=352.8MB
+[2026-12-27 10:23:32]   seed=12 epoch=100/100 loss=2.32862 struct=2.65197 attr=2.24778 elapsed=48.7s RSS=352.8MB peak=352.8MB
+[2026-12-27 10:23:32]   DONE seed=12 | AUROC=0.88084 AUPRC=0.35591 AP=0.35654 BestF1=0.44515 Op5F1=0.42619 StrAUC=0.76022 AttrAUC=0.98198 non_finite=0 time=48.9s peak_RSS=352.8MB
+[2026-12-27 10:23:32] --- Starting Email-Enron seed=13 (13/15) | avail=3.20 GB ---
+[2026-12-27 10:23:32]   seed=13 epoch=001/100 loss=9.97896 struct=38.60367 attr=2.82278 elapsed=0.4s RSS=352.8MB peak=352.8MB
+[2026-12-27 10:23:40]   seed=13 epoch=020/100 loss=2.56257 struct=2.65619 attr=2.53917 elapsed=7.9s RSS=352.8MB peak=352.8MB
+[2026-12-27 10:23:47]   seed=13 epoch=040/100 loss=2.43062 struct=2.65619 attr=2.37422 elapsed=15.4s RSS=352.8MB peak=352.8MB
+[2026-12-27 10:23:55]   seed=13 epoch=060/100 loss=2.40503 struct=2.65619 attr=2.34224 elapsed=23.0s RSS=352.8MB peak=352.8MB
+[2026-12-27 10:24:03]   seed=13 epoch=080/100 loss=2.37093 struct=2.65619 attr=2.29962 elapsed=30.7s RSS=352.8MB peak=352.8MB
+[2026-12-27 10:24:10]   seed=13 epoch=100/100 loss=2.35704 struct=2.65619 attr=2.28225 elapsed=38.3s RSS=352.8MB peak=352.8MB
+[2026-12-27 10:24:10]   DONE seed=13 | AUROC=0.87691 AUPRC=0.33767 AP=0.33830 BestF1=0.43080 Op5F1=0.41146 StrAUC=0.75484 AttrAUC=0.97970 non_finite=0 time=38.4s peak_RSS=352.8MB
+[2026-12-27 10:24:10] --- Starting Email-Enron seed=14 (14/15) | avail=3.33 GB ---
+[2026-12-27 10:24:11]   seed=14 epoch=001/100 loss=10.46636 struct=41.38201 attr=2.73744 elapsed=0.4s RSS=352.8MB peak=352.8MB
+[2026-12-27 10:24:19]   seed=14 epoch=020/100 loss=2.50091 struct=2.65333 attr=2.46281 elapsed=9.1s RSS=352.8MB peak=352.8MB
+[2026-12-27 10:24:30]   seed=14 epoch=040/100 loss=2.41069 struct=2.65256 attr=2.35023 elapsed=19.3s RSS=349.5MB peak=352.8MB
+[2026-12-27 10:24:41]   seed=14 epoch=060/100 loss=2.38086 struct=2.65197 attr=2.31308 elapsed=30.4s RSS=349.5MB peak=352.8MB
+[2026-12-27 10:24:51]   seed=14 epoch=080/100 loss=2.35805 struct=2.65055 attr=2.28493 elapsed=41.1s RSS=349.4MB peak=352.8MB
+[2026-12-27 10:25:02]   seed=14 epoch=100/100 loss=2.33936 struct=2.65501 attr=2.26045 elapsed=51.3s RSS=349.4MB peak=352.8MB
+[2026-12-27 10:25:02]   DONE seed=14 | AUROC=0.86349 AUPRC=0.39733 AP=0.39793 BestF1=0.50782 Op5F1=0.50314 StrAUC=0.72015 AttrAUC=0.98823 non_finite=0 time=51.5s peak_RSS=352.8MB
+[2026-12-27 10:25:02] --- Starting Email-Enron seed=15 (15/15) | avail=1.81 GB ---
+[2026-12-27 10:25:03]   seed=15 epoch=001/100 loss=10.27714 struct=40.41766 attr=2.74201 elapsed=0.6s RSS=349.5MB peak=349.5MB
+[2026-12-27 10:25:13]   seed=15 epoch=020/100 loss=2.54983 struct=2.65619 attr=2.52324 elapsed=11.3s RSS=349.4MB peak=349.5MB
+[2026-12-27 10:25:24]   seed=15 epoch=040/100 loss=2.38367 struct=2.65619 attr=2.31553 elapsed=22.2s RSS=349.4MB peak=349.5MB
+[2026-12-27 10:25:35]   seed=15 epoch=060/100 loss=2.33091 struct=2.65619 attr=2.24960 elapsed=33.2s RSS=349.1MB peak=349.5MB
+[2026-12-27 10:25:46]   seed=15 epoch=080/100 loss=2.29696 struct=2.65619 attr=2.20715 elapsed=44.3s RSS=349.1MB peak=349.5MB
+[2026-12-27 10:25:57]   seed=15 epoch=100/100 loss=2.27829 struct=2.65619 attr=2.18381 elapsed=55.3s RSS=349.1MB peak=349.5MB
+[2026-12-27 10:25:57]   DONE seed=15 | AUROC=0.89100 AUPRC=0.38885 AP=0.38947 BestF1=0.46940 Op5F1=0.46057 StrAUC=0.77622 AttrAUC=0.98578 non_finite=0 time=55.5s peak_RSS=349.5MB
+[2026-12-27 10:25:58] ALL REQUESTED SEEDS FINISHED for Email-Enron: n=15 completed.

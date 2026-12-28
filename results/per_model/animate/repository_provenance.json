@@ -1,0 +1,44 @@
+{
+  "model": "ANIMATE (Unsupervised Attributed Graph Anomaly Detection with Masked Graph Transformers)",
+  "paper_title": "ANIMATE: Unsupervised Attributed Graph Anomaly Detection with Masked Graph Transformers",
+  "paper_authors": "Jingtao Hu, Yi Zhang, Chengzhang Zhu, Changsheng Hou, et al.",
+  "publication": "Sensors (MDPI / PubMed Central)",
+  "repository_url": "https://github.com/hujingtao/ANIMATE",
+  "default_branch": "main",
+  "commit_sha": "7fec407d2773bb4e2eac4dc980ef059a06160dc4",
+  "commit_date": "2024-07-22T05:13:19Z",
+  "commit_message": "Update README.md",
+  "local_path": "d:\\CODE\\my working\\ANIMATE",
+  "upstream_files_modified": false,
+  "downloaded_at": "2026-12-27T18:43:30+05:30",
+  "file_sha256": {
+    "algos.c": "032937FF7FE3813785659991519A183D9B06A72DA5F4044AEE4462703515AAE3",
+    "algos.pyx": "2F70D1B9EEBDE541EC0CB7244FFFDCB467373BA15E60A9C7AA4E63DFB6735825",
+    "cal_emb_similarity.py": "A8D13A90F0A82AB6C61250720822AA7DFEF2415B104DC70B5531C151F51253FE",
+    "collator.py": "2D61A91D25B3B699167FA1C7562BF71DB7EE6ED111F376AF44D740D79C830DA2",
+    "load_data.py": "48D171AAF7DFCE4CD320D8363DC248EBA26CD9687565C387182CB4B953407B84",
+    "load_pygData.py": "9ECAB0D4CDF877350AB489D662E64DB680D60014B67B8DAC519D4395A772B32D",
+    "loss_func.py": "2103380F33DECBF17DD7C01E673E173F6148B75B52088F54FC99874B0BE21788",
+    "README.md": "EAF736866B9FEFCCA90005ED6561EAAD360FCCB7399CBDFA8377F85A7587E38E",
+    "train.py": "459CC82B1B509297FFBED7ED77D2C7F7F6B6F6B36AB7FD604A7B13140EFC83C9",
+    "utils.py": "1D24E62C6A8532925F865387100A65E499CAA73AE0BEC1E2538B13C76727CCCE",
+    "wrapper.py": "A725008226AF1DC73D07A7B8B10B93E256A74B919445F9249C3C4BE04DE516AC",
+    "model/GraphMAE_Transformer.py": "CF83346EAEFD5E02384E563E66B31CFEDF8CBAB28DF0EA513F97B7DF79D9B379"
+  },
+  "pre_execution_preservation_sha256": {
+    "CONSOLIDATED_RESULTS.csv": "F5FCC9BE0512533D7F6ED9786621B3A5A7EAA789ED6630C93FC5B031E1CFD1A0",
+    "DOMINANT_Results/consolidated_results.csv": "39A4F251DE9F5B04CC26EDA9DD3055C6E227A9ED0CD9C96D7FC3848967C1AE18",
+    "results/CoLA/consolidated_results.csv": "EC05963F4AB3585CF997F46337EFE76FED3E13F010AF7DCF5293FE73C619CC8F",
+    "results/CoLA/consolidated_results.json": "AF795E2C6722940808DE619977947A2F8425C5BBBE0F082FC050F5B9524BFF32",
+    "results/combined_results.csv": "ED081F6A824596EA1453B78EF25478D93726E17AAF65FBF133CA71EF2E02F935",
+    "Experimental_Results/tables/master_comparison_track1.csv": "53515351468C4CFE9F8A0564C6610643ED9C7475467185C1A8627FC79676A83B",
+    "Experimental_Results/processed_datasets/track1_adapted/Email-Enron_injected.npz": "67903A385513FA7AEC00AC7F162585CDADF74C1F29930371C635EFC7B3C742AA",
+    "Experimental_Results/processed_datasets/track1_adapted/BlogCatalog_injected.npz": "AA0E3C11495B9E40461AB35E3DB38BFD39C49291E43F780615CD1FC6B933BC2F",
+    "Experimental_Results/processed_datasets/track1_adapted/Epinions_injected.npz": "A17822EF0699C6D1E2D5B698BDA30E7ED1F31D0B8301B757B5417A05381F0D04",
+    "Experimental_Results/processed_datasets/track1_adapted/Wiki-Talk_injected.npz": "E924549064F0A505F0F87E64F8DC144A3D3D2471C88076BF3D402624637FDC0D"
+  },
+  "notes": [
+    "No prior ANIMATE source code or ANIMATE experiments on Disney/Books/Reddit existed in this workspace before download.",
+    "Downloaded exact commit archive directly from https://github.com/hujingtao/ANIMATE (git binary not installed on host)."
+  ]
+}

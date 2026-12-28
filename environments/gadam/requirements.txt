@@ -1,0 +1,18 @@
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch==2.1.2+cpu
+dgl==2.2.1
+torchdata==0.7.1
+pygod==1.1.0
+numpy==1.26.4
+scipy==1.15.3
+scikit-learn==1.7.2
+networkx==3.4.2
+pandas==2.3.3
+matplotlib==3.10.9
+seaborn==0.13.2
+openpyxl==3.1.5
+python-docx==1.2.0
+PyYAML==6.0.5
+pydantic==2.14.4
+psutil==7.2.2
+tqdm==4.70.2

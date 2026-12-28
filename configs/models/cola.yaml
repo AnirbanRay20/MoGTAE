@@ -1,0 +1,21 @@
+display_name: CoLA
+repo_url: https://github.com/TrustAGI-Lab/CoLA.git
+local_dir: CoLA
+commit: c2b5273fe6368509dfc558a485764003f5f18ca3
+commit_date: '2021-05-12'
+license: MIT
+redistributable: true
+redistributed_in_repo: false
+reason_not_bundled: Avoids nested .git repo and bundled .mat datasets (~32 MB); retrieved
+  cleanly via fetch_baselines.py
+paper_title: Anomaly Detection on Attributed Networks via Contrastive Self-Supervised
+  Learning
+authors: Yixin Liu, Zhao Li, Shirui Pan, Chen Gong, Chuan Zhou, George Karypis
+venue: IEEE TNNLS 2021
+runners:
+- baselines/cola/cola_sampler.py
+- baselines/cola/run_cola_gpu.py
+- baselines/cola/hardware_and_env_check.py
+environment: environments/cola
+tracks:
+- track1

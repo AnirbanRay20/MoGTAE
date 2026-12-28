@@ -1,0 +1,52 @@
+[
+  {
+    "model": "GRADATE",
+    "track": "track1",
+    "dataset": "Email-Enron",
+    "seed": 1,
+    "epochs_completed": 25,
+    "best_epoch": 24,
+    "final_loss": 0.6112697297843451,
+    "best_loss": 0.6112697297843451,
+    "auc_test_rounds": 8,
+    "elapsed_sec": 734.281,
+    "peak_rss_mb": 418.88,
+    "hyperparameters": {
+      "embedding_dim": 64,
+      "lr": 0.001,
+      "weight_decay": 0.0,
+      "num_epoch": 25,
+      "patience": 25,
+      "batch_size": 512,
+      "subgraph_size": 4,
+      "readout": "avg",
+      "auc_test_rounds": 8,
+      "negsamp_ratio_patch": 6,
+      "negsamp_ratio_context": 1,
+      "alpha": 0.1,
+      "beta": 0.1,
+      "edge_aug_ratio": 0.2,
+      "sparse_subgraph_slicing": true
+    },
+    "metrics": {
+      "n_nodes": 36692,
+      "n_anomalies": 1830,
+      "anomaly_rate": 0.049875,
+      "non_finite_scores": 0,
+      "auroc": 0.9494783726499455,
+      "auprc": 0.6335147620238857,
+      "ap": 0.6336869254846522,
+      "best_f1": 0.6340668296658517,
+      "best_f1_precision": 0.6304700162074555,
+      "best_f1_recall": 0.6377049180327868,
+      "best_f1_threshold": 0.009145975112915039,
+      "op5_alert_count": 1835,
+      "op5_precision": 0.6316076294277929,
+      "op5_recall": 0.6333333333333333,
+      "op5_f1": 0.6324693042291951,
+      "recall_at_k": 0.6327868852459017,
+      "str_auroc": 0.9054311383309269,
+      "attr_auroc": 0.9705347071744203
+    }
+  }
+]

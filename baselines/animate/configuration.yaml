@@ -1,0 +1,20 @@
+display_name: ANIMATE
+repo_url: https://github.com/hujingtao/ANIMATE.git
+local_dir: ANIMATE
+commit: 7fec407d2773bb4e2eac4dc980ef059a06160dc4
+commit_date: '2024-07-22'
+license: UNKNOWN
+redistributable: false
+redistributed_in_repo: false
+reason_not_bundled: No LICENSE file in upstream repository
+paper_title: 'ANIMATE: Unsupervised Attributed Graph Anomaly Detection with Masked
+  Graph Transformers'
+authors: Jingtao Hu, Yi Zhang, Chengzhang Zhu, Changsheng Hou, et al.
+venue: Sensors (MDPI), 2024
+runners:
+- baselines/animate/animate_sampler.py
+- baselines/animate/run_animate_gpu.py
+- baselines/animate/hardware_check.py
+environment: environments/animate
+tracks:
+- track1

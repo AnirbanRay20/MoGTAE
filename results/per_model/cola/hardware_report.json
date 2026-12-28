@@ -1,0 +1,32 @@
+{
+  "timestamp": "2026-12-27T16:24:23.299576",
+  "os": "Windows-10-10.0.26300-SP0",
+  "python_version": "3.10.11 (tags/v3.10.11:7d4cc5a, Apr  5 2023, 00:38:17) [MSC v.1929 64 bit (AMD64)]",
+  "python_executable": "D:\\CODE\\my working\\cola_gpu_env\\Scripts\\python.exe",
+  "pytorch_version": "2.1.2+cu121",
+  "dgl_version": "Not installed (No module named 'dgl')",
+  "gpu": {
+    "cuda_available": true,
+    "cuda_version": "12.1",
+    "cudnn_version": 8801,
+    "gpu_count": 1,
+    "gpu_name": "NVIDIA GeForce RTX 4050 Laptop GPU",
+    "compute_capability": "8.9",
+    "multi_processor_count": 20,
+    "total_vram_gb": 5.997,
+    "total_vram_mib": 6140.5,
+    "free_vram_mib_at_check": 5080.0,
+    "selected_device": "cuda:0"
+  },
+  "nvidia_smi_summary": "NVIDIA GeForce RTX 4050 Laptop GPU, 621.24, 6141 MiB, 5848 MiB, 40.69, [N/A]",
+  "cpu_physical_cores": 6,
+  "cpu_logical_cores": 12,
+  "system_ram_total_gb": 15.27,
+  "system_ram_available_gb": 5.3,
+  "disk_c_free_gb": 204.23,
+  "disk_d_free_gb": 169.63,
+  "notes": [
+    "Integrated AMD Radeon 740M Graphics is explicitly bypassed; cuda:0 targets the discrete NVIDIA GeForce RTX 4050 Laptop GPU.",
+    "Original CoLA (TrustAGI-Lab/CoLA) README pins DGL==0.4.0 (2019, Python 3.7, CUDA 9/10). CoLA/model.py uses ZERO DGL APIs; DGL was only used for dgl.contrib.sampling.random_walk_with_restart (removed in DGL 0.5+). Replaced with exact CSR RWR sampler in CoLA_GPU/cola_sampler.py."
+  ]
+}

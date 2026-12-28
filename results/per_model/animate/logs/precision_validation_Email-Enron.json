@@ -1,0 +1,70 @@
+{
+  "fp32": {
+    "precision": "fp32",
+    "time_5_batches_s": 0.5667,
+    "nodes_per_sec": 4517.2,
+    "peak_alloc_mib": 373.58,
+    "max_loss_diff_vs_fp32": 0.0,
+    "eval_score_pearson_vs_fp32": 1.0,
+    "nan_grad_tensors": 0,
+    "non_finite_scores": 0,
+    "losses": [
+      37.824505,
+      9.870059,
+      9.52306,
+      8.172253,
+      8.283594
+    ]
+  },
+  "tf32": {
+    "precision": "tf32",
+    "time_5_batches_s": 0.274,
+    "nodes_per_sec": 9343.7,
+    "peak_alloc_mib": 374.53,
+    "max_loss_diff_vs_fp32": 6.67572021484375e-05,
+    "eval_score_pearson_vs_fp32": 1.0,
+    "nan_grad_tensors": 0,
+    "non_finite_scores": 0,
+    "losses": [
+      37.824471,
+      9.870053,
+      9.522993,
+      8.172213,
+      8.283648
+    ]
+  },
+  "bf16": {
+    "precision": "bf16",
+    "time_5_batches_s": 0.5302,
+    "nodes_per_sec": 4828.8,
+    "peak_alloc_mib": 309.45,
+    "max_loss_diff_vs_fp32": 0.0007305145263671875,
+    "eval_score_pearson_vs_fp32": 1.0,
+    "nan_grad_tensors": 0,
+    "non_finite_scores": 0,
+    "losses": [
+      37.824249,
+      9.86937,
+      9.52379,
+      8.172744,
+      8.283605
+    ]
+  },
+  "fp16": {
+    "precision": "fp16",
+    "time_5_batches_s": 0.4512,
+    "nodes_per_sec": 5674.1,
+    "peak_alloc_mib": 309.45,
+    "max_loss_diff_vs_fp32": 0.17975997924804688,
+    "eval_score_pearson_vs_fp32": 0.99982,
+    "nan_grad_tensors": 1,
+    "non_finite_scores": 0,
+    "losses": [
+      37.824474,
+      10.049819,
+      9.681231,
+      8.288113,
+      8.344927
+    ]
+  }
+}

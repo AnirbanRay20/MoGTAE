@@ -1,0 +1,24 @@
+track: track1
+display_name: Email-Enron
+provider: Stanford SNAP
+source_url: https://snap.stanford.edu/data/email-Enron.html
+download_url: https://snap.stanford.edu/data/email-Enron.txt.gz
+archive: datasets/raw/email-Enron.txt.gz
+archive_bytes: 1055993
+archive_sha256: 55CFEAD79B1F0161786179A48796C2A119BD7026A246238B257B6BE9D8B69B68
+processed_npz: datasets/processed/track1_adapted/Email-Enron_injected.npz
+processed_sha256: 67903A385513FA7AEC00AC7F162585CDADF74C1F29930371C635EFC7B3C742AA
+nodes: 36692
+raw_edge_lines: 367662
+clean_undirected_edges: 183831
+injected_undirected_edges: 190235
+self_loops_removed: 0
+features: 14
+anomalies: 1830
+structural_anomalies: 915
+contextual_anomalies: 915
+directed: false
+signed: false
+components: 1065
+lcc_fraction: 0.918347
+label_type: Synthetic injected (seed=42)

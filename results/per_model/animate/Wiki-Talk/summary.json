@@ -1,0 +1,174 @@
+{
+  "dataset": "Wiki-Talk",
+  "num_nodes": 2394385,
+  "raw_edge_lines": 5021410,
+  "target_runs": 1,
+  "completed_runs": 1,
+  "failed_runs": 0,
+  "non_finite_scores_total": 0,
+  "all_score_rows_match": true,
+  "node_coverage_pct": 100.0,
+  "batch_size": 2048,
+  "val_batch_size": 2048,
+  "precision": "tf32",
+  "epoch": 20,
+  "auc_test_rounds": 16,
+  "budget_classification": "reduced_budget_ep20_infer16",
+  "metrics": {
+    "auroc": {
+      "mean": 0.5380176977589269,
+      "std": null,
+      "min": 0.5380176977589269,
+      "max": 0.5380176977589269,
+      "n": 1
+    },
+    "auprc": {
+      "mean": 0.17476587563286927,
+      "std": null,
+      "min": 0.17476587563286927,
+      "max": 0.17476587563286927,
+      "n": 1
+    },
+    "ap": {
+      "mean": 0.1747738801320788,
+      "std": null,
+      "min": 0.1747738801320788,
+      "max": 0.1747738801320788,
+      "n": 1
+    },
+    "best_f1": {
+      "mean": 0.3141201117988005,
+      "std": null,
+      "min": 0.3141201117988005,
+      "max": 0.3141201117988005,
+      "n": 1
+    },
+    "op5_f1": {
+      "mean": 0.3037306482800095,
+      "std": null,
+      "min": 0.3037306482800095,
+      "max": 0.3037306482800095,
+      "n": 1
+    },
+    "op5_precision": {
+      "mean": 0.30374460194288294,
+      "std": null,
+      "min": 0.30374460194288294,
+      "max": 0.30374460194288294,
+      "n": 1
+    },
+    "op5_recall": {
+      "mean": 0.3037166958991063,
+      "std": null,
+      "min": 0.3037166958991063,
+      "max": 0.3037166958991063,
+      "n": 1
+    },
+    "recall_at_k": {
+      "mean": 0.3037166958991063,
+      "std": null,
+      "min": 0.3037166958991063,
+      "max": 0.3037166958991063,
+      "n": 1
+    },
+    "str_auroc": {
+      "mean": 0.14813545574936932,
+      "std": null,
+      "min": 0.14813545574936932,
+      "max": 0.14813545574936932,
+      "n": 1
+    },
+    "attr_auroc": {
+      "mean": 0.925950134689635,
+      "std": null,
+      "min": 0.925950134689635,
+      "max": 0.925950134689635,
+      "n": 1
+    },
+    "final_train_loss": {
+      "mean": 34.815258,
+      "std": null,
+      "min": 34.815258,
+      "max": 34.815258,
+      "n": 1
+    },
+    "best_train_loss": {
+      "mean": 34.815258,
+      "std": null,
+      "min": 34.815258,
+      "max": 34.815258,
+      "n": 1
+    },
+    "train_runtime_sec": {
+      "mean": 3115.909,
+      "std": null,
+      "min": 3115.909,
+      "max": 3115.909,
+      "n": 1
+    },
+    "inference_runtime_sec": {
+      "mean": 1030.514,
+      "std": null,
+      "min": 1030.514,
+      "max": 1030.514,
+      "n": 1
+    },
+    "total_runtime_sec": {
+      "mean": 4146.464,
+      "std": null,
+      "min": 4146.464,
+      "max": 4146.464,
+      "n": 1
+    },
+    "peak_rss_mb": {
+      "mean": 1319.0,
+      "std": null,
+      "min": 1319.0,
+      "max": 1319.0,
+      "n": 1
+    },
+    "peak_vram_alloc_mib": {
+      "mean": 1563.35,
+      "std": null,
+      "min": 1563.35,
+      "max": 1563.35,
+      "n": 1
+    },
+    "peak_vram_reserved_mib": {
+      "mean": 1650.0,
+      "std": null,
+      "min": 1650.0,
+      "max": 1650.0,
+      "n": 1
+    },
+    "gpu_util_mean_pct": {
+      "mean": 90.88,
+      "std": null,
+      "min": 90.88,
+      "max": 90.88,
+      "n": 1
+    },
+    "gpu_util_max_pct": {
+      "mean": 98.0,
+      "std": null,
+      "min": 98.0,
+      "max": 98.0,
+      "n": 1
+    },
+    "gpu_temp_max_c": {
+      "mean": 79.7,
+      "std": null,
+      "min": 79.7,
+      "max": 79.7,
+      "n": 1
+    },
+    "gpu_power_mean_w": {
+      "mean": 67.92,
+      "std": null,
+      "min": 67.92,
+      "max": 67.92,
+      "n": 1
+    }
+  },
+  "timestamp": "2026-12-27T22:18:28.854652"
+}

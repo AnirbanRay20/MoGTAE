@@ -1,0 +1,8 @@
+model_id,model_name,repo_url,local_dir,commit_sha,commit_date,license,redistributable,upstream_modified,local_archive_path
+gadam,GADAM,https://github.com/PasaLab/GADAM.git,GADAM,5e77705f66a9bcb9aecc7cd60b066b069e722130,2024-01-17,MIT,yes,no,local_archive/upstream_repos/GADAM
+gradate,GRADATE,https://github.com/FelixDJC/GRADATE.git,GRADATE,08e5d91869ab662cdc7e638dd1c56c9d3a8a091f,2023-12-01,UNKNOWN,no,no,local_archive/upstream_repos/GRADATE
+nlgad,NLGAD,https://github.com/FelixDJC/NLGAD.git,NLGAD,1f6152461bbb161f2de4c64d86bc0d1d6bcdfce3,2023-12-01,UNKNOWN,no,no,local_archive/upstream_repos/NLGAD
+vgod,VGOD,https://github.com/goldenNormal/vgod-github.git,vgod-github,d09884509759d068e0ee954ebc3f3499f83a64cf,2025-03-17,Apache-2.0,yes,no,local_archive/upstream_repos/vgod-github
+dominant,DOMINANT,https://github.com/kaize0409/GCN_AnomalyDetection_pytorch.git,GCN_AnomalyDetection_pytorch,83fa93931164aee5386fdc74c12a5d5c46a5d62f,2021-09-12,UNKNOWN,no,no,local_archive/upstream_repos/GCN_AnomalyDetection_pytorch
+cola,CoLA,https://github.com/TrustAGI-Lab/CoLA.git,CoLA,c2b5273fe6368509dfc558a485764003f5f18ca3,2021-05-12,MIT,yes,no,local_archive/upstream_repos/CoLA
+animate,ANIMATE,https://github.com/hujingtao/ANIMATE.git,ANIMATE,7fec407d2773bb4e2eac4dc980ef059a06160dc4,2024-07-22,UNKNOWN,no,no,local_archive/upstream_repos/ANIMATE

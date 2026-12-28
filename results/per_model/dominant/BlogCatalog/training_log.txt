@@ -1,0 +1,61 @@
+[2026-12-27 09:30:22] ========================================================================
+[2026-12-27 09:30:22] ORIGINAL DOMINANT (GCN_AnomalyDetection_pytorch) — BlogCatalog
+[2026-12-27 09:30:22] Mode=lowmem | seeds=[1] | epochs=100 | hid=64 | lr=0.005 | dropout=0.3 | alpha=0.8
+[2026-12-27 09:30:22] System: Python=3.10.11 | PyTorch=2.1.2+cpu | threads=12 | RAM avail=2.98 GB | RSS=257.6 MB
+[2026-12-27 09:30:22] Raw archive stats: nodes=88,784, raw_edges=4,186,390, undir_clean=2,093,195, self_loops=0, signed=False
+[2026-12-27 09:30:22] Loaded D:\JIS Group Note\7th SEM\Major Project 1\my working\Experimental_Results\processed_datasets\track1_adapted\BlogCatalog_injected.npz: N=88,784, F=14, anomalies=4,440 (5.001%), neg_feature_entries=721,040 (58.0%)
+[2026-12-27 09:30:22] Built sparse graphs in 0.43s: {'num_nodes': 88784, 'input_edge_pairs': 2108732, 'self_loops_removed': 0, 'unique_undirected_edges': 2108732, 'bidirectional_directed_edges': 4217464, 'isolated_nodes': 0, 'deg_min': 1.0, 'deg_mean': 47.50252151489258, 'deg_max': 9444.0, 'adj_label_nnz': 4306248, 'adj_norm_nnz': 4306248} | RSS=333.9 MB | avail=2.89 GB
+[2026-12-27 09:30:22] Sparse tensors ready (lowmem) | RSS=334.3 MB | avail=2.89 GB
+[2026-12-27 09:30:22] --- Starting BlogCatalog seed=1 (1/1) | avail=2.89 GB ---
+[2026-12-27 09:30:26]   seed=1 epoch=001/100 loss=13.72172 struct=57.36315 attr=2.81137 elapsed=3.3s RSS=436.7MB peak=436.7MB
+[2026-12-27 09:31:31]   seed=1 epoch=020/100 loss=2.75494 struct=4.36606 attr=2.35217 elapsed=68.1s RSS=440.0MB peak=440.0MB
+[2026-12-27 09:32:41]   seed=1 epoch=040/100 loss=2.68793 struct=4.39038 attr=2.26232 elapsed=138.3s RSS=440.0MB peak=440.0MB
+[2026-12-27 09:34:06]   seed=1 epoch=060/100 loss=2.66480 struct=4.37566 attr=2.23709 elapsed=223.5s RSS=436.8MB peak=440.0MB
+[2026-12-27 09:35:26]   seed=1 epoch=080/100 loss=2.64593 struct=4.37409 attr=2.21389 elapsed=304.0s RSS=440.1MB peak=440.1MB
+[2026-12-27 09:36:46]   seed=1 epoch=100/100 loss=2.63076 struct=4.37196 attr=2.19545 elapsed=383.5s RSS=258.6MB peak=440.1MB
+[2026-12-27 09:36:48]   DONE seed=1 | AUROC=0.83808 AUPRC=0.34015 AP=0.34043 BestF1=0.45215 Op5F1=0.44780 StrAUC=0.67535 AttrAUC=0.98347 non_finite=0 time=385.6s peak_RSS=440.1MB
+[2026-12-27 09:36:48]   Saved anomaly_scores.csv (88,784 rows) from seed=1
+[2026-12-27 09:36:48] ALL REQUESTED SEEDS FINISHED for BlogCatalog: n=1 completed.
+[2026-12-27 09:37:07] ========================================================================
+[2026-12-27 09:37:07] ORIGINAL DOMINANT (GCN_AnomalyDetection_pytorch) — BlogCatalog
+[2026-12-27 09:37:07] Mode=lowmem | seeds=[1, 2, 3, 4, 5] | epochs=100 | hid=64 | lr=0.005 | dropout=0.3 | alpha=0.8
+[2026-12-27 09:37:07] System: Python=3.10.11 | PyTorch=2.1.2+cpu | threads=12 | RAM avail=2.29 GB | RSS=257.3 MB
+[2026-12-27 09:37:07] Raw archive stats: nodes=88,784, raw_edges=4,186,390, undir_clean=2,093,195, self_loops=0, signed=False
+[2026-12-27 09:37:07] Loaded D:\JIS Group Note\7th SEM\Major Project 1\my working\Experimental_Results\processed_datasets\track1_adapted\BlogCatalog_injected.npz: N=88,784, F=14, anomalies=4,440 (5.001%), neg_feature_entries=721,040 (58.0%)
+[2026-12-27 09:37:08] Built sparse graphs in 0.79s: {'num_nodes': 88784, 'input_edge_pairs': 2108732, 'self_loops_removed': 0, 'unique_undirected_edges': 2108732, 'bidirectional_directed_edges': 4217464, 'isolated_nodes': 0, 'deg_min': 1.0, 'deg_mean': 47.50252151489258, 'deg_max': 9444.0, 'adj_label_nnz': 4306248, 'adj_norm_nnz': 4306248} | RSS=333.6 MB | avail=2.23 GB
+[2026-12-27 09:37:08] Sparse tensors ready (lowmem) | RSS=334.0 MB | avail=2.24 GB
+[2026-12-27 09:37:08] Resuming: already completed seeds=[1]
+[2026-12-27 09:37:08] Skipping already completed seed 1
+[2026-12-27 09:37:08] --- Starting BlogCatalog seed=2 (2/5) | avail=2.24 GB ---
+[2026-12-27 09:37:15]   seed=2 epoch=001/100 loss=12.40670 struct=50.73404 attr=2.82486 elapsed=6.1s RSS=436.1MB peak=436.1MB
+[2026-12-27 09:39:09]   seed=2 epoch=020/100 loss=2.80991 struct=4.36657 attr=2.42075 elapsed=120.6s RSS=436.1MB peak=436.2MB
+[2026-12-27 09:41:15]   seed=2 epoch=040/100 loss=2.73540 struct=4.35807 attr=2.32973 elapsed=246.4s RSS=436.1MB peak=436.2MB
+[2026-12-27 09:43:22]   seed=2 epoch=060/100 loss=2.72180 struct=4.36115 attr=2.31197 elapsed=373.6s RSS=267.6MB peak=436.3MB
+[2026-12-27 09:45:27]   seed=2 epoch=080/100 loss=2.71281 struct=4.35930 attr=2.30119 elapsed=498.3s RSS=267.7MB peak=436.3MB
+[2026-12-27 09:47:33]   seed=2 epoch=100/100 loss=2.70501 struct=4.36233 attr=2.29069 elapsed=624.8s RSS=243.3MB peak=436.3MB
+[2026-12-27 09:47:36]   DONE seed=2 | AUROC=0.83550 AUPRC=0.29160 AP=0.29184 BestF1=0.41451 Op5F1=0.40207 StrAUC=0.67650 AttrAUC=0.97729 non_finite=0 time=627.6s peak_RSS=436.3MB
+[2026-12-27 09:47:37] --- Starting BlogCatalog seed=3 (3/5) | avail=3.65 GB ---
+[2026-12-27 09:47:43]   seed=3 epoch=001/100 loss=13.19205 struct=54.64145 attr=2.82970 elapsed=6.6s RSS=366.7MB peak=366.7MB
+[2026-12-27 09:49:47]   seed=3 epoch=020/100 loss=2.77818 struct=4.36347 attr=2.38186 elapsed=130.4s RSS=366.7MB peak=366.7MB
+[2026-12-27 09:51:41]   seed=3 epoch=040/100 loss=2.72265 struct=4.41305 attr=2.30005 elapsed=244.1s RSS=244.7MB peak=366.8MB
+[2026-12-27 09:53:27]   seed=3 epoch=060/100 loss=2.70728 struct=4.41305 attr=2.28084 elapsed=350.2s RSS=245.2MB peak=366.8MB
+[2026-12-27 09:55:14]   seed=3 epoch=080/100 loss=2.69688 struct=4.41305 attr=2.26783 elapsed=457.4s RSS=243.3MB peak=366.8MB
+[2026-12-27 09:57:20]   seed=3 epoch=100/100 loss=2.68963 struct=4.41305 attr=2.25878 elapsed=583.4s RSS=243.3MB peak=366.8MB
+[2026-12-27 09:57:21]   DONE seed=3 | AUROC=0.84016 AUPRC=0.29679 AP=0.29702 BestF1=0.41805 Op5F1=0.40860 StrAUC=0.68483 AttrAUC=0.97804 non_finite=0 time=584.7s peak_RSS=366.8MB
+[2026-12-27 09:57:22] --- Starting BlogCatalog seed=4 (4/5) | avail=3.12 GB ---
+[2026-12-27 09:57:25]   seed=4 epoch=001/100 loss=15.61392 struct=66.88539 attr=2.79605 elapsed=3.5s RSS=355.9MB peak=355.9MB
+[2026-12-27 09:58:31]   seed=4 epoch=020/100 loss=2.88883 struct=4.37792 attr=2.51655 elapsed=69.7s RSS=355.9MB peak=355.9MB
+[2026-12-27 09:59:40]   seed=4 epoch=040/100 loss=2.70886 struct=4.38836 attr=2.28898 elapsed=138.8s RSS=355.9MB peak=355.9MB
+[2026-12-27 10:00:50]   seed=4 epoch=060/100 loss=2.66603 struct=4.37714 attr=2.23825 elapsed=208.1s RSS=355.9MB peak=355.9MB
+[2026-12-27 10:01:59]   seed=4 epoch=080/100 loss=2.64864 struct=4.37226 attr=2.21773 elapsed=277.5s RSS=355.9MB peak=355.9MB
+[2026-12-27 10:03:13]   seed=4 epoch=100/100 loss=2.63462 struct=4.36905 attr=2.20101 elapsed=351.7s RSS=221.8MB peak=355.9MB
+[2026-12-27 10:03:15]   DONE seed=4 | AUROC=0.84267 AUPRC=0.32715 AP=0.32742 BestF1=0.44018 Op5F1=0.43586 StrAUC=0.68594 AttrAUC=0.98183 non_finite=0 time=353.2s peak_RSS=355.9MB
+[2026-12-27 10:03:15] --- Starting BlogCatalog seed=5 (5/5) | avail=3.51 GB ---
+[2026-12-27 10:03:20]   seed=5 epoch=001/100 loss=12.06036 struct=49.06978 attr=2.80801 elapsed=5.6s RSS=351.0MB peak=351.0MB
+[2026-12-27 10:05:14]   seed=5 epoch=020/100 loss=2.75393 struct=4.39367 attr=2.34399 elapsed=118.7s RSS=351.0MB peak=351.0MB
+[2026-12-27 10:06:49]   seed=5 epoch=040/100 loss=2.65478 struct=4.37724 attr=2.22416 elapsed=214.0s RSS=351.0MB peak=351.0MB
+[2026-12-27 10:08:45]   seed=5 epoch=060/100 loss=2.62171 struct=4.38238 attr=2.18154 elapsed=330.5s RSS=291.0MB peak=354.3MB
+[2026-12-27 10:10:36]   seed=5 epoch=080/100 loss=2.59499 struct=4.37186 attr=2.15077 elapsed=441.1s RSS=291.0MB peak=354.3MB
+[2026-12-27 10:12:24]   seed=5 epoch=100/100 loss=2.56980 struct=4.37393 attr=2.11877 elapsed=549.1s RSS=291.0MB peak=354.3MB
+[2026-12-27 10:12:26]   DONE seed=5 | AUROC=0.84675 AUPRC=0.31907 AP=0.31932 BestF1=0.43791 Op5F1=0.42933 StrAUC=0.69480 AttrAUC=0.98091 non_finite=0 time=551.5s peak_RSS=354.3MB
+[2026-12-27 10:12:27] ALL REQUESTED SEEDS FINISHED for BlogCatalog: n=5 completed.

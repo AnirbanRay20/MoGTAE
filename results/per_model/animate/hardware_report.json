@@ -1,0 +1,31 @@
+{
+  "timestamp": "2026-12-27T18:47:34.171220",
+  "os": "Windows-10-10.0.26300-SP0",
+  "python_version": "3.10.11 (tags/v3.10.11:7d4cc5a, Apr  5 2023, 00:38:17) [MSC v.1929 64 bit (AMD64)]",
+  "python_executable": "D:\\CODE\\my working\\animate_gpu\\Scripts\\python.exe",
+  "pytorch_version": "2.1.2+cu121",
+  "torch_geometric_version": "2.4.0",
+  "cuda_available": true,
+  "cuda_runtime": "12.1",
+  "cudnn_version": 8801,
+  "selected_device": "cuda:0",
+  "gpus": [
+    {
+      "index": 0,
+      "name": "NVIDIA GeForce RTX 4050 Laptop GPU",
+      "compute_capability": "8.9",
+      "multi_processor_count": 20,
+      "total_vram_gb": 5.997,
+      "total_vram_mib": 6140.5
+    }
+  ],
+  "cpu_physical_cores": 6,
+  "cpu_logical_cores": 12,
+  "system_ram_total_gb": 15.27,
+  "system_ram_available_gb": 2.68,
+  "system_ram_used_pct": 82.4,
+  "disk_c_free_gb": 204.14,
+  "disk_d_free_gb": 164.82,
+  "pyg_gpu_test": "PASS",
+  "cuda_matmul_test": "PASS"
+}

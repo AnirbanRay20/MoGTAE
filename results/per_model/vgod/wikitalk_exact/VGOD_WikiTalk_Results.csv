@@ -1,0 +1,2 @@
+Model,Dataset,Seed,Epochs_Completed,Str_Epochs,AUROC,AUPRC,AP,Best_F1,Op5_F1,Structural_AUROC,Contextual_AUROC,Final_Loss,Elapsed_Sec,Peak_RSS_MB,Peak_VRAM_MB
+VGOD,Wiki-Talk,1,100,10,0.730538,0.158268,0.158276,0.310422,0.257633,0.811016,0.638237,18.654347,6210.478,7851.74,N/A (CPU-only)

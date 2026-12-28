@@ -1,0 +1,53 @@
+[
+  {
+    "model": "NLGAD",
+    "track": "track2",
+    "dataset": "reddit",
+    "seed": 1,
+    "epochs_completed": 40,
+    "select_epoch": 15,
+    "selected_normal_nodes": 8787,
+    "best_epoch": 38,
+    "final_loss": 0.8535958321900095,
+    "best_loss": 0.852500608950409,
+    "auc_test_rounds": 8,
+    "elapsed_sec": 113.156,
+    "peak_rss_mb": 249.49,
+    "hyperparameters": {
+      "embedding_dim": 64,
+      "lr": 0.001,
+      "weight_decay": 0.0,
+      "num_epoch": 40,
+      "select_epoch": 15,
+      "batch_size": 512,
+      "subgraph_size": 4,
+      "readout": "avg",
+      "auc_test_rounds": 8,
+      "negsamp_ratio_patch": 6,
+      "negsamp_ratio_context": 1,
+      "alpha": 0.6,
+      "normality_keep_ratio": 0.8,
+      "sparse_subgraph_slicing": true
+    },
+    "metrics": {
+      "n_nodes": 10984,
+      "n_anomalies": 366,
+      "anomaly_rate": 0.033321,
+      "non_finite_scores": 0,
+      "auroc": 0.5367614742261568,
+      "auprc": 0.035412464147228255,
+      "ap": 0.03570446980063929,
+      "best_f1": 0.07385229540918165,
+      "best_f1_precision": 0.03983634797588286,
+      "best_f1_recall": 0.505464480874317,
+      "best_f1_threshold": 0.014824122190475464,
+      "op5_alert_count": 549,
+      "op5_precision": 0.025500910746812388,
+      "op5_recall": 0.03825136612021858,
+      "op5_f1": 0.030601092896174863,
+      "recall_at_k": 0.0273224043715847,
+      "str_auroc": null,
+      "attr_auroc": null
+    }
+  }
+]

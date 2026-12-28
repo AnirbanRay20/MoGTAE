@@ -1,0 +1,28 @@
+track: track1
+display_name: Epinions
+provider: Stanford SNAP
+source_url: https://snap.stanford.edu/data/soc-sign-epinions.html
+download_url: https://snap.stanford.edu/data/soc-sign-epinions.txt.gz
+archive: datasets/raw/soc-sign-epinions.txt.gz
+archive_bytes: 2972840
+archive_sha256: 214513A32F1375695CEAB7D7581E463EBE44DAA573492DE699B0C5D1CF3DDE60
+processed_npz: datasets/processed/track1_adapted/Epinions_injected.npz
+processed_sha256: A17822EF0699C6D1E2D5B698BDA30E7ED1F31D0B8301B757B5417A05381F0D04
+nodes: 131828
+raw_edge_lines: 841372
+clean_undirected_edges: 711210
+injected_undirected_edges: 734307
+self_loops_removed: 573
+features: 19
+signed_features_added: 5
+anomalies: 6600
+structural_anomalies: 3300
+contextual_anomalies: 3300
+directed: true
+signed: true
+edge_sign_counts:
+  '+1': 717667
+  '-1': 123705
+components: 5816
+lcc_fraction: 0.903678
+label_type: Synthetic injected (seed=42)

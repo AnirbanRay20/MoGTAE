@@ -1,0 +1,22 @@
+display_name: VGOD
+repo_url: https://github.com/goldenNormal/vgod-github.git
+local_dir: vgod-github
+commit: d09884509759d068e0ee954ebc3f3499f83a64cf
+commit_date: '2025-03-17'
+license: Apache-2.0
+redistributable: true
+redistributed_in_repo: false
+reason_not_bundled: Avoids nested .git repo and bundled raw datasets (~28 MB); retrieved
+  cleanly via fetch_baselines.py
+paper_title: 'VGOD: Variance-Based Graph Outlier Detection'
+authors: Yulong Huang et al.
+venue: See upstream repository README
+runners:
+- baselines/vgod/run_vgod.py
+- baselines/vgod/run_vgod_wikitalk.py
+- baselines/vgod/run_vgod_wikitalk_exact.py
+- baselines/vgod/verify_equivalence.py
+environment: environments/vgod
+tracks:
+- track1
+- track2

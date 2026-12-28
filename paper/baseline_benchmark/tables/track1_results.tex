@@ -1,0 +1,32 @@
+\begin{table*}[t]
+\centering
+\caption{Track 1 results (real-world topologies with canonical seed=42 synthetic anomalies). Bold marks highest observed mean per row. $^{\dagger}$Reduced budget (20 epochs, 16 inference rounds). Best F1 is an oracle post-hoc upper bound.}
+\label{tab:track1_results}
+\scriptsize
+\setlength{\tabcolsep}{3.5pt}
+\begin{tabular}{llccccccc}
+\toprule
+Dataset & Metric & GADAM & GRADATE & NLGAD & VGOD & DOMINANT & COLA & ANIMATE \\
+\midrule
+BlogCatalog (88K) & AUROC & 0.5243$\pm$0.0377 (n=5) & 0.8508 (n=1) & 0.8983 (n=1) & 0.5846 (n=1) & 0.8406$\pm$0.0043 (n=5) & \textbf{0.9492$\pm$0.0077 (n=5)} & 0.6404$\pm$0.0962 (n=5) \\
+BlogCatalog (88K) & AUPRC & 0.0783$\pm$0.0300 (n=5) & 0.4090 (n=1) & 0.5480 (n=1) & 0.2132 (n=1) & 0.3150$\pm$0.0205 (n=5) & \textbf{0.7363$\pm$0.0226 (n=5)} & 0.1523$\pm$0.0410 (n=5) \\
+BlogCatalog (88K) & AP & 0.0784$\pm$0.0300 (n=5) & 0.4092 (n=1) & 0.5481 (n=1) & 0.2134 (n=1) & 0.3152$\pm$0.0205 (n=5) & \textbf{0.7363$\pm$0.0226 (n=5)} & 0.1525$\pm$0.0410 (n=5) \\
+BlogCatalog (88K) & Best F1 & 0.1090$\pm$0.0131 (n=5) & 0.4885 (n=1) & 0.5605 (n=1) & 0.3400 (n=1) & 0.4326$\pm$0.0159 (n=5) & \textbf{0.6986$\pm$0.0185 (n=5)} & 0.2089$\pm$0.0577 (n=5) \\
+\midrule
+Email-Enron & AUROC & 0.8044$\pm$0.0287 (n=15) & 0.9495 (n=1) & 0.9438 (n=1) & 0.7217$\pm$0.0052 (n=5) & 0.8715$\pm$0.0136 (n=15) & \textbf{0.9831$\pm$0.0023 (n=15)} & 0.7013$\pm$0.0617 (n=15) \\
+Email-Enron & AUPRC & 0.1842$\pm$0.0566 (n=15) & 0.6335 (n=1) & 0.5726 (n=1) & 0.3009$\pm$0.0171 (n=5) & 0.3751$\pm$0.0356 (n=15) & \textbf{0.8318$\pm$0.0173 (n=15)} & 0.1717$\pm$0.0610 (n=15) \\
+Email-Enron & AP & 0.1844$\pm$0.0566 (n=15) & 0.6337 (n=1) & 0.5729 (n=1) & 0.3010$\pm$0.0171 (n=5) & 0.3757$\pm$0.0356 (n=15) & \textbf{0.8318$\pm$0.0173 (n=15)} & 0.1721$\pm$0.0610 (n=15) \\
+Email-Enron & Best F1 & 0.2522$\pm$0.0294 (n=15) & 0.6341 (n=1) & 0.5947 (n=1) & 0.3606$\pm$0.0137 (n=5) & 0.4823$\pm$0.0453 (n=15) & \textbf{0.7684$\pm$0.0175 (n=15)} & 0.2430$\pm$0.0801 (n=15) \\
+\midrule
+Epinions & AUROC & 0.6765$\pm$0.0277 (n=5) & 0.9150 (n=1) & 0.9247 (n=1) & 0.7398$\pm$0.0140 (n=3) & 0.8557$\pm$0.0046 (n=5) & \textbf{0.9654$\pm$0.0042 (n=5)} & 0.8030$\pm$0.1157 (n=5) \\
+Epinions & AUPRC & 0.0891$\pm$0.0135 (n=5) & 0.4698 (n=1) & 0.4690 (n=1) & 0.5094$\pm$0.0350 (n=3) & 0.3459$\pm$0.0166 (n=5) & \textbf{0.7071$\pm$0.0119 (n=5)} & 0.3089$\pm$0.1524 (n=5) \\
+Epinions & AP & 0.0892$\pm$0.0135 (n=5) & 0.4699 (n=1) & 0.4691 (n=1) & 0.5095$\pm$0.0350 (n=3) & 0.3461$\pm$0.0166 (n=5) & \textbf{0.7071$\pm$0.0119 (n=5)} & 0.3090$\pm$0.1524 (n=5) \\
+Epinions & Best F1 & 0.1556$\pm$0.0138 (n=5) & 0.5215 (n=1) & 0.5169 (n=1) & 0.5741$\pm$0.0083 (n=3) & 0.4425$\pm$0.0180 (n=5) & \textbf{0.7020$\pm$0.0161 (n=5)} & 0.3789$\pm$0.1629 (n=5) \\
+\midrule
+Wiki-Talk & AUROC & 0.6153$\pm$0.0883 (n=3) & 0.8811 (n=1) & 0.8731 (n=1) & 0.7305 (n=1) & 0.9396 (n=1) & \textbf{0.9955 (n=1)} & 0.5380$^{\dagger}$ (n=1) \\
+Wiki-Talk & AUPRC & 0.2554$\pm$0.0442 (n=3) & 0.4673 (n=1) & 0.4241 (n=1) & 0.1583 (n=1) & 0.4054 (n=1) & \textbf{0.9187 (n=1)} & 0.1748$^{\dagger}$ (n=1) \\
+Wiki-Talk & AP & 0.2554$\pm$0.0442 (n=3) & 0.4673 (n=1) & 0.4241 (n=1) & 0.1583 (n=1) & 0.4055 (n=1) & \textbf{0.9187 (n=1)} & 0.1748$^{\dagger}$ (n=1) \\
+Wiki-Talk & Best F1 & 0.3026$\pm$0.0432 (n=3) & 0.5424 (n=1) & 0.4983 (n=1) & 0.3104 (n=1) & 0.4650 (n=1) & \textbf{0.8526 (n=1)} & 0.3141$^{\dagger}$ (n=1) \\
+\bottomrule
+\end{tabular}
+\end{table*}

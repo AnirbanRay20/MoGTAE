@@ -1,0 +1,19 @@
+\section{Proposed Methodology --- MoGTAE-v2 (PENDING INTEGRATION)}
+\textbf{[PENDING VERIFICATION]:} This section is reserved for the final verified implementation of \textbf{MoGTAE-v2} (\emph{Motif-Guided Graph Transformer Autoencoder}; historical identifier \texttt{GTAE-Pattern-V2}). No model source code or experimental metrics for MoGTAE-v2 exist in the current workspace snapshot.
+
+Intended architectural components (to be finalised, mathematically specified, and verified against actual code upon team integration):
+\begin{itemize}
+  \item Structural motif mining and motif-guided attention bias \textit{[PENDING]}
+  \item Positional and structural encodings \textit{[PENDING]}
+  \item Masked feature and/or structure reconstruction objective \textit{[PENDING]}
+  \item Self-paced learning curriculum \textit{[PENDING]}
+  \item Multi-channel anomaly scoring fusion \textit{[PENDING]}
+\end{itemize}
+
+\section{Baseline Benchmark Context}
+Tables~\ref{tab:track1_results} and~\ref{tab:track2_results} reproduce the verified seven-baseline benchmark results (44 cells, 290 seed runs) against which MoGTAE-v2 will be evaluated using identical canonical datasets, zero label leakage, and the shared post-hoc evaluation script (\texttt{scripts/evaluation/evaluate\_metrics.py}).
+\input{tables/track1_results.tex}
+\input{tables/track2_results.tex}
+
+\section{Proposed-Model Results and Ablation Study (PENDING)}
+\textbf{[PENDING]:} Insert verified MoGTAE-v2 metrics (Mean $\pm$ sample SD, $n$ runs, hardware, precision, training budget), structural vs.\ contextual AUROC breakdown, operational top-5\% F1, ablation studies, and runtime/VRAM scaling only after experimental completion. Do not claim superiority over baselines prior to verified evaluation.

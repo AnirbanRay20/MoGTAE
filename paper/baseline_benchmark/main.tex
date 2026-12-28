@@ -1,0 +1,42 @@
+%% Generic Springer Nature journal manuscript template (venue not yet finalised).
+%% Replace with official sn-jnl.cls from Springer Nature when compiling on Overleaf / TeX Live.
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=2.2cm]{geometry}
+\usepackage{amsmath,amssymb}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{hyperref}
+\usepackage{cite}
+\usepackage{float}
+
+\title{A Reproducible Evaluation of Unsupervised Graph Anomaly Detection Methods on Large-Scale Attributed Networks}
+
+\author{
+  [Author 1 Name]$^{1}$ \and [Author 2 Name]$^{1}$ \and [Author 3 Name]$^{1}$ \and [Author 4 Name]$^{1,*}$ \\[6pt]
+  \small $^{1}$Department of Computer Science and Engineering, JIS College of Engineering, Kalyani, West Bengal, India \\
+  \small $^{*}$Corresponding author: \texttt{[corresponding-author@institution]}
+}
+\date{Manuscript Draft (Baseline Benchmark) --- December 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Unsupervised graph anomaly detection (GAD) is central to identifying irregular behaviour in large-scale social, communication, and network graphs. However, comparing existing methods across millions of nodes is impeded by dense $O(N^2)$ memory bottlenecks, legacy library incompatibilities, and inconsistent reporting protocols. We present a reproducible, audited benchmark evaluating seven unmodified upstream GAD baselines—GADAM, GRADATE, NLGAD, VGOD, DOMINANT, CoLA, and ANIMATE—across two evaluation tracks comprising eight datasets (44 executed model--dataset combinations, 290 verified per-seed runs) up to the 2.39-million-node Wiki-Talk network. We document exact scalability adaptations preserving upstream model definitions, including an exact $O(ND^2)$ inner-product structural loss for DOMINANT, an exact algebraic variance identity ($\mathrm{var}_i = 1 - \|\boldsymbol{\mu}_i\|_2^2$) with disk-backed memory mapping for VGOD, and vectorised CSR sampling for CoLA and ANIMATE on a 6\,GB laptop GPU. Under the executed heterogeneous budgets, CoLA achieved the highest observed mean on all 16 Track~1 dataset$\times$metric comparisons (AUROC 0.9492--0.9955), while GADAM led 11 of 12 Track~2 comparisons. We transparently report synthetic-label caveats, unequal training budgets, single-seed variance limits, and upstream implementation anomalies to support rigorous future evaluation of proposed architectures such as MoGTAE-v2.
+\end{abstract}
+
+\noindent\textbf{Keywords:} Graph anomaly detection $\cdot$ Unsupervised learning $\cdot$ Scalability $\cdot$ Reproducibility $\cdot$ Attributed networks $\cdot$ Benchmark
+
+\input{sections/01_intro_related.tex}
+\input{sections/02_method_setup.tex}
+\input{sections/03_results_discussion.tex}
+
+\section*{Declarations}
+\textbf{Funding:} Not applicable / to be completed by authors. \\
+\textbf{Conflict of interest:} The authors declare no competing interests. \\
+\textbf{Availability of data and code:} Benchmark code, configurations, master result tables, and checksums are organised in the MoGTAE repository (\url{https://github.com/AnirbanRay20/MoGTAE}). Raw datasets remain accessible from their original providers. External artefact hosting is pending. \\
+\textbf{Author contributions:} [To be completed by the four project team members.]
+
+\bibliographystyle{unsrt}
+\bibliography{references}
+\end{document}

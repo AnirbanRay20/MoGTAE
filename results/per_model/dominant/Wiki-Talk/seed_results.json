@@ -1,0 +1,29 @@
+[
+  {
+    "dataset": "Wiki-Talk",
+    "model": "DOMINANT (Original)",
+    "seed": 1,
+    "epochs_completed": 100,
+    "final_train_loss": 2.034171,
+    "final_struct_loss": 1.72501,
+    "final_attr_loss": 2.111461,
+    "auroc": 0.93965,
+    "auprc": 0.405448,
+    "ap": 0.405463,
+    "best_f1": 0.465022,
+    "best_f1_precision": 0.630751,
+    "best_f1_recall": 0.368262,
+    "best_f1_threshold": 7.088869,
+    "op5_alert_count": 119719,
+    "op5_precision": 0.458073,
+    "op5_recall": 0.458031,
+    "op5_f1": 0.458052,
+    "recall_at_k": 0.458031,
+    "str_auroc": 0.872331,
+    "attr_auroc": 0.984422,
+    "non_finite_scores": 0,
+    "runtime_sec": 4927.36,
+    "peak_rss_mb": 1045.61,
+    "status": "COMPLETED"
+  }
+]

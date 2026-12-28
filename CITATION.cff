@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+title: "MoGTAE: Motif-Guided Graph Transformer Autoencoder (Baseline Benchmark Release)"
+message: "If you use this benchmark repository or reproducibility suite, please cite it using the metadata below. Note that the proposed MoGTAE-v2 model implementation and peer-reviewed publication are pending."
+type: software
+authors:
+  - family-names: "[Surname 1]"
+    given-names: "[Given Name 1]"
+    affiliation: "Department of Computer Science and Engineering, JIS College of Engineering, Kalyani, West Bengal, India"
+  - family-names: "[Surname 2]"
+    given-names: "[Given Name 2]"
+    affiliation: "Department of Computer Science and Engineering, JIS College of Engineering, Kalyani, West Bengal, India"
+  - family-names: "[Surname 3]"
+    given-names: "[Given Name 3]"
+    affiliation: "Department of Computer Science and Engineering, JIS College of Engineering, Kalyani, West Bengal, India"
+  - family-names: "[Surname 4]"
+    given-names: "[Given Name 4]"
+    affiliation: "Department of Computer Science and Engineering, JIS College of Engineering, Kalyani, West Bengal, India"
+repository-code: "https://github.com/AnirbanRay20/MoGTAE"
+version: "0.1.0-baseline"
+date-released: "2026-12-28"
+keywords:
+  - graph-anomaly-detection
+  - graph-transformer
+  - autoencoder
+  - motif-mining
+  - unsupervised-learning
+  - reproducible-research
+notes: "Unpublished academic research software (Major Project 1, Academic Session 2026-2027). Do not cite a DOI until officially assigned."

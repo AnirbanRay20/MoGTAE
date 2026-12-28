@@ -1,0 +1,11 @@
+{
+  "model": "VGOD",
+  "dataset": "Wiki-Talk",
+  "emb_dim": 128,
+  "status": "OOM / Memory-Infeasible (Original emb_dim=128)",
+  "start_avail_ram_mb": 5912.2,
+  "loaded_rss_mb": 654.3,
+  "loaded_avail_ram_mb": 5497.6,
+  "estimated_single_msg_tensor_mb": 6128.7,
+  "reason": "Pre-flight memory safety abort: available RAM (5497.6 MB) is less than 1.15x a single VGOD CovConv forward message tensor (6128.7 MB; full forward+backward requires >13483 MB). vgod-github/train_sep.py has no mini-batch mode."
+}

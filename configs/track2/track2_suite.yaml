@@ -1,0 +1,17 @@
+source_archive: local_archive/upstream_repos/GADAM/data/data.rar
+datasets:
+- BlogCatalog_5K
+- books
+- disney
+- reddit
+executed_models:
+- gadam
+- gradate
+- nlgad
+- vgod
+not_executed_models:
+- dominant
+- cola
+- animate
+notes: BlogCatalog_5K contains PyGOD synthetic injected anomalies; books, disney,
+  and reddit contain organic real-world anomalies.

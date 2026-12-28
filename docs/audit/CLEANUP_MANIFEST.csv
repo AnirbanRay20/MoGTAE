@@ -1,0 +1,16 @@
+path,action,category,file_count,size_bytes,reason
+CoLA_GPU/__pycache__,DELETED_CACHE,REGENERATE,2,46380,Regenerable Python bytecode cache
+Experimental_Results/configurations/__pycache__,DELETED_CACHE,REGENERATE,1,4439,Regenerable Python bytecode cache
+CoLA_GPU,REMOVED_EMPTY_DIR,SAFE_TO_REMOVE,0,0,Empty leftover or scaffold directory after relocation
+DOMINANT_Results,REMOVED_EMPTY_DIR,SAFE_TO_REMOVE,0,0,Empty leftover or scaffold directory after relocation
+Experimental_Results,REMOVED_EMPTY_DIR,SAFE_TO_REMOVE,0,0,Empty leftover or scaffold directory after relocation
+configurations,REMOVED_EMPTY_DIR,SAFE_TO_REMOVE,0,0,Empty leftover or scaffold directory after relocation
+documentation,REMOVED_EMPTY_DIR,SAFE_TO_REMOVE,0,0,Empty leftover or scaffold directory after relocation
+experiments,REMOVED_EMPTY_DIR,SAFE_TO_REMOVE,0,0,Empty leftover or scaffold directory after relocation
+results/raw,REMOVED_EMPTY_DIR,SAFE_TO_REMOVE,0,0,Empty leftover or scaffold directory after relocation
+results/verified,REMOVED_EMPTY_DIR,SAFE_TO_REMOVE,0,0,Empty leftover or scaffold directory after relocation
+results/VGOD,REMOVED_EMPTY_DIR,SAFE_TO_REMOVE,0,0,Empty leftover or scaffold directory after relocation
+results/CoLA,REMOVED_EMPTY_DIR,SAFE_TO_REMOVE,0,0,Empty leftover or scaffold directory after relocation
+results/ANIMATE_GPU_Track1,REMOVED_EMPTY_DIR,SAFE_TO_REMOVE,0,0,Empty leftover or scaffold directory after relocation
+results/wikitalk_only,REMOVED_EMPTY_DIR,SAFE_TO_REMOVE,0,0,Empty leftover or scaffold directory after relocation
+scripts/preprocessing,REMOVED_EMPTY_DIR,SAFE_TO_REMOVE,0,0,Empty leftover or scaffold directory after relocation

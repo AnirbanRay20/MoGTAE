@@ -1,0 +1,31 @@
+model: CoLA (Original TrustAGI-Lab/CoLA)
+upstream_repo_url: https://github.com/TrustAGI-Lab/CoLA
+upstream_commit: c2b5273fe6368509dfc558a485764003f5f18ca3
+upstream_files_modified: false
+dataset: BlogCatalog
+injection_seed: 42
+training_seeds:
+- 1
+- 2
+- 3
+- 4
+- 5
+num_epoch: 400
+auc_test_rounds: 256
+lr: 0.003
+weight_decay: 0.0
+optimizer: Adam
+embedding_dim: 64
+subgraph_size: 4
+negsamp_ratio: 1
+readout: avg
+batch_size: 2048
+precision: FP32
+graph_device: cuda:0
+model_device: cuda:0
+gpu_name: NVIDIA GeForce RTX 4050 Laptop GPU
+pytorch_version: 2.1.2+cu121
+cuda_version: '12.1'
+budget_classification: full_budget
+feature_preprocessing: zscore_preserved_signed_features
+timestamp: '2026-12-27T16:58:11.736939'

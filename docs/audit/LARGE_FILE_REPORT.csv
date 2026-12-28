@@ -1,0 +1,182 @@
+file_path,scope,size_mb,category
+local_archive/environments/animate_gpu_venv/Lib/site-packages/torch/lib/torch_cuda.dll,EXCLUDED_LOCAL,877.83,Virtual Environment
+local_archive/environments/cola_gpu_env/Lib/site-packages/torch/lib/torch_cuda.dll,EXCLUDED_LOCAL,877.83,Virtual Environment
+local_archive/environments/cola_gpu_env/Lib/site-packages/torch/lib/cudnn_cnn_infer64_8.dll,EXCLUDED_LOCAL,577.88,Virtual Environment
+local_archive/environments/animate_gpu_venv/Lib/site-packages/torch/lib/cudnn_cnn_infer64_8.dll,EXCLUDED_LOCAL,577.88,Virtual Environment
+local_archive/environments/animate_gpu_venv/Lib/site-packages/torch/lib/dnnl.lib,EXCLUDED_LOCAL,532.44,Virtual Environment
+local_archive/environments/cpu_environments/gadam_env/Lib/site-packages/torch/lib/dnnl.lib,EXCLUDED_LOCAL,532.44,Virtual Environment
+local_archive/environments/cpu_environments/nlgad_env/Lib/site-packages/torch/lib/dnnl.lib,EXCLUDED_LOCAL,532.44,Virtual Environment
+local_archive/environments/cola_gpu_env/Lib/site-packages/torch/lib/dnnl.lib,EXCLUDED_LOCAL,532.44,Virtual Environment
+local_archive/extracted_raw_and_bins/gadam_bins/data/ACM.bin,EXCLUDED_LOCAL,526.82,Extracted Data
+local_archive/environments/animate_gpu_venv/Lib/site-packages/torch/lib/cublasLt64_12.dll,EXCLUDED_LOCAL,513.86,Virtual Environment
+local_archive/environments/cola_gpu_env/Lib/site-packages/torch/lib/cublasLt64_12.dll,EXCLUDED_LOCAL,513.86,Virtual Environment
+local_archive/environments/cola_gpu_env/Lib/site-packages/torch/lib/cusparse64_12.dll,EXCLUDED_LOCAL,250.19,Virtual Environment
+local_archive/environments/animate_gpu_venv/Lib/site-packages/torch/lib/cusparse64_12.dll,EXCLUDED_LOCAL,250.19,Virtual Environment
+local_archive/environments/animate_gpu_venv/Lib/site-packages/torch/lib/torch_cpu.dll,EXCLUDED_LOCAL,239.92,Virtual Environment
+local_archive/environments/cola_gpu_env/Lib/site-packages/torch/lib/torch_cpu.dll,EXCLUDED_LOCAL,239.92,Virtual Environment
+local_archive/environments/cpu_environments/nlgad_env/Lib/site-packages/torch/lib/torch_cpu.dll,EXCLUDED_LOCAL,239.92,Virtual Environment
+local_archive/environments/cpu_environments/gadam_env/Lib/site-packages/torch/lib/torch_cpu.dll,EXCLUDED_LOCAL,239.92,Virtual Environment
+local_archive/environments/cpu_environments/_wheelhouse/torch-2.1.2+cpu-cp310-cp310-win_amd64.whl,EXCLUDED_LOCAL,185.39,Virtual Environment
+local_archive/environments/animate_gpu_venv/Lib/site-packages/torch/lib/cufft64_11.dll,EXCLUDED_LOCAL,181.53,Virtual Environment
+local_archive/environments/cola_gpu_env/Lib/site-packages/torch/lib/cufft64_11.dll,EXCLUDED_LOCAL,181.53,Virtual Environment
+local_archive/extracted_raw_and_bins/gadam_bins/data/BlogCatalog.bin,EXCLUDED_LOCAL,167.67,Extracted Data
+local_archive/environments/animate_gpu_venv/Lib/site-packages/torch/lib/cudnn_adv_infer64_8.dll,EXCLUDED_LOCAL,119.49,Virtual Environment
+local_archive/environments/cola_gpu_env/Lib/site-packages/torch/lib/cudnn_adv_infer64_8.dll,EXCLUDED_LOCAL,119.49,Virtual Environment
+local_archive/environments/animate_gpu_venv/Lib/site-packages/torch/lib/cudnn_adv_train64_8.dll,EXCLUDED_LOCAL,113.19,Virtual Environment
+local_archive/environments/cola_gpu_env/Lib/site-packages/torch/lib/cudnn_adv_train64_8.dll,EXCLUDED_LOCAL,113.19,Virtual Environment
+local_archive/environments/cola_gpu_env/Lib/site-packages/torch/lib/cusolver64_11.dll,EXCLUDED_LOCAL,105.09,Virtual Environment
+local_archive/environments/animate_gpu_venv/Lib/site-packages/torch/lib/cusolver64_11.dll,EXCLUDED_LOCAL,105.09,Virtual Environment
+local_archive/environments/cola_gpu_env/Lib/site-packages/torch/lib/cublas64_12.dll,EXCLUDED_LOCAL,93.52,Virtual Environment
+local_archive/environments/animate_gpu_venv/Lib/site-packages/torch/lib/cublas64_12.dll,EXCLUDED_LOCAL,93.52,Virtual Environment
+local_archive/environments/cola_gpu_env/Lib/site-packages/torch/lib/cudnn_cnn_train64_8.dll,EXCLUDED_LOCAL,92.72,Virtual Environment
+local_archive/environments/animate_gpu_venv/Lib/site-packages/torch/lib/cudnn_cnn_train64_8.dll,EXCLUDED_LOCAL,92.72,Virtual Environment
+local_archive/environments/cola_gpu_env/Lib/site-packages/torch/lib/cudnn_ops_infer64_8.dll,EXCLUDED_LOCAL,85.46,Virtual Environment
+local_archive/environments/animate_gpu_venv/Lib/site-packages/torch/lib/cudnn_ops_infer64_8.dll,EXCLUDED_LOCAL,85.46,Virtual Environment
+local_archive/environments/cola_gpu_env/Lib/site-packages/torch/lib/cusolverMg64_11.dll,EXCLUDED_LOCAL,73.44,Virtual Environment
+local_archive/environments/animate_gpu_venv/Lib/site-packages/torch/lib/cusolverMg64_11.dll,EXCLUDED_LOCAL,73.44,Virtual Environment
+datasets/processed/track1_adapted/Wiki-Talk_injected.npz,EXCLUDED_LOCAL,70.74,Processed Dataset
+local_archive/large_model_artifacts/cola/Wiki-Talk/anomaly_scores/seed_1_scores.csv,EXCLUDED_LOCAL,69.54,Model Output (Large)
+local_archive/environments/cola_gpu_env/Lib/site-packages/torch/lib/cudnn_ops_train64_8.dll,EXCLUDED_LOCAL,66.92,Virtual Environment
+local_archive/environments/animate_gpu_venv/Lib/site-packages/torch/lib/cudnn_ops_train64_8.dll,EXCLUDED_LOCAL,66.92,Virtual Environment
+local_archive/large_model_artifacts/animate/Wiki-Talk/anomaly_scores/seed_1_scores.csv,EXCLUDED_LOCAL,65.95,Model Output (Large)
+local_archive/extracted_raw_and_bins/wiki-Talk/wiki-Talk.txt,EXCLUDED_LOCAL,63.39,Extracted Data
+local_archive/environments/animate_gpu_venv/Lib/site-packages/torch/lib/curand64_10.dll,EXCLUDED_LOCAL,60.56,Virtual Environment
+local_archive/environments/cola_gpu_env/Lib/site-packages/torch/lib/curand64_10.dll,EXCLUDED_LOCAL,60.56,Virtual Environment
+local_archive/extracted_raw_and_bins/gadam_bins/data/Citeseer.bin,EXCLUDED_LOCAL,47.22,Extracted Data
+local_archive/quarantined_duplicate_my_working/my working/DOMINANT_Results/Wiki-Talk/anomaly_scores.csv,EXCLUDED_LOCAL,46.92,Verified Duplicate
+local_archive/large_model_artifacts/dominant/Wiki-Talk/anomaly_scores.csv,EXCLUDED_LOCAL,46.92,Model Output (Large)
+local_archive/extracted_raw_and_bins/BlogCatalog/BlogCatalog-dataset/data/edges.csv,EXCLUDED_LOCAL,44.77,Extracted Data
+local_archive/environments/animate_gpu_venv/Lib/site-packages/torch/lib/nvrtc64_120_0.dll,EXCLUDED_LOCAL,40.21,Virtual Environment
+local_archive/environments/cola_gpu_env/Lib/site-packages/torch/lib/nvrtc64_120_0.dll,EXCLUDED_LOCAL,40.21,Virtual Environment
+local_archive/extracted_raw_and_bins/gadam_bins/data/Pubmed.bin,EXCLUDED_LOCAL,39.39,Extracted Data
+local_archive/environments/cpu_environments/nlgad_env/Lib/site-packages/torch/lib/libprotoc.lib,EXCLUDED_LOCAL,37.8,Virtual Environment
+local_archive/environments/cola_gpu_env/Lib/site-packages/torch/lib/libprotoc.lib,EXCLUDED_LOCAL,37.8,Virtual Environment
+local_archive/environments/animate_gpu_venv/Lib/site-packages/torch/lib/libprotoc.lib,EXCLUDED_LOCAL,37.8,Virtual Environment
+local_archive/environments/cpu_environments/gadam_env/Lib/site-packages/torch/lib/libprotoc.lib,EXCLUDED_LOCAL,37.8,Virtual Environment
+local_archive/environments/cpu_environments/vgod_env/Lib/site-packages/numpy.libs/libopenblas64__v0.3.23-293-gc2f4bdbb-gcc_10_3_0-2bde3a66a51006b2b53eb373ff767a3f.dll,EXCLUDED_LOCAL,36.4,Virtual Environment
+local_archive/environments/cola_gpu_env/Lib/site-packages/numpy.libs/libopenblas64__v0.3.23-293-gc2f4bdbb-gcc_10_3_0-2bde3a66a51006b2b53eb373ff767a3f.dll,EXCLUDED_LOCAL,36.4,Virtual Environment
+local_archive/environments/animate_gpu_venv/Lib/site-packages/numpy.libs/libopenblas64__v0.3.23-293-gc2f4bdbb-gcc_10_3_0-2bde3a66a51006b2b53eb373ff767a3f.dll,EXCLUDED_LOCAL,36.4,Virtual Environment
+local_archive/environments/cpu_environments/gradate_env/Lib/site-packages/numpy.libs/libopenblas64__v0.3.23-293-gc2f4bdbb-gcc_10_3_0-2bde3a66a51006b2b53eb373ff767a3f.dll,EXCLUDED_LOCAL,36.4,Virtual Environment
+local_archive/environments/cpu_environments/gadam_env/Lib/site-packages/numpy.libs/libopenblas64__v0.3.23-293-gc2f4bdbb-gcc_10_3_0-2bde3a66a51006b2b53eb373ff767a3f.dll,EXCLUDED_LOCAL,36.4,Virtual Environment
+local_archive/environments/cpu_environments/nlgad_env/Lib/site-packages/numpy.libs/libopenblas64__v0.3.23-293-gc2f4bdbb-gcc_10_3_0-2bde3a66a51006b2b53eb373ff767a3f.dll,EXCLUDED_LOCAL,36.4,Virtual Environment
+local_archive/environments/cola_gpu_env/Lib/site-packages/torch/lib/libprotobuf.lib,EXCLUDED_LOCAL,36.04,Virtual Environment
+local_archive/environments/cpu_environments/nlgad_env/Lib/site-packages/torch/lib/libprotobuf.lib,EXCLUDED_LOCAL,36.04,Virtual Environment
+local_archive/environments/cpu_environments/gradate_env/Lib/site-packages/torch/lib/libprotobuf.lib,EXCLUDED_LOCAL,36.04,Virtual Environment
+local_archive/environments/cpu_environments/gadam_env/Lib/site-packages/torch/lib/libprotobuf.lib,EXCLUDED_LOCAL,36.04,Virtual Environment
+local_archive/environments/animate_gpu_venv/Lib/site-packages/torch/lib/libprotobuf.lib,EXCLUDED_LOCAL,36.04,Virtual Environment
+local_archive/environments/animate_gpu_venv/Lib/site-packages/torch/lib/nvJitLink_120_0.dll,EXCLUDED_LOCAL,32.79,Virtual Environment
+local_archive/environments/cola_gpu_env/Lib/site-packages/torch/lib/nvJitLink_120_0.dll,EXCLUDED_LOCAL,32.79,Virtual Environment
+local_archive/environments/cpu_environments/gadam_env/Lib/site-packages/torch/lib/torch_cpu.lib,EXCLUDED_LOCAL,27.28,Virtual Environment
+local_archive/environments/animate_gpu_venv/Lib/site-packages/torch/lib/torch_cpu.lib,EXCLUDED_LOCAL,27.28,Virtual Environment
+local_archive/environments/cola_gpu_env/Lib/site-packages/torch/lib/torch_cpu.lib,EXCLUDED_LOCAL,27.28,Virtual Environment
+local_archive/environments/cpu_environments/nlgad_env/Lib/site-packages/torch/lib/torch_cpu.lib,EXCLUDED_LOCAL,27.28,Virtual Environment
+local_archive/large_model_artifacts/animate/Epinions/checkpoints/seed_4_ckpt.pt,EXCLUDED_LOCAL,24.98,Model Output (Large)
+local_archive/large_model_artifacts/animate/Epinions/checkpoints/seed_1_ckpt.pt,EXCLUDED_LOCAL,24.98,Model Output (Large)
+local_archive/large_model_artifacts/animate/Epinions/checkpoints/seed_3_ckpt.pt,EXCLUDED_LOCAL,24.98,Model Output (Large)
+local_archive/large_model_artifacts/animate/Epinions/checkpoints/seed_5_ckpt.pt,EXCLUDED_LOCAL,24.98,Model Output (Large)
+local_archive/large_model_artifacts/animate/Epinions/checkpoints/seed_2_ckpt.pt,EXCLUDED_LOCAL,24.98,Model Output (Large)
+local_archive/large_model_artifacts/animate/Email-Enron/checkpoints/seed_1_ckpt.pt,EXCLUDED_LOCAL,24.95,Model Output (Large)
+local_archive/large_model_artifacts/animate/Email-Enron/checkpoints/seed_10_ckpt.pt,EXCLUDED_LOCAL,24.95,Model Output (Large)
+local_archive/large_model_artifacts/animate/BlogCatalog/checkpoints/seed_5_ckpt.pt,EXCLUDED_LOCAL,24.95,Model Output (Large)
+local_archive/large_model_artifacts/animate/BlogCatalog/checkpoints/seed_3_ckpt.pt,EXCLUDED_LOCAL,24.95,Model Output (Large)
+local_archive/large_model_artifacts/animate/Email-Enron/checkpoints/seed_3_ckpt.pt,EXCLUDED_LOCAL,24.95,Model Output (Large)
+local_archive/large_model_artifacts/animate/Wiki-Talk/checkpoints/seed_1_ckpt.pt,EXCLUDED_LOCAL,24.95,Model Output (Large)
+local_archive/large_model_artifacts/animate/Email-Enron/checkpoints/seed_7_ckpt.pt,EXCLUDED_LOCAL,24.95,Model Output (Large)
+local_archive/large_model_artifacts/animate/Email-Enron/checkpoints/seed_9_ckpt.pt,EXCLUDED_LOCAL,24.95,Model Output (Large)
+local_archive/large_model_artifacts/animate/BlogCatalog/checkpoints/seed_2_ckpt.pt,EXCLUDED_LOCAL,24.95,Model Output (Large)
+local_archive/large_model_artifacts/animate/Email-Enron/checkpoints/seed_15_ckpt.pt,EXCLUDED_LOCAL,24.95,Model Output (Large)
+local_archive/large_model_artifacts/animate/Email-Enron/checkpoints/seed_2_ckpt.pt,EXCLUDED_LOCAL,24.95,Model Output (Large)
+local_archive/large_model_artifacts/animate/Email-Enron/checkpoints/seed_14_ckpt.pt,EXCLUDED_LOCAL,24.95,Model Output (Large)
+local_archive/large_model_artifacts/animate/Email-Enron/checkpoints/seed_8_ckpt.pt,EXCLUDED_LOCAL,24.95,Model Output (Large)
+local_archive/large_model_artifacts/animate/Email-Enron/checkpoints/seed_12_ckpt.pt,EXCLUDED_LOCAL,24.95,Model Output (Large)
+local_archive/large_model_artifacts/animate/Email-Enron/checkpoints/seed_13_ckpt.pt,EXCLUDED_LOCAL,24.95,Model Output (Large)
+local_archive/large_model_artifacts/animate/Email-Enron/checkpoints/seed_11_ckpt.pt,EXCLUDED_LOCAL,24.95,Model Output (Large)
+local_archive/large_model_artifacts/animate/BlogCatalog/checkpoints/seed_1_ckpt.pt,EXCLUDED_LOCAL,24.95,Model Output (Large)
+local_archive/large_model_artifacts/animate/BlogCatalog/checkpoints/seed_4_ckpt.pt,EXCLUDED_LOCAL,24.95,Model Output (Large)
+local_archive/large_model_artifacts/animate/Email-Enron/checkpoints/seed_4_ckpt.pt,EXCLUDED_LOCAL,24.95,Model Output (Large)
+local_archive/large_model_artifacts/animate/Email-Enron/checkpoints/seed_6_ckpt.pt,EXCLUDED_LOCAL,24.95,Model Output (Large)
+local_archive/large_model_artifacts/animate/Email-Enron/checkpoints/seed_5_ckpt.pt,EXCLUDED_LOCAL,24.95,Model Output (Large)
+local_archive/upstream_repos/GADAM/.git/objects/pack/pack-3878ee6e994f41a1ead7c2dfbbf5ad7af0f85e69.pack,EXCLUDED_LOCAL,20.51,Upstream Repository
+local_archive/environments/animate_gpu_venv/Lib/site-packages/torch/lib/kineto.lib,EXCLUDED_LOCAL,20.3,Virtual Environment
+local_archive/environments/cpu_environments/nlgad_env/Lib/site-packages/torch/lib/kineto.lib,EXCLUDED_LOCAL,20.3,Virtual Environment
+local_archive/environments/cola_gpu_env/Lib/site-packages/torch/lib/kineto.lib,EXCLUDED_LOCAL,20.3,Virtual Environment
+local_archive/environments/cpu_environments/gradate_env/Lib/site-packages/torch/lib/kineto.lib,EXCLUDED_LOCAL,20.3,Virtual Environment
+local_archive/environments/cpu_environments/gadam_env/Lib/site-packages/torch/lib/kineto.lib,EXCLUDED_LOCAL,20.3,Virtual Environment
+local_archive/environments/cola_gpu_env/Lib/site-packages/scipy.libs/libscipy_openblas-f07f5a5d207a3a47104dca54d6d0c86a.dll,EXCLUDED_LOCAL,19.22,Virtual Environment
+local_archive/environments/animate_gpu_venv/Lib/site-packages/scipy.libs/libscipy_openblas-f07f5a5d207a3a47104dca54d6d0c86a.dll,EXCLUDED_LOCAL,19.22,Virtual Environment
+local_archive/environments/cpu_environments/nlgad_env/Lib/site-packages/scipy.libs/libscipy_openblas-f07f5a5d207a3a47104dca54d6d0c86a.dll,EXCLUDED_LOCAL,19.22,Virtual Environment
+local_archive/environments/cpu_environments/gradate_env/Lib/site-packages/scipy.libs/libscipy_openblas-f07f5a5d207a3a47104dca54d6d0c86a.dll,EXCLUDED_LOCAL,19.22,Virtual Environment
+local_archive/environments/cpu_environments/gadam_env/Lib/site-packages/scipy.libs/libscipy_openblas-f07f5a5d207a3a47104dca54d6d0c86a.dll,EXCLUDED_LOCAL,19.22,Virtual Environment
+local_archive/environments/cpu_environments/vgod_env/Lib/site-packages/scipy.libs/libscipy_openblas-f07f5a5d207a3a47104dca54d6d0c86a.dll,EXCLUDED_LOCAL,19.22,Virtual Environment
+local_archive/large_model_artifacts/cola/Wiki-Talk/checkpoints/seed_1_inf_ckpt.pt,EXCLUDED_LOCAL,18.27,Model Output (Large)
+local_archive/large_model_artifacts/animate/Wiki-Talk/anomaly_scores/seed_1_scores.npy,EXCLUDED_LOCAL,18.27,Model Output (Large)
+local_archive/large_model_artifacts/animate/Wiki-Talk/checkpoints/seed_1_inf_ckpt.pt,EXCLUDED_LOCAL,18.27,Model Output (Large)
+local_archive/large_model_artifacts/cola/Wiki-Talk/anomaly_scores/seed_1_scores.npy,EXCLUDED_LOCAL,18.27,Model Output (Large)
+datasets/raw/wiki-Talk.txt.gz,EXCLUDED_LOCAL,16.16,Raw Dataset
+local_archive/quarantined_duplicate_my_working/my working/Datasets/wiki-Talk.txt.gz,EXCLUDED_LOCAL,16.16,Verified Duplicate
+local_archive/extracted_raw_and_bins/gadam_bins/data/Cora.bin,EXCLUDED_LOCAL,15.03,Extracted Data
+local_archive/upstream_repos/vgod-github/.git/objects/pack/pack-cddfe1aa24ce1da9ce50da8fce53af848521b7fa.pack,EXCLUDED_LOCAL,14.26,Upstream Repository
+local_archive/environments/cola_gpu_env/Lib/site-packages/torch/lib/torch_python.dll,EXCLUDED_LOCAL,13.96,Virtual Environment
+local_archive/environments/animate_gpu_venv/Lib/site-packages/torch/lib/torch_python.dll,EXCLUDED_LOCAL,13.96,Virtual Environment
+local_archive/environments/cpu_environments/gradate_env/Lib/site-packages/torch/lib/torch_python.dll,EXCLUDED_LOCAL,13.74,Virtual Environment
+local_archive/environments/cpu_environments/nlgad_env/Lib/site-packages/torch/lib/torch_python.dll,EXCLUDED_LOCAL,13.74,Virtual Environment
+local_archive/environments/cpu_environments/gadam_env/Lib/site-packages/torch/lib/torch_python.dll,EXCLUDED_LOCAL,13.74,Virtual Environment
+local_archive/quarantined_duplicate_my_working/my working/Datasets/BlogCatalog-dataset.zip,EXCLUDED_LOCAL,12.81,Verified Duplicate
+datasets/raw/BlogCatalog-dataset.zip,EXCLUDED_LOCAL,12.81,Raw Dataset
+local_archive/extracted_raw_and_bins/soc-sign-epinions/soc-sign-epinions.txt,EXCLUDED_LOCAL,10.72,Extracted Data
+local_archive/upstream_repos/CoLA/.git/objects/pack/pack-8ab01b5885726715d0b821dfe7b83955f622c45d.pack,EXCLUDED_LOCAL,10.28,Upstream Repository
+local_archive/upstream_repos/GADAM/data/data.rar,EXCLUDED_LOCAL,10.28,Upstream Repository
+local_archive/quarantined_duplicate_my_working/my working/CoLA/.git/objects/pack/pack-8ab01b5885726715d0b821dfe7b83955f622c45d.pack,EXCLUDED_LOCAL,10.28,Verified Duplicate
+local_archive/large_model_artifacts/vgod/wikitalk_exact/VGOD_Wiki-Talk_scores_seed1.npy,EXCLUDED_LOCAL,9.13,Model Output (Large)
+local_archive/large_model_artifacts/wikitalk_only/scores/NLGAD_Wiki-Talk_scores_seed1.npy,EXCLUDED_LOCAL,9.13,Model Output (Large)
+local_archive/large_model_artifacts/wikitalk_only/scores/GADAM_Wiki-Talk_scores_seed1.npy,EXCLUDED_LOCAL,9.13,Model Output (Large)
+local_archive/large_model_artifacts/wikitalk_only/scores/GRADATE_Wiki-Talk_scores_seed1.npy,EXCLUDED_LOCAL,9.13,Model Output (Large)
+local_archive/upstream_repos/GCN_AnomalyDetection_pytorch/data/BlogCatalog.mat,EXCLUDED_LOCAL,8.73,Upstream Repository
+local_archive/large_model_artifacts/animate/Epinions/checkpoints/seed_1_best_model.pt,EXCLUDED_LOCAL,8.65,Model Output (Large)
+local_archive/large_model_artifacts/animate/Epinions/checkpoints/seed_5_best_model.pt,EXCLUDED_LOCAL,8.65,Model Output (Large)
+local_archive/large_model_artifacts/animate/Epinions/checkpoints/seed_3_best_model.pt,EXCLUDED_LOCAL,8.65,Model Output (Large)
+local_archive/large_model_artifacts/animate/Epinions/checkpoints/seed_4_best_model.pt,EXCLUDED_LOCAL,8.65,Model Output (Large)
+local_archive/large_model_artifacts/animate/Epinions/checkpoints/seed_2_best_model.pt,EXCLUDED_LOCAL,8.65,Model Output (Large)
+local_archive/large_model_artifacts/animate/Wiki-Talk/checkpoints/seed_1_best_model.pt,EXCLUDED_LOCAL,8.64,Model Output (Large)
+local_archive/large_model_artifacts/animate/Email-Enron/checkpoints/seed_4_best_model.pt,EXCLUDED_LOCAL,8.64,Model Output (Large)
+local_archive/large_model_artifacts/animate/Email-Enron/checkpoints/seed_15_best_model.pt,EXCLUDED_LOCAL,8.64,Model Output (Large)
+local_archive/large_model_artifacts/animate/Email-Enron/checkpoints/seed_8_best_model.pt,EXCLUDED_LOCAL,8.64,Model Output (Large)
+local_archive/large_model_artifacts/animate/Email-Enron/checkpoints/seed_7_best_model.pt,EXCLUDED_LOCAL,8.64,Model Output (Large)
+local_archive/large_model_artifacts/animate/Email-Enron/checkpoints/seed_9_best_model.pt,EXCLUDED_LOCAL,8.64,Model Output (Large)
+local_archive/large_model_artifacts/animate/BlogCatalog/checkpoints/seed_5_best_model.pt,EXCLUDED_LOCAL,8.64,Model Output (Large)
+local_archive/large_model_artifacts/animate/BlogCatalog/checkpoints/seed_3_best_model.pt,EXCLUDED_LOCAL,8.64,Model Output (Large)
+local_archive/large_model_artifacts/animate/BlogCatalog/checkpoints/seed_2_best_model.pt,EXCLUDED_LOCAL,8.64,Model Output (Large)
+local_archive/large_model_artifacts/animate/Email-Enron/checkpoints/seed_10_best_model.pt,EXCLUDED_LOCAL,8.64,Model Output (Large)
+local_archive/large_model_artifacts/animate/Email-Enron/checkpoints/seed_11_best_model.pt,EXCLUDED_LOCAL,8.64,Model Output (Large)
+local_archive/large_model_artifacts/animate/BlogCatalog/checkpoints/seed_4_best_model.pt,EXCLUDED_LOCAL,8.64,Model Output (Large)
+local_archive/large_model_artifacts/animate/BlogCatalog/checkpoints/seed_1_best_model.pt,EXCLUDED_LOCAL,8.64,Model Output (Large)
+local_archive/large_model_artifacts/animate/Email-Enron/checkpoints/seed_14_best_model.pt,EXCLUDED_LOCAL,8.64,Model Output (Large)
+local_archive/large_model_artifacts/animate/Email-Enron/checkpoints/seed_1_best_model.pt,EXCLUDED_LOCAL,8.64,Model Output (Large)
+local_archive/large_model_artifacts/animate/Email-Enron/checkpoints/seed_2_best_model.pt,EXCLUDED_LOCAL,8.64,Model Output (Large)
+local_archive/large_model_artifacts/animate/Email-Enron/checkpoints/seed_3_best_model.pt,EXCLUDED_LOCAL,8.64,Model Output (Large)
+local_archive/large_model_artifacts/animate/Email-Enron/checkpoints/seed_13_best_model.pt,EXCLUDED_LOCAL,8.64,Model Output (Large)
+local_archive/large_model_artifacts/animate/Email-Enron/checkpoints/seed_12_best_model.pt,EXCLUDED_LOCAL,8.64,Model Output (Large)
+local_archive/large_model_artifacts/animate/Email-Enron/checkpoints/seed_5_best_model.pt,EXCLUDED_LOCAL,8.64,Model Output (Large)
+local_archive/large_model_artifacts/animate/Email-Enron/checkpoints/seed_6_best_model.pt,EXCLUDED_LOCAL,8.64,Model Output (Large)
+local_archive/upstream_repos/GCN_AnomalyDetection_pytorch/data/Flickr.mat,EXCLUDED_LOCAL,8.19,Upstream Repository
+datasets/processed/track1_adapted/BlogCatalog_injected.npz,EXCLUDED_LOCAL,7.69,Processed Dataset
+local_archive/upstream_repos/CoLA/dataset/ACM.mat,EXCLUDED_LOCAL,7.67,Upstream Repository
+local_archive/upstream_repos/GCN_AnomalyDetection_pytorch/data/ACM.mat,EXCLUDED_LOCAL,7.67,Upstream Repository
+local_archive/quarantined_duplicate_my_working/my working/CoLA/dataset/ACM.mat,EXCLUDED_LOCAL,7.67,Verified Duplicate
+local_archive/environments/cpu_environments/gadam_env/Lib/site-packages/PIL/_avif.cp310-win_amd64.pyd,EXCLUDED_LOCAL,7.53,Virtual Environment
+local_archive/quarantined_duplicate_my_working/my working/CoLA/raw_dataset/pubmed/ind.pubmed.allx,EXCLUDED_LOCAL,7.23,Verified Duplicate
+local_archive/upstream_repos/vgod-github/raw_dataset/pubmed/ind.pubmed.allx,EXCLUDED_LOCAL,7.23,Upstream Repository
+local_archive/upstream_repos/CoLA/raw_dataset/pubmed/ind.pubmed.allx,EXCLUDED_LOCAL,7.23,Upstream Repository
+datasets/processed/track1_adapted/Epinions_injected.npz,EXCLUDED_LOCAL,6.96,Processed Dataset
+local_archive/environments/cola_gpu_env/Lib/site-packages/torch/lib/nvrtc-builtins64_121.dll,EXCLUDED_LOCAL,6.68,Virtual Environment
+local_archive/environments/animate_gpu_venv/Lib/site-packages/torch/lib/nvrtc-builtins64_121.dll,EXCLUDED_LOCAL,6.68,Virtual Environment
+local_archive/environments/cpu_environments/gadam_env/Lib/site-packages/dgl/dgl.dll,EXCLUDED_LOCAL,6.16,Virtual Environment
+local_archive/environments/animate_gpu_venv/Lib/site-packages/scipy/optimize/_highspy/_core.cp310-win_amd64.pyd,EXCLUDED_LOCAL,5.51,Virtual Environment
+local_archive/environments/cpu_environments/gadam_env/Lib/site-packages/pydantic_core/_pydantic_core.cp310-win_amd64.pyd,EXCLUDED_LOCAL,5.51,Virtual Environment
+local_archive/environments/cola_gpu_env/Lib/site-packages/scipy/optimize/_highspy/_core.cp310-win_amd64.pyd,EXCLUDED_LOCAL,5.51,Virtual Environment
+local_archive/upstream_repos/ANIMATE/data/Reddit.pt,EXCLUDED_LOCAL,5.33,Upstream Repository
+local_archive/extracted_raw_and_bins/gadam_bins/data/reddit.bin,EXCLUDED_LOCAL,5.33,Extracted Data
+datasets/processed/track2_adapted/Pubmed.npz,EXCLUDED_LOCAL,5.2,Processed Dataset
+local_archive/environments/cpu_environments/_wheelhouse/dgl-2.2.1-cp310-cp310-win_amd64.whl,EXCLUDED_LOCAL,5.09,Virtual Environment
+results/per_model/dominant/BlogCatalog/anomaly_scores.csv,PUBLIC_GIT,1.6,Per-Model Metrics
+results/figures/master_comparison_table.png,PUBLIC_GIT,1.15,Publication Figure

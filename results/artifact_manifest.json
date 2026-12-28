@@ -1,0 +1,2402 @@
+{
+  "project": "MoGTAE",
+  "generated_at": "2026-12-28T11:09:06",
+  "external_artifact_count": 266,
+  "note": "All external artefacts below currently reside locally in gitignored datasets/ or local_archive/. None have been uploaded remotely.",
+  "artifacts": [
+    {
+      "id": "8dca098143d2",
+      "current_local_path": "datasets/processed/track1_adapted/BlogCatalog_injected.npz",
+      "sha256": "AA0E3C11495B9E40461AB35E3DB38BFD39C49291E43F780615CD1FC6B933BC2F",
+      "size_bytes": 8059776,
+      "category": "Processed Dataset",
+      "proposed_storage": "External research storage (Zenodo/OSF/cloud \u2014 not yet uploaded)",
+      "availability_status": "LOCAL_ONLY_NOT_PUBLISHED"
+    },
+    {
+      "id": "2fdbc33a9d80",
+      "current_local_path": "datasets/processed/track1_adapted/BlogCatalog_meta.json",
+      "sha256": "2D2D91AF7E0F58D453317B2A0328BDD91A274F43C682559369A9E7AF79DC1A99",
+      "size_bytes": 2110,
+      "category": "Processed Dataset",
+      "proposed_storage": "External research storage (Zenodo/OSF/cloud \u2014 not yet uploaded)",
+      "availability_status": "LOCAL_ONLY_NOT_PUBLISHED"
+    },
+    {
+      "id": "460fb2b88576",
+      "current_local_path": "datasets/processed/track1_adapted/Email-Enron_injected.npz",
+      "sha256": "67903A385513FA7AEC00AC7F162585CDADF74C1F29930371C635EFC7B3C742AA",
+      "size_bytes": 1427099,
+      "category": "Processed Dataset",
+      "proposed_storage": "External research storage (Zenodo/OSF/cloud \u2014 not yet uploaded)",
+      "availability_status": "LOCAL_ONLY_NOT_PUBLISHED"
+    },
+    {
+      "id": "65d00591cb3c",
+      "current_local_path": "datasets/processed/track1_adapted/Email-Enron_meta.json",
+      "sha256": "0F87495E372689ED67BA121F4C1DD964D017671EED54C172917BA374BA278A9C",
+      "size_bytes": 2113,
+      "category": "Processed Dataset",
+      "proposed_storage": "External research storage (Zenodo/OSF/cloud \u2014 not yet uploaded)",
+      "availability_status": "LOCAL_ONLY_NOT_PUBLISHED"
+    },
+    {
+      "id": "14c68ebe377a",
+      "current_local_path": "datasets/processed/track1_adapted/Epinions_injected.npz",
+      "sha256": "A17822EF0699C6D1E2D5B698BDA30E7ED1F31D0B8301B757B5417A05381F0D04",
+      "size_bytes": 7298695,
+      "category": "Processed Dataset",
+      "proposed_storage": "External research storage (Zenodo/OSF/cloud \u2014 not yet uploaded)",
+      "availability_status": "LOCAL_ONLY_NOT_PUBLISHED"
+    },
+    {
+      "id": "f8bc9f7eee87",
+      "current_local_path": "datasets/processed/track1_adapted/Epinions_meta.json",
+      "sha256": "21A6AE0AB6B7409ED81D6C98F3A0002735989815231A9D39A941967BA841AC08",
+      "size_bytes": 2525,
+      "category": "Processed Dataset",
+      "proposed_storage": "External research storage (Zenodo/OSF/cloud \u2014 not yet uploaded)",
+      "availability_status": "LOCAL_ONLY_NOT_PUBLISHED"
+    },
+    {
+      "id": "3e258b08e326",
+      "current_local_path": "datasets/processed/track1_adapted/Wiki-Talk_injected.npz",
+      "sha256": "E924549064F0A505F0F87E64F8DC144A3D3D2471C88076BF3D402624637FDC0D",
+      "size_bytes": 74174580,
+      "category": "Processed Dataset",
+      "proposed_storage": "External research storage (Zenodo/OSF/cloud \u2014 not yet uploaded)",
+      "availability_status": "LOCAL_ONLY_NOT_PUBLISHED"
+    },
+    {
+      "id": "1b26b846693f",
+      "current_local_path": "datasets/processed/track1_adapted/Wiki-Talk_meta.json",
+      "sha256": "074A8FA1C6569AB7279A1207F073237C913B01B9E9E54DBA6670495ADAD640FE",
+      "size_bytes": 2175,
+      "category": "Processed Dataset",
+      "proposed_storage": "External research storage (Zenodo/OSF/cloud \u2014 not yet uploaded)",
+      "availability_status": "LOCAL_ONLY_NOT_PUBLISHED"
+    },
+    {
+      "id": "df7bfaa9d802",
+      "current_local_path": "datasets/processed/track2_adapted/ACM.npz",
+      "sha256": "669FD12E065E11C3DCE1B1C8A491535C74E873B1A7A4EC22F5FB85D4C857A238",
+      "size_bytes": 3919415,
+      "category": "Processed Dataset",
+      "proposed_storage": "External research storage (Zenodo/OSF/cloud \u2014 not yet uploaded)",
+      "availability_status": "LOCAL_ONLY_NOT_PUBLISHED"
+    },
+    {
+      "id": "b37d34334f45",
+      "current_local_path": "datasets/processed/track2_adapted/BlogCatalog.npz",
+      "sha256": "24A3FA4750CD39462A6B8FD6213DF6C3621E069B83C50161F85AA8E67C3A9F7E",
+      "size_bytes": 1804468,
+      "category": "Processed Dataset",
+      "proposed_storage": "External research storage (Zenodo/OSF/cloud \u2014 not yet uploaded)",
+      "availability_status": "LOCAL_ONLY_NOT_PUBLISHED"
+    },
+    {
+      "id": "0dddb1877611",
+      "current_local_path": "datasets/processed/track2_adapted/books.npz",
+      "sha256": "30F8AE6F8825C970EC954D81328A6BCF401CE3CE92C53F4C9E1F0C0E3F437744",
+      "size_bytes": 63763,
+      "category": "Processed Dataset",
+      "proposed_storage": "External research storage (Zenodo/OSF/cloud \u2014 not yet uploaded)",
+      "availability_status": "LOCAL_ONLY_NOT_PUBLISHED"
+    },
+    {
+      "id": "28c1486a19a9",
+      "current_local_path": "datasets/processed/track2_adapted/Citeseer.npz",
+      "sha256": "5B16496B51EE43AA1CDA5F09EF6C626BAD446E6F200A3F55CC7258816CE547FA",
+      "size_bytes": 357267,
+      "category": "Processed Dataset",
+      "proposed_storage": "External research storage (Zenodo/OSF/cloud \u2014 not yet uploaded)",
+      "availability_status": "LOCAL_ONLY_NOT_PUBLISHED"
+    },
+    {
+      "id": "ffde42635411",
+      "current_local_path": "datasets/processed/track2_adapted/Cora.npz",
+      "sha256": "F8F8815D760521A436F06037F84A52F912F7F024644C4983C70257E7F5810C12",
+      "size_bytes": 171862,
+      "category": "Processed Dataset",
+      "proposed_storage": "External research storage (Zenodo/OSF/cloud \u2014 not yet uploaded)",
+      "availability_status": "LOCAL_ONLY_NOT_PUBLISHED"
+    },
+    {
+      "id": "33b5372ac2c8",
+      "current_local_path": "datasets/processed/track2_adapted/disney.npz",
+      "sha256": "B51B74A6BD6F0E799A0041EDDFFE822EB02E630A575D6679F3971309D2CA26F9",
+      "size_bytes": 9525,
+      "category": "Processed Dataset",
+      "proposed_storage": "External research storage (Zenodo/OSF/cloud \u2014 not yet uploaded)",
+      "availability_status": "LOCAL_ONLY_NOT_PUBLISHED"
+    },
+    {
+      "id": "a90a261a489e",
+      "current_local_path": "datasets/processed/track2_adapted/Pubmed.npz",
+      "sha256": "1F9E2716A68E328F3CDA20B010A5C4545824F8482D464D505888A9F91729526B",
+      "size_bytes": 5457213,
+      "category": "Processed Dataset",
+      "proposed_storage": "External research storage (Zenodo/OSF/cloud \u2014 not yet uploaded)",
+      "availability_status": "LOCAL_ONLY_NOT_PUBLISHED"
+    },
+    {
+      "id": "c796fcf776a0",
+      "current_local_path": "datasets/processed/track2_adapted/reddit.npz",
+      "sha256": "34013461DFB89B8A848B762F8FEB2043D21E73B1826F441498D00CCB6CA1428E",
+      "size_bytes": 2302461,
+      "category": "Processed Dataset",
+      "proposed_storage": "External research storage (Zenodo/OSF/cloud \u2014 not yet uploaded)",
+      "availability_status": "LOCAL_ONLY_NOT_PUBLISHED"
+    },
+    {
+      "id": "ac7e46ec72a2",
+      "current_local_path": "datasets/processed/track2_adapted/track2_summary.json",
+      "sha256": "62F80B907D477C8F16E54790813D2231DBAD20C9063F8F06B370407A8E439811",
+      "size_bytes": 4521,
+      "category": "Processed Dataset",
+      "proposed_storage": "External research storage (Zenodo/OSF/cloud \u2014 not yet uploaded)",
+      "availability_status": "LOCAL_ONLY_NOT_PUBLISHED"
+    },
+    {
+      "id": "e22f81e9e8c1",
+      "current_local_path": "datasets/raw/BlogCatalog-dataset.zip",
+      "sha256": "AF23952E786AA0A1A6955288DC370292C4ED65BE3D5F65C232D4D717DEDD932B",
+      "size_bytes": 13430637,
+      "category": "Raw Dataset",
+      "proposed_storage": "External research storage (Zenodo/OSF/cloud \u2014 not yet uploaded)",
+      "availability_status": "LOCAL_ONLY_NOT_PUBLISHED"
+    },
+    {
+      "id": "ac84cc34d457",
+      "current_local_path": "datasets/raw/email-Enron.txt.gz",
+      "sha256": "55CFEAD79B1F0161786179A48796C2A119BD7026A246238B257B6BE9D8B69B68",
+      "size_bytes": 1055993,
+      "category": "Raw Dataset",
+      "proposed_storage": "External research storage (Zenodo/OSF/cloud \u2014 not yet uploaded)",
+      "availability_status": "LOCAL_ONLY_NOT_PUBLISHED"
+    },
+    {
+      "id": "bdd25eb36987",
+      "current_local_path": "datasets/raw/soc-sign-epinions.txt.gz",
+      "sha256": "214513A32F1375695CEAB7D7581E463EBE44DAA573492DE699B0C5D1CF3DDE60",
+      "size_bytes": 2972840,
+      "category": "Raw Dataset",
+      "proposed_storage": "External research storage (Zenodo/OSF/cloud \u2014 not yet uploaded)",
+      "availability_status": "LOCAL_ONLY_NOT_PUBLISHED"
+    },
+    {
+      "id": "fc16f1e46a52",
+      "current_local_path": "datasets/raw/wiki-Talk.txt.gz",
+      "sha256": "0F3FD7BB8435AD0D46BD3CD06D2FB947C72D298A9310C8CE82B4D29EF973FB9F",
+      "size_bytes": 16947922,
+      "category": "Raw Dataset",
+      "proposed_storage": "External research storage (Zenodo/OSF/cloud \u2014 not yet uploaded)",
+      "availability_status": "LOCAL_ONLY_NOT_PUBLISHED"
+    },
+    {
+      "id": "4b2de7a08926",
+      "current_local_path": "local_archive/large_model_artifacts/animate/BlogCatalog/anomaly_scores/curves_seed1.npz",
+      "sha256": "C378C5122E9E99034AB5352B76377B17CA8C645CE0C93AF6682FD649BA336436",
+      "size_bytes": 42159,
+      "category": "Model Output (Large)",
+      "proposed_storage": "External research storage (Zenodo/OSF/cloud \u2014 not yet uploaded)",
+      "availability_status": "LOCAL_ONLY_NOT_PUBLISHED"
+    },
+    {
+      "id": "e2c897d10959",
+      "current_local_path": "local_archive/large_model_artifacts/animate/BlogCatalog/anomaly_scores/seed_1_scores.csv",
+      "sha256": "6C6B4234AEF77BCE24F5C34748F9D3DA3674B85629344C702B5F327920D6E426",
+      "size_bytes": 2463341,
+      "category": "Model Output (Large)",
+      "proposed_storage": "External research storage (Zenodo/OSF/cloud \u2014 not yet uploaded)",
+      "availability_status": "LOCAL_ONLY_NOT_PUBLISHED"
+    },
+    {
+      "id": "15a052534acb",
+      "current_local_path": "local_archive/large_model_artifacts/animate/BlogCatalog/anomaly_scores/seed_1_scores.npy",
+      "sha256": "1BFD47FD6521CDAA6BD0C2D11A5D7212AB4FB816D3741FEC87A4E9FDF3821C41",
+      "size_bytes": 710400,
+      "category": "Model Output (Large)",
+      "proposed_storage": "External research storage (Zenodo/OSF/cloud \u2014 not yet uploaded)",
+      "availability_status": "LOCAL_ONLY_NOT_PUBLISHED"
+    },
+    {
+      "id": "46b187bab4ef",
+      "current_local_path": "local_archive/large_model_artifacts/animate/BlogCatalog/anomaly_scores/seed_2_scores.npy",
+      "sha256": "78250FEA13791FE66DCAC4E4D894C6CB546578BF01F24E26380EC9DE580E60F6",
+      "size_bytes": 710400,
+      "category": "Model Output (Large)",
+      "proposed_storage": "External research storage (Zenodo/OSF/cloud \u2014 not yet uploaded)",
+      "availability_status": "LOCAL_ONLY_NOT_PUBLISHED"
+    },
+    {
+      "id": "290f305dc125",
+      "current_local_path": "local_archive/large_model_artifacts/animate/BlogCatalog/anomaly_scores/seed_3_scores.npy",
+      "sha256": "A37166E9D76293869ABC9D05D0F50F32D2B4B8E515DB0ACC7ECE4EBEC72C0D2D",
+      "size_bytes": 710400,
+      "category": "Model Output (Large)",
+      "proposed_storage": "External research storage (Zenodo/OSF/cloud \u2014 not yet uploaded)",
+      "availability_status": "LOCAL_ONLY_NOT_PUBLISHED"
+    },
+    {
+      "id": "37ec6405bd67",
+      "current_local_path": "local_archive/large_model_artifacts/animate/BlogCatalog/anomaly_scores/seed_4_scores.npy",
+      "sha256": "C2D500ACD595DABF54361150B610DE0A8CB2988FF84535AA966CB4B74E17EBA9",
+      "size_bytes": 710400,
+      "category": "Model Output (Large)",
+      "proposed_storage": "External research storage (Zenodo/OSF/cloud \u2014 not yet uploaded)",
+      "availability_status": "LOCAL_ONLY_NOT_PUBLISHED"
+    },
+    {
+      "id": "1ceb39af36f5",
+      "current_local_path": "local_archive/large_model_artifacts/animate/BlogCatalog/anomaly_scores/seed_5_scores.npy",
+      "sha256": "0D79580ABA441046C54F2C7AA00E510D8B72C1FEA4D3ACAA697DA21988AC027B",
+      "size_bytes": 710400,
+      "category": "Model Output (Large)",
+      "proposed_storage": "External research storage (Zenodo/OSF/cloud \u2014 not yet uploaded)",
+      "availability_status": "LOCAL_ONLY_NOT_PUBLISHED"
+    },
+    {
+      "id": "b8cdad1d8d3e",
+      "current_local_path": "local_archive/large_model_artifacts/animate/BlogCatalog/checkpoints/seed_1_best_model.pt",
+      "sha256": "AB010EAA4C2FD5DE2C0F4C5EFDF1339DB6726DB52F95E1B96DCD04E33F4E21B9",
+      "size_bytes": 9063882,
+      "category": "Model Output (Large)",
+      "proposed_storage": "External research storage (Zenodo/OSF/cloud \u2014 not yet uploaded)",
+      "availability_status": "LOCAL_ONLY_NOT_PUBLISHED"
+    },
+    {
+      "id": "51340ac2339b",
+      "current_local_path": "local_archive/large_model_artifacts/animate/BlogCatalog/checkpoints/seed_1_ckpt.pt",
+      "sha256": "45AB1910CD5C128C7694460D582753BC077EFD655A9A8C54F789BEDB77743789",
+      "size_bytes": 26158187,
+      "category": "Model Output (Large)",
+      "proposed_storage": "External research storage (Zenodo/OSF/cloud \u2014 not yet uploaded)",
+      "availability_status": "LOCAL_ONLY_NOT_PUBLISHED"
+    },
+    {
+      "id": "5e47b260bcc1",
+      "current_local_path": "local_archive/large_model_artifacts/animate/BlogCatalog/checkpoints/seed_2_best_model.pt",
+      "sha256": "A1DB5B9670E6A8399573B65DE2413E77ADC2503E24AF76D2E6B5A5DB63B0E687",
+      "size_bytes": 9063882,
+      "category": "Model Output (Large)",
+      "proposed_storage": "External research storage (Zenodo/OSF/cloud \u2014 not yet uploaded)",
+      "availability_status": "LOCAL_ONLY_NOT_PUBLISHED"
+    },
+    {
+      "id": "340afe598bb9",
+      "current_local_path": "local_archive/large_model_artifacts/animate/BlogCatalog/checkpoints/seed_2_ckpt.pt",
+      "sha256": "93CCBEE8947CD5C7BE9C97DBCA459B70F3A915D948DF1702968FE6A4D25CF7A5",
+      "size_bytes": 26158187,
+      "category": "Model Output (Large)",
+      "proposed_storage": "External research storage (Zenodo/OSF/cloud \u2014 not yet uploaded)",
+      "availability_status": "LOCAL_ONLY_NOT_PUBLISHED"
+    },
+    {
+      "id": "3c7967345ee0",
+      "current_local_path": "local_archive/large_model_artifacts/animate/BlogCatalog/checkpoints/seed_3_best_model.pt",
+      "sha256": "372BD66E3C35C93A82AB41BA8B017C7D24CC9351799CDDA451C00AB17B017C85",
+      "size_bytes": 9063882,
+      "category": "Model Output (Large)",
+      "proposed_storage": "External research storage (Zenodo/OSF/cloud \u2014 not yet uploaded)",
+      "availability_status": "LOCAL_ONLY_NOT_PUBLISHED"
+    },
+    {
+      "id": "964f42fa4bee",
+      "current_local_path": "local_archive/large_model_artifacts/animate/BlogCatalog/checkpoints/seed_3_ckpt.pt",
+      "sha256": "6A955BA4B4052DD0AEA47383E7D1F78E59492113D70A17457C7208BC196FF38C",
+      "size_bytes": 26158187,
+      "category": "Model Output (Large)",
+      "proposed_storage": "External research storage (Zenodo/OSF/cloud \u2014 not yet uploaded)",
+      "availability_status": "LOCAL_ONLY_NOT_PUBLISHED"
+    },
+    {
+      "id": "3768dcbbd57a",
+      "current_local_path": "local_archive/large_model_artifacts/animate/BlogCatalog/checkpoints/seed_4_best_model.pt",
+      "sha256": "BBAF51D3111E1024AEDC0206ED58AAC7D99AC39CD435092A66BA2EF34E2410E1",
+      "size_bytes": 9063882,
+      "category": "Model Output (Large)",
+      "proposed_storage": "External research storage (Zenodo/OSF/cloud \u2014 not yet uploaded)",
+      "availability_status": "LOCAL_ONLY_NOT_PUBLISHED"
+    },
+    {
+      "id": "719ddc6480c3",
+      "current_local_path": "local_archive/large_model_artifacts/animate/BlogCatalog/checkpoints/seed_4_ckpt.pt",
+      "sha256": "A5E4720FDC89D06DE124043924C0FD980D469143F0C3E49AD6A177797AC923FF",
+      "size_bytes": 26158187,
+      "category": "Model Output (Large)",
+      "proposed_storage": "External research storage (Zenodo/OSF/cloud \u2014 not yet uploaded)",
+      "availability_status": "LOCAL_ONLY_NOT_PUBLISHED"
+    },
+    {
+      "id": "ecd77b7b2274",
+      "current_local_path": "local_archive/large_model_artifacts/animate/BlogCatalog/checkpoints/seed_5_best_model.pt",
+      "sha256": "E612A128E246730C5FCB0DAF8739846CFBE5DD1382876A6AD1CFAD17255EAB0D",
+      "size_bytes": 9063882,
+      "category": "Model Output (Large)",
+      "proposed_storage": "External research storage (Zenodo/OSF/cloud \u2014 not yet uploaded)",
+      "availability_status": "LOCAL_ONLY_NOT_PUBLISHED"
+    },
+    {
+      "id": "98090d7feb45",
+      "current_local_path": "local_archive/large_model_artifacts/animate/BlogCatalog/checkpoints/seed_5_ckpt.pt",
+      "sha256": "E6FC18F810034E73B6C0C84CECCF265655FC8E656E2DFA82B446CF5D1E13C403",
+      "size_bytes": 26158187,
+      "category": "Model Output (Large)",
+      "proposed_storage": "External research storage (Zenodo/OSF/cloud \u2014 not yet uploaded)",
+      "availability_status": "LOCAL_ONLY_NOT_PUBLISHED"
+    },
+    {
+      "id": "c4064f2d35fa",
+      "current_local_path": "local_archive/large_model_artifacts/animate/Email-Enron/anomaly_scores/curves_seed1.npz",
+      "sha256": "FAEA8B316677B3F5792851757E988A211495C5B982928B829C9B3C5FF52923A8",
+      "size_bytes": 39319,
+      "category": "Model Output (Large)",
+      "proposed_storage": "External research storage (Zenodo/OSF/cloud \u2014 not yet uploaded)",
+      "availability_status": "LOCAL_ONLY_NOT_PUBLISHED"
+    },
+    {
+      "id": "9895a2c7a733",
+      "current_local_path": "local_archive/large_model_artifacts/animate/Email-Enron/anomaly_scores/seed_10_scores.npy",
+      "sha256": "309491991491E7867B1343F816E087E50FBD6EAF3234C71ED5B3D52EDA2FCB24",
+      "size_bytes": 293664,
+      "category": "Model Output (Large)",
+      "proposed_storage": "External research storage (Zenodo/OSF/cloud \u2014 not yet uploaded)",
+      "availability_status": "LOCAL_ONLY_NOT_PUBLISHED"
+    },
+    {
+      "id": "cbfed40f41f8",
+      "current_local_path": "local_archive/large_model_artifacts/animate/Email-Enron/anomaly_scores/seed_11_scores.npy",
+      "sha256": "8EC6F067BA420C11507C3A8FCC63A858C7942BAE64D7C9FE8CD0A2EAB70D595E",
+      "size_bytes": 293664,
+      "category": "Model Output (Large)",
+      "proposed_storage": "External research storage (Zenodo/OSF/cloud \u2014 not yet uploaded)",
+      "availability_status": "LOCAL_ONLY_NOT_PUBLISHED"
+    },
+    {
+      "id": "1ad8a92560d1",
+      "current_local_path": "local_archive/large_model_artifacts/animate/Email-Enron/anomaly_scores/seed_12_scores.npy",
+      "sha256": "5B8FCBA7FF49CB512BD2E84F6BE0DB66E6ACE376615F768422D6531D2110C0F0",
+      "size_bytes": 293664,
+      "category": "Model Output (Large)",
+      "proposed_storage": "External research storage (Zenodo/OSF/cloud \u2014 not yet uploaded)",
+      "availability_status": "LOCAL_ONLY_NOT_PUBLISHED"
+    },
+    {
+      "id": "bdc11518923f",
+      "current_local_path": "local_archive/large_model_artifacts/animate/Email-Enron/anomaly_scores/seed_13_scores.npy",
+      "sha256": "3E3A2F8E38C299C9327162822C40FED6BEDFE0936715AD910A0693D3DCA23AF9",
+      "size_bytes": 293664,
+      "category": "Model Output (Large)",
+      "proposed_storage": "External research storage (Zenodo/OSF/cloud \u2014 not yet uploaded)",
+      "availability_status": "LOCAL_ONLY_NOT_PUBLISHED"
+    },
+    {
+      "id": "431caf1006c7",
+      "current_local_path": "local_archive/large_model_artifacts/animate/Email-Enron/anomaly_scores/seed_14_scores.npy",
+      "sha256": "C8D2CE89AAD76A486D4C02DBF6D67BBD7AC7F70A92053035DEA7D9414B798008",
+      "size_bytes": 293664,
+      "category": "Model Output (Large)",
+      "proposed_storage": "External research storage (Zenodo/OSF/cloud \u2014 not yet uploaded)",
+      "availability_status": "LOCAL_ONLY_NOT_PUBLISHED"
+    },
+    {
+      "id": "1d0f3210cc24",
+      "current_local_path": "local_archive/large_model_artifacts/animate/Email-Enron/anomaly_scores/seed_15_scores.npy",
+      "sha256": "56F39BA526E6ED08FD6469600D10717508CD4F61A02366A066D7B949BD56E4D6",
+      "size_bytes": 293664,
+      "category": "Model Output (Large)",
+      "proposed_storage": "External research storage (Zenodo/OSF/cloud \u2014 not yet uploaded)",
+      "availability_status": "LOCAL_ONLY_NOT_PUBLISHED"
+    },
+    {
+      "id": "fa1188a5b288",
+      "current_local_path": "local_archive/large_model_artifacts/animate/Email-Enron/anomaly_scores/seed_1_scores.csv",
+      "sha256": "72B32A765C06F723BB13756E8CE6C8376DA459327A06E6BA9F10F09DE5B7D817",
+      "size_bytes": 1017965,
+      "category": "Model Output (Large)",
+      "proposed_storage": "External research storage (Zenodo/OSF/cloud \u2014 not yet uploaded)",
+      "availability_status": "LOCAL_ONLY_NOT_PUBLISHED"
+    },
+    {
+      "id": "845e0e083968",
+      "current_local_path": "local_archive/large_model_artifacts/animate/Email-Enron/anomaly_scores/seed_1_scores.npy",
+      "sha256": "273968F062A6D1DA4B0F0780A326C06775F88D613D590A6A19550D38F6B5429D",
+      "size_bytes": 293664,
+      "category": "Model Output (Large)",
+      "proposed_storage": "External research storage (Zenodo/OSF/cloud \u2014 not yet uploaded)",
+      "availability_status": "LOCAL_ONLY_NOT_PUBLISHED"
+    },
+    {
+      "id": "f8b98485e385",
+      "current_local_path": "local_archive/large_model_artifacts/animate/Email-Enron/anomaly_scores/seed_2_scores.npy",
+      "sha256": "634BEB5E79F2DE0B8B367E82732A117E57FB5C356B36DA5FBA101CE4EAAAF644",
+      "size_bytes": 293664,
+      "category": "Model Output (Large)",
+      "proposed_storage": "External research storage (Zenodo/OSF/cloud \u2014 not yet uploaded)",
+      "availability_status": "LOCAL_ONLY_NOT_PUBLISHED"
+    },
+    {
+      "id": "0ae64d843493",
+      "current_local_path": "local_archive/large_model_artifacts/animate/Email-Enron/anomaly_scores/seed_3_scores.npy",
+      "sha256": "16249A64F762933D93E190A632A141984A87C2AAC91F3270F1EF0B854B2A6457",
+      "size_bytes": 293664,
+      "category": "Model Output (Large)",
+      "proposed_storage": "External research storage (Zenodo/OSF/cloud \u2014 not yet uploaded)",
+      "availability_status": "LOCAL_ONLY_NOT_PUBLISHED"
+    },
+    {
+      "id": "5f66b4bd42df",
+      "current_local_path": "local_archive/large_model_artifacts/animate/Email-Enron/anomaly_scores/seed_4_scores.npy",
+      "sha256": "BA5B2AB2C55E51726F3D6CC988B1B8D00C4EC658D8AAE57037B63416C44E8CF2",
+      "size_bytes": 293664,
+      "category": "Model Output (Large)",
+      "proposed_storage": "External research storage (Zenodo/OSF/cloud \u2014 not yet uploaded)",
+      "availability_status": "LOCAL_ONLY_NOT_PUBLISHED"
+    },
+    {
+      "id": "d87ba1751ac8",
+      "current_local_path": "local_archive/large_model_artifacts/animate/Email-Enron/anomaly_scores/seed_5_scores.npy",
+      "sha256": "77A1214358DF069863E1CFD355EDA54DBE03C9AA4A28608428CA77A91A28DE23",
+      "size_bytes": 293664,
+      "category": "Model Output (Large)",
+      "proposed_storage": "External research storage (Zenodo/OSF/cloud \u2014 not yet uploaded)",
+      "availability_status": "LOCAL_ONLY_NOT_PUBLISHED"
+    },
+    {
+      "id": "33f29953d9bb",
+      "current_local_path": "local_archive/large_model_artifacts/animate/Email-Enron/anomaly_scores/seed_6_scores.npy",
+      "sha256": "2E8266BBAD3B76EA33AE9A2B55312588BBDFBC02E183C944656C8C9457B57E72",
+      "size_bytes": 293664,
+      "category": "Model Output (Large)",
+      "proposed_storage": "External research storage (Zenodo/OSF/cloud \u2014 not yet uploaded)",
+      "availability_status": "LOCAL_ONLY_NOT_PUBLISHED"
+    },
+    {
+      "id": "9c21388d33af",
+      "current_local_path": "local_archive/large_model_artifacts/animate/Email-Enron/anomaly_scores/seed_7_scores.npy",
+      "sha256": "F24275B1689C0F387F637C5E85A6E526974F14509BA96316D30A8F2E26E3F9EB",
+      "size_bytes": 293664,
+      "category": "Model Output (Large)",
+      "proposed_storage": "External research storage (Zenodo/OSF/cloud \u2014 not yet uploaded)",
+      "availability_status": "LOCAL_ONLY_NOT_PUBLISHED"
+    },
+    {
+      "id": "7aa3b77ef7fb",
+      "current_local_path": "local_archive/large_model_artifacts/animate/Email-Enron/anomaly_scores/seed_8_scores.npy",
+      "sha256": "C026F9E1B158466D31312C75244C0B2A8883879DCFBB6689ED36B278C875C4AB",
+      "size_bytes": 293664,
+      "category": "Model Output (Large)",
+      "proposed_storage": "External research storage (Zenodo/OSF/cloud \u2014 not yet uploaded)",
+      "availability_status": "LOCAL_ONLY_NOT_PUBLISHED"
+    },
+    {
+      "id": "5d4228d4a9ae",
+      "current_local_path": "local_archive/large_model_artifacts/animate/Email-Enron/anomaly_scores/seed_9_scores.npy",
+      "sha256": "C3CF7088184847137673065282424A723996E92B52D02FB047AA916911720ED2",
+      "size_bytes": 293664,
+      "category": "Model Output (Large)",
+      "proposed_storage": "External research storage (Zenodo/OSF/cloud \u2014 not yet uploaded)",
+      "availability_status": "LOCAL_ONLY_NOT_PUBLISHED"
+    },
+    {
+      "id": "f93345dbe4dd",
+      "current_local_path": "local_archive/large_model_artifacts/animate/Email-Enron/checkpoints/seed_10_best_model.pt",
+      "sha256": "DED122924F4B3F39E1A34FDA46ABEA35C3B15E94463CF95D2B083AF6A3AC456E",
+      "size_bytes": 9063996,
+      "category": "Model Output (Large)",
+      "proposed_storage": "External research storage (Zenodo/OSF/cloud \u2014 not yet uploaded)",
+      "availability_status": "LOCAL_ONLY_NOT_PUBLISHED"
+    },
+    {
+      "id": "842ff7515298",
+      "current_local_path": "local_archive/large_model_artifacts/animate/Email-Enron/checkpoints/seed_10_ckpt.pt",
+      "sha256": "D76AB7A396F60736320D63AD0CFCBEDAF396922F8334D5D72BB8FE0730866D33",
+      "size_bytes": 26158696,
+      "category": "Model Output (Large)",
+      "proposed_storage": "External research storage (Zenodo/OSF/cloud \u2014 not yet uploaded)",
+      "availability_status": "LOCAL_ONLY_NOT_PUBLISHED"
+    },
+    {
+      "id": "c57f6edd98ed",
+      "current_local_path": "local_archive/large_model_artifacts/animate/Email-Enron/checkpoints/seed_11_best_model.pt",
+      "sha256": "9D8961608835290E8134D4DC1C5B337CF9677AFFE00962F5D16488AF1ACB1C4C",
+      "size_bytes": 9063996,
+      "category": "Model Output (Large)",
+      "proposed_storage": "External research storage (Zenodo/OSF/cloud \u2014 not yet uploaded)",
+      "availability_status": "LOCAL_ONLY_NOT_PUBLISHED"
+    },
+    {
+      "id": "1b779fac6bd3",
+      "current_local_path": "local_archive/large_model_artifacts/animate/Email-Enron/checkpoints/seed_11_ckpt.pt",
+      "sha256": "70116150F81852E86E551DCA7EC1E846CDDE8E07BFD2E101B545BD6F9D696D25",
+      "size_bytes": 26158696,
+      "category": "Model Output (Large)",
+      "proposed_storage": "External research storage (Zenodo/OSF/cloud \u2014 not yet uploaded)",
+      "availability_status": "LOCAL_ONLY_NOT_PUBLISHED"
+    },
+    {
+      "id": "55377b99d68a",
+      "current_local_path": "local_archive/large_model_artifacts/animate/Email-Enron/checkpoints/seed_12_best_model.pt",
+      "sha256": "1625B15C61D0C933BCCBED951E3D51E0A43EAAE7E7AE523E370B30880929AE3F",
+      "size_bytes": 9063996,
+      "category": "Model Output (Large)",
+      "proposed_storage": "External research storage (Zenodo/OSF/cloud \u2014 not yet uploaded)",
+      "availability_status": "LOCAL_ONLY_NOT_PUBLISHED"
+    },
+    {
+      "id": "7d872413d637",
+      "current_local_path": "local_archive/large_model_artifacts/animate/Email-Enron/checkpoints/seed_12_ckpt.pt",
+      "sha256": "01E6BCAC785DE08DF87E46B3782F679387B1CB7D68FD590A713E2B4FD645FC7E",
+      "size_bytes": 26158696,
+      "category": "Model Output (Large)",
+      "proposed_storage": "External research storage (Zenodo/OSF/cloud \u2014 not yet uploaded)",
+      "availability_status": "LOCAL_ONLY_NOT_PUBLISHED"
+    },
+    {
+      "id": "daf77d95a92e",
+      "current_local_path": "local_archive/large_model_artifacts/animate/Email-Enron/checkpoints/seed_13_best_model.pt",
+      "sha256": "1B494E385001CECAF6109CCB4E67AAE03FC095AE8D7EB242074311D72A13B4FA",
+      "size_bytes": 9063996,
+      "category": "Model Output (Large)",
+      "proposed_storage": "External research storage (Zenodo/OSF/cloud \u2014 not yet uploaded)",
+      "availability_status": "LOCAL_ONLY_NOT_PUBLISHED"
+    },
+    {
+      "id": "b6f689400ee0",
+      "current_local_path": "local_archive/large_model_artifacts/animate/Email-Enron/checkpoints/seed_13_ckpt.pt",
+      "sha256": "FD1B55974AAF9F173F93D6D5E59723CEBD589FDC8D88C4AB6D173AB9B3BABDA7",
+      "size_bytes": 26158696,
+      "category": "Model Output (Large)",
+      "proposed_storage": "External research storage (Zenodo/OSF/cloud \u2014 not yet uploaded)",
+      "availability_status": "LOCAL_ONLY_NOT_PUBLISHED"
+    },
+    {
+      "id": "86ce72d349f9",
+      "current_local_path": "local_archive/large_model_artifacts/animate/Email-Enron/checkpoints/seed_14_best_model.pt",
+      "sha256": "439B2376911F9B912BAC9A8113FB70EBD49C8B992C6E226144EC2A082971994D",
+      "size_bytes": 9063996,
+      "category": "Model Output (Large)",
+      "proposed_storage": "External research storage (Zenodo/OSF/cloud \u2014 not yet uploaded)",
+      "availability_status": "LOCAL_ONLY_NOT_PUBLISHED"
+    },
+    {
+      "id": "09659eb0b6f2",
+      "current_local_path": "local_archive/large_model_artifacts/animate/Email-Enron/checkpoints/seed_14_ckpt.pt",
+      "sha256": "CB3F024200D8B42B150E483F263D8914DC14248A85643D353B79D30F6E19B506",
+      "size_bytes": 26158696,
+      "category": "Model Output (Large)",
+      "proposed_storage": "External research storage (Zenodo/OSF/cloud \u2014 not yet uploaded)",
+      "availability_status": "LOCAL_ONLY_NOT_PUBLISHED"
+    },
+    {
+      "id": "6f85878dffdf",
+      "current_local_path": "local_archive/large_model_artifacts/animate/Email-Enron/checkpoints/seed_15_best_model.pt",
+      "sha256": "A2D2E1BAB85BAC25EFADEB5E77128DAD31266C620B8EEB4270207F0D1E13D8FA",
+      "size_bytes": 9063996,
+      "category": "Model Output (Large)",
+      "proposed_storage": "External research storage (Zenodo/OSF/cloud \u2014 not yet uploaded)",
+      "availability_status": "LOCAL_ONLY_NOT_PUBLISHED"
+    },
+    {
+      "id": "fe16c9a4062a",
+      "current_local_path": "local_archive/large_model_artifacts/animate/Email-Enron/checkpoints/seed_15_ckpt.pt",
+      "sha256": "D994B2EA2E34F1686C264E93D1320870D8D1FE6B328C789FB22B41BCCAAC3438",
+      "size_bytes": 26158696,
+      "category": "Model Output (Large)",
+      "proposed_storage": "External research storage (Zenodo/OSF/cloud \u2014 not yet uploaded)",
+      "availability_status": "LOCAL_ONLY_NOT_PUBLISHED"
+    },
+    {
+      "id": "cdecb82c379b",
+      "current_local_path": "local_archive/large_model_artifacts/animate/Email-Enron/checkpoints/seed_1_best_model.pt",
+      "sha256": "A9955EB02ED60770771F90F94D36ADB8C21D002B67C1A7CE107405E75A54FD75",
+      "size_bytes": 9063882,
+      "category": "Model Output (Large)",
+      "proposed_storage": "External research storage (Zenodo/OSF/cloud \u2014 not yet uploaded)",
+      "availability_status": "LOCAL_ONLY_NOT_PUBLISHED"
+    },
+    {
+      "id": "415582844dd7",
+      "current_local_path": "local_archive/large_model_artifacts/animate/Email-Enron/checkpoints/seed_1_ckpt.pt",
+      "sha256": "6CB0612E740D34484FC6A6ACACC72AD420D2BE0BFAE285DE3D3E3F2C5A263214",
+      "size_bytes": 26158187,
+      "category": "Model Output (Large)",
+      "proposed_storage": "External research storage (Zenodo/OSF/cloud \u2014 not yet uploaded)",
+      "availability_status": "LOCAL_ONLY_NOT_PUBLISHED"
+    },
+    {
+      "id": "389c735bccd3",
+      "current_local_path": "local_archive/large_model_artifacts/animate/Email-Enron/checkpoints/seed_2_best_model.pt",
+      "sha256": "7F2ABA96A68EC0CF93489777C902EA17A9C5F52AED78AE0418CE436BB5F40C45",
+      "size_bytes": 9063882,
+      "category": "Model Output (Large)",
+      "proposed_storage": "External research storage (Zenodo/OSF/cloud \u2014 not yet uploaded)",
+      "availability_status": "LOCAL_ONLY_NOT_PUBLISHED"
+    },
+    {
+      "id": "244672b67843",
+      "current_local_path": "local_archive/large_model_artifacts/animate/Email-Enron/checkpoints/seed_2_ckpt.pt",
+      "sha256": "EE5D7135BE585AE683286E17F2132EEF555C21E960A3950ECEF7963BC15924CB",
+      "size_bytes": 26158187,
+      "category": "Model Output (Large)",
+      "proposed_storage": "External research storage (Zenodo/OSF/cloud \u2014 not yet uploaded)",
+      "availability_status": "LOCAL_ONLY_NOT_PUBLISHED"
+    },
+    {
+      "id": "73e79baab2e4",
+      "current_local_path": "local_archive/large_model_artifacts/animate/Email-Enron/checkpoints/seed_3_best_model.pt",
+      "sha256": "6E35C6A8390D9FB4B6396F7AE0EBFE7F2D1CD23B0083C8A3CDDFB9C6567087D3",
+      "size_bytes": 9063882,
+      "category": "Model Output (Large)",
+      "proposed_storage": "External research storage (Zenodo/OSF/cloud \u2014 not yet uploaded)",
+      "availability_status": "LOCAL_ONLY_NOT_PUBLISHED"
+    },
+    {
+      "id": "631410df0942",
+      "current_local_path": "local_archive/large_model_artifacts/animate/Email-Enron/checkpoints/seed_3_ckpt.pt",
+      "sha256": "EC87E5E2F9E30265B73405647825C953B04F250E901B1FC1190D842BB1DD44C3",
+      "size_bytes": 26158187,
+      "category": "Model Output (Large)",
+      "proposed_storage": "External research storage (Zenodo/OSF/cloud \u2014 not yet uploaded)",
+      "availability_status": "LOCAL_ONLY_NOT_PUBLISHED"
+    },
+    {
+      "id": "63c34da1c025",
+      "current_local_path": "local_archive/large_model_artifacts/animate/Email-Enron/checkpoints/seed_4_best_model.pt",
+      "sha256": "CB3A04BA89033030B8D0D111C18EE7E0C04EC3A3D55FB19A35149372F01EB9C5",
+      "size_bytes": 9063882,
+      "category": "Model Output (Large)",
+      "proposed_storage": "External research storage (Zenodo/OSF/cloud \u2014 not yet uploaded)",
+      "availability_status": "LOCAL_ONLY_NOT_PUBLISHED"
+    },
+    {
+      "id": "1b6772d65f49",
+      "current_local_path": "local_archive/large_model_artifacts/animate/Email-Enron/checkpoints/seed_4_ckpt.pt",
+      "sha256": "8038DD2EFB19AA2F4F4D44399D2A3E4BF55B244A341F116F3C646CECC9711FD8",
+      "size_bytes": 26158187,
+      "category": "Model Output (Large)",
+      "proposed_storage": "External research storage (Zenodo/OSF/cloud \u2014 not yet uploaded)",
+      "availability_status": "LOCAL_ONLY_NOT_PUBLISHED"
+    },
+    {
+      "id": "ee7225e26e3c",
+      "current_local_path": "local_archive/large_model_artifacts/animate/Email-Enron/checkpoints/seed_5_best_model.pt",
+      "sha256": "5677E7C2D058AD12CB7982F62E629E1D8FD7EAB49E1BD8D64F0EC58FD943BBE6",
+      "size_bytes": 9063882,
+      "category": "Model Output (Large)",
+      "proposed_storage": "External research storage (Zenodo/OSF/cloud \u2014 not yet uploaded)",
+      "availability_status": "LOCAL_ONLY_NOT_PUBLISHED"
+    },
+    {
+      "id": "558c34b2d0b2",
+      "current_local_path": "local_archive/large_model_artifacts/animate/Email-Enron/checkpoints/seed_5_ckpt.pt",
+      "sha256": "07ADF7BCC4E865C63827A16F1FE1082F50E6C4394B55358676E3FE43EE3B1CFB",
+      "size_bytes": 26158187,
+      "category": "Model Output (Large)",
+      "proposed_storage": "External research storage (Zenodo/OSF/cloud \u2014 not yet uploaded)",
+      "availability_status": "LOCAL_ONLY_NOT_PUBLISHED"
+    },
+    {
+      "id": "6ff2c35cc9b1",
+      "current_local_path": "local_archive/large_model_artifacts/animate/Email-Enron/checkpoints/seed_6_best_model.pt",
+      "sha256": "E9996802577681B795F0D39C5F08541DB7B6F1A0EE3CB899752B545A70F0BCD5",
+      "size_bytes": 9063882,
+      "category": "Model Output (Large)",
+      "proposed_storage": "External research storage (Zenodo/OSF/cloud \u2014 not yet uploaded)",
+      "availability_status": "LOCAL_ONLY_NOT_PUBLISHED"
+    },
+    {
+      "id": "b6bd35c1e519",
+      "current_local_path": "local_archive/large_model_artifacts/animate/Email-Enron/checkpoints/seed_6_ckpt.pt",
+      "sha256": "F1C35EB7179F56D1697B93985C88A99B772060BCFD3FADFC535E1EE7A3C36C57",
+      "size_bytes": 26158187,
+      "category": "Model Output (Large)",
+      "proposed_storage": "External research storage (Zenodo/OSF/cloud \u2014 not yet uploaded)",
+      "availability_status": "LOCAL_ONLY_NOT_PUBLISHED"
+    },
+    {
+      "id": "8b4f4a4b2a65",
+      "current_local_path": "local_archive/large_model_artifacts/animate/Email-Enron/checkpoints/seed_7_best_model.pt",
+      "sha256": "6C34069C88D9C802B5A1EFC49ECC5B7DFCB0602C61889D5FCA5E2C4E96F0C8B2",
+      "size_bytes": 9063882,
+      "category": "Model Output (Large)",
+      "proposed_storage": "External research storage (Zenodo/OSF/cloud \u2014 not yet uploaded)",
+      "availability_status": "LOCAL_ONLY_NOT_PUBLISHED"
+    },
+    {
+      "id": "e27249825edc",
+      "current_local_path": "local_archive/large_model_artifacts/animate/Email-Enron/checkpoints/seed_7_ckpt.pt",
+      "sha256": "8107CAACC1A61AD48DE0A48F86F8F40A17FEFAB5FDC393C46D2736EA319F502F",
+      "size_bytes": 26158187,
+      "category": "Model Output (Large)",
+      "proposed_storage": "External research storage (Zenodo/OSF/cloud \u2014 not yet uploaded)",
+      "availability_status": "LOCAL_ONLY_NOT_PUBLISHED"
+    },
+    {
+      "id": "36fbca28480f",
+      "current_local_path": "local_archive/large_model_artifacts/animate/Email-Enron/checkpoints/seed_8_best_model.pt",
+      "sha256": "6D1F85ECF024528135AB73F71A9ABAFF5A962DD06DC823919CB50A865B50E013",
+      "size_bytes": 9063882,
+      "category": "Model Output (Large)",
+      "proposed_storage": "External research storage (Zenodo/OSF/cloud \u2014 not yet uploaded)",
+      "availability_status": "LOCAL_ONLY_NOT_PUBLISHED"
+    },
+    {
+      "id": "98c3568977fd",
+      "current_local_path": "local_archive/large_model_artifacts/animate/Email-Enron/checkpoints/seed_8_ckpt.pt",
+      "sha256": "D2F83BD61055DDDB6FD3119775FF5658B1ACF9661C12053A4237D0CE05B78800",
+      "size_bytes": 26158187,
+      "category": "Model Output (Large)",
+      "proposed_storage": "External research storage (Zenodo/OSF/cloud \u2014 not yet uploaded)",
+      "availability_status": "LOCAL_ONLY_NOT_PUBLISHED"
+    },
+    {
+      "id": "97a47388023a",
+      "current_local_path": "local_archive/large_model_artifacts/animate/Email-Enron/checkpoints/seed_9_best_model.pt",
+      "sha256": "AAFF75DE8EF1C86EB1ACA23B975AABBAED6F5D32F77E10D995E693CD0ABC4E24",
+      "size_bytes": 9063882,
+      "category": "Model Output (Large)",
+      "proposed_storage": "External research storage (Zenodo/OSF/cloud \u2014 not yet uploaded)",
+      "availability_status": "LOCAL_ONLY_NOT_PUBLISHED"
+    },
+    {
+      "id": "395f121a518e",
+      "current_local_path": "local_archive/large_model_artifacts/animate/Email-Enron/checkpoints/seed_9_ckpt.pt",
+      "sha256": "03BC66BC39CB823DE3EEC4B0BF6FF11878D24A94FB1C37B5AA77177B874BFDFE",
+      "size_bytes": 26158187,
+      "category": "Model Output (Large)",
+      "proposed_storage": "External research storage (Zenodo/OSF/cloud \u2014 not yet uploaded)",
+      "availability_status": "LOCAL_ONLY_NOT_PUBLISHED"
+    },
+    {
+      "id": "968a03c5582f",
+      "current_local_path": "local_archive/large_model_artifacts/animate/Epinions/anomaly_scores/curves_seed1.npz",
+      "sha256": "761EC24D2FA4B74F8EFC9B8FF27A8EC8D2F7DF7549FEE20B7E54E7F39DFCEA43",
+      "size_bytes": 42934,
+      "category": "Model Output (Large)",
+      "proposed_storage": "External research storage (Zenodo/OSF/cloud \u2014 not yet uploaded)",
+      "availability_status": "LOCAL_ONLY_NOT_PUBLISHED"
+    },
+    {
+      "id": "d2f8fa2d3b5a",
+      "current_local_path": "local_archive/large_model_artifacts/animate/Epinions/anomaly_scores/seed_1_scores.csv",
+      "sha256": "5425250EC56BE095D526BE8E1C577838134190E9A2575A49F2DD2D798DBD7341",
+      "size_bytes": 3719005,
+      "category": "Model Output (Large)",
+      "proposed_storage": "External research storage (Zenodo/OSF/cloud \u2014 not yet uploaded)",
+      "availability_status": "LOCAL_ONLY_NOT_PUBLISHED"
+    },
+    {
+      "id": "d29528bdddf6",
+      "current_local_path": "local_archive/large_model_artifacts/animate/Epinions/anomaly_scores/seed_1_scores.npy",
+      "sha256": "EC32E7485152B800D48DE21773AB74207566D0727626056D4DF02C42875B834B",
+      "size_bytes": 1054752,
+      "category": "Model Output (Large)",
+      "proposed_storage": "External research storage (Zenodo/OSF/cloud \u2014 not yet uploaded)",
+      "availability_status": "LOCAL_ONLY_NOT_PUBLISHED"
+    },
+    {
+      "id": "91923c335253",
+      "current_local_path": "local_archive/large_model_artifacts/animate/Epinions/anomaly_scores/seed_2_scores.npy",
+      "sha256": "332EEAC993DA3F6DBDC871014FCEB6DC18B84854E134C5E75ECC5CD4246CA746",
+      "size_bytes": 1054752,
+      "category": "Model Output (Large)",
+      "proposed_storage": "External research storage (Zenodo/OSF/cloud \u2014 not yet uploaded)",
+      "availability_status": "LOCAL_ONLY_NOT_PUBLISHED"
+    },
+    {
+      "id": "37bbbcf66f6b",
+      "current_local_path": "local_archive/large_model_artifacts/animate/Epinions/anomaly_scores/seed_3_scores.npy",
+      "sha256": "F082CF9C556454845AA70FF7C1756F98837A2E660452E7A38922FF7713D4C297",
+      "size_bytes": 1054752,
+      "category": "Model Output (Large)",
+      "proposed_storage": "External research storage (Zenodo/OSF/cloud \u2014 not yet uploaded)",
+      "availability_status": "LOCAL_ONLY_NOT_PUBLISHED"
+    },
+    {
+      "id": "7922e2ef3b41",
+      "current_local_path": "local_archive/large_model_artifacts/animate/Epinions/anomaly_scores/seed_4_scores.npy",
+      "sha256": "5735E3B2E3A2315DF963AD15C8A7696222FEC3923AAF9CDC9E62ED98C9A58EC8",
+      "size_bytes": 1054752,
+      "category": "Model Output (Large)",
+      "proposed_storage": "External research storage (Zenodo/OSF/cloud \u2014 not yet uploaded)",
+      "availability_status": "LOCAL_ONLY_NOT_PUBLISHED"
+    },
+    {
+      "id": "53310be14302",
+      "current_local_path": "local_archive/large_model_artifacts/animate/Epinions/anomaly_scores/seed_5_scores.npy",
+      "sha256": "5F32E732578FFFD542FD7621EBA11EEE02C13C818FE44F9D9764BF3BEFBB3BA7",
+      "size_bytes": 1054752,
+      "category": "Model Output (Large)",
+      "proposed_storage": "External research storage (Zenodo/OSF/cloud \u2014 not yet uploaded)",
+      "availability_status": "LOCAL_ONLY_NOT_PUBLISHED"
+    },
+    {
+      "id": "b8bf9b843c18",
+      "current_local_path": "local_archive/large_model_artifacts/animate/Epinions/checkpoints/seed_1_best_model.pt",
+      "sha256": "4C6982F20F20A178A7A10B7E3E00E05DA28E4A535A04C193A886C66E4EAF7010",
+      "size_bytes": 9074122,
+      "category": "Model Output (Large)",
+      "proposed_storage": "External research storage (Zenodo/OSF/cloud \u2014 not yet uploaded)",
+      "availability_status": "LOCAL_ONLY_NOT_PUBLISHED"
+    },
+    {
+      "id": "1826cdf8bfd7",
+      "current_local_path": "local_archive/large_model_artifacts/animate/Epinions/checkpoints/seed_1_ckpt.pt",
+      "sha256": "0551F8558C32FB23D90F07ADB9DDAC0F3375CEB777F933209230CB998B60B5B7",
+      "size_bytes": 26188971,
+      "category": "Model Output (Large)",
+      "proposed_storage": "External research storage (Zenodo/OSF/cloud \u2014 not yet uploaded)",
+      "availability_status": "LOCAL_ONLY_NOT_PUBLISHED"
+    },
+    {
+      "id": "f8902ae1cbff",
+      "current_local_path": "local_archive/large_model_artifacts/animate/Epinions/checkpoints/seed_2_best_model.pt",
+      "sha256": "1ABF1677AEE3CEF001B8B03812DF614F481AB976D046A74B2DED0AE567AAABE2",
+      "size_bytes": 9074122,
+      "category": "Model Output (Large)",
+      "proposed_storage": "External research storage (Zenodo/OSF/cloud \u2014 not yet uploaded)",
+      "availability_status": "LOCAL_ONLY_NOT_PUBLISHED"
+    },
+    {
+      "id": "79b6b8511ec4",
+      "current_local_path": "local_archive/large_model_artifacts/animate/Epinions/checkpoints/seed_2_ckpt.pt",
+      "sha256": "0FEAF089091ADCDF32FF7BE53B3AEA48D7497A63A8E5878C5AFB44B32BB1C249",
+      "size_bytes": 26188971,
+      "category": "Model Output (Large)",
+      "proposed_storage": "External research storage (Zenodo/OSF/cloud \u2014 not yet uploaded)",
+      "availability_status": "LOCAL_ONLY_NOT_PUBLISHED"
+    },
+    {
+      "id": "e19a10c84b50",
+      "current_local_path": "local_archive/large_model_artifacts/animate/Epinions/checkpoints/seed_3_best_model.pt",
+      "sha256": "49E384625C6A032E00380A2292E686891727E16DADC824909B97FB95584DC74A",
+      "size_bytes": 9074122,
+      "category": "Model Output (Large)",
+      "proposed_storage": "External research storage (Zenodo/OSF/cloud \u2014 not yet uploaded)",
+      "availability_status": "LOCAL_ONLY_NOT_PUBLISHED"
+    },
+    {
+      "id": "7e9687b24608",
+      "current_local_path": "local_archive/large_model_artifacts/animate/Epinions/checkpoints/seed_3_ckpt.pt",
+      "sha256": "0652E11CD26BFBA3FCF5A137AEB0255847BAD84AA039057DE0507A5C7D82D13D",
+      "size_bytes": 26188971,
+      "category": "Model Output (Large)",
+      "proposed_storage": "External research storage (Zenodo/OSF/cloud \u2014 not yet uploaded)",
+      "availability_status": "LOCAL_ONLY_NOT_PUBLISHED"
+    },
+    {
+      "id": "1d0697353a73",
+      "current_local_path": "local_archive/large_model_artifacts/animate/Epinions/checkpoints/seed_4_best_model.pt",
+      "sha256": "D327B9F15D625BA348442EBFE9AEADF61049CF734EA87ACE903B3AD51740DB3A",
+      "size_bytes": 9074122,
+      "category": "Model Output (Large)",
+      "proposed_storage": "External research storage (Zenodo/OSF/cloud \u2014 not yet uploaded)",
+      "availability_status": "LOCAL_ONLY_NOT_PUBLISHED"
+    },
+    {
+      "id": "2d04e3f55b16",
+      "current_local_path": "local_archive/large_model_artifacts/animate/Epinions/checkpoints/seed_4_ckpt.pt",
+      "sha256": "C4746D87431830B5E92902592D69175D348B6988091772C276D0DD7394B928EF",
+      "size_bytes": 26188971,
+      "category": "Model Output (Large)",
+      "proposed_storage": "External research storage (Zenodo/OSF/cloud \u2014 not yet uploaded)",
+      "availability_status": "LOCAL_ONLY_NOT_PUBLISHED"
+    },
+    {
+      "id": "10c03fffc0c8",
+      "current_local_path": "local_archive/large_model_artifacts/animate/Epinions/checkpoints/seed_5_best_model.pt",
+      "sha256": "A36890C08D09F0D9EC544A357017C7CB97EBA4CDD496CE26FF2B36FAFFA67663",
+      "size_bytes": 9074122,
+      "category": "Model Output (Large)",
+      "proposed_storage": "External research storage (Zenodo/OSF/cloud \u2014 not yet uploaded)",
+      "availability_status": "LOCAL_ONLY_NOT_PUBLISHED"
+    },
+    {
+      "id": "d7c8cb300114",
+      "current_local_path": "local_archive/large_model_artifacts/animate/Epinions/checkpoints/seed_5_ckpt.pt",
+      "sha256": "DEE771E565A986CDF07804E63AA8F6E7641C9A00A49B38EC0FA3090CAF7421A3",
+      "size_bytes": 26188971,
+      "category": "Model Output (Large)",
+      "proposed_storage": "External research storage (Zenodo/OSF/cloud \u2014 not yet uploaded)",
+      "availability_status": "LOCAL_ONLY_NOT_PUBLISHED"
+    },
+    {
+      "id": "ecf6dbf0a320",
+      "current_local_path": "local_archive/large_model_artifacts/animate/Wiki-Talk/anomaly_scores/curves_seed1.npz",
+      "sha256": "8E0AA22FCB81BACAA20CEAF003189F9F52679A31D1358A983E11C8713A17B0AC",
+      "size_bytes": 59964,
+      "category": "Model Output (Large)",
+      "proposed_storage": "External research storage (Zenodo/OSF/cloud \u2014 not yet uploaded)",
+      "availability_status": "LOCAL_ONLY_NOT_PUBLISHED"
+    },
+    {
+      "id": "0eb4c6b0bacb",
+      "current_local_path": "local_archive/large_model_artifacts/animate/Wiki-Talk/anomaly_scores/seed_1_scores.csv",
+      "sha256": "A84F90815E22F2A5B01CF7D6FB3A38F3A74A0E6698B4C36005ADE402AD65E218",
+      "size_bytes": 69149856,
+      "category": "Model Output (Large)",
+      "proposed_storage": "External research storage (Zenodo/OSF/cloud \u2014 not yet uploaded)",
+      "availability_status": "LOCAL_ONLY_NOT_PUBLISHED"
+    },
+    {
+      "id": "35bf52b3cd55",
+      "current_local_path": "local_archive/large_model_artifacts/animate/Wiki-Talk/anomaly_scores/seed_1_scores.npy",
+      "sha256": "CA857D038BD05EF56135222ABF85DEB117B9EDABFF9AFD26E7471D284C97D582",
+      "size_bytes": 19155208,
+      "category": "Model Output (Large)",
+      "proposed_storage": "External research storage (Zenodo/OSF/cloud \u2014 not yet uploaded)",
+      "availability_status": "LOCAL_ONLY_NOT_PUBLISHED"
+    },
+    {
+      "id": "16fcc2cb8e29",
+      "current_local_path": "local_archive/large_model_artifacts/animate/Wiki-Talk/checkpoints/seed_1_best_model.pt",
+      "sha256": "555661E37C5FA83650D7C6AC0D8FD7685C730D2D3A87A1D969ED7220BEC99D1A",
+      "size_bytes": 9063882,
+      "category": "Model Output (Large)",
+      "proposed_storage": "External research storage (Zenodo/OSF/cloud \u2014 not yet uploaded)",
+      "availability_status": "LOCAL_ONLY_NOT_PUBLISHED"
+    },
+    {
+      "id": "9cbc555d9e70",
+      "current_local_path": "local_archive/large_model_artifacts/animate/Wiki-Talk/checkpoints/seed_1_ckpt.pt",
+      "sha256": "C292FA942F6EA55A451C9D89D392E712F75C871B8C2E6EC243980082386E1717",
+      "size_bytes": 26158187,
+      "category": "Model Output (Large)",
+      "proposed_storage": "External research storage (Zenodo/OSF/cloud \u2014 not yet uploaded)",
+      "availability_status": "LOCAL_ONLY_NOT_PUBLISHED"
+    },
+    {
+      "id": "855024356c9b",
+      "current_local_path": "local_archive/large_model_artifacts/animate/Wiki-Talk/checkpoints/seed_1_inf_ckpt.pt",
+      "sha256": "5025B6C3C614F1909279A92086BEDA8358FADE35C77B7F3554721C541A0D01B0",
+      "size_bytes": 19156698,
+      "category": "Model Output (Large)",
+      "proposed_storage": "External research storage (Zenodo/OSF/cloud \u2014 not yet uploaded)",
+      "availability_status": "LOCAL_ONLY_NOT_PUBLISHED"
+    },
+    {
+      "id": "70b792656a0d",
+      "current_local_path": "local_archive/large_model_artifacts/cola/BlogCatalog/anomaly_scores/curves_seed1.npz",
+      "sha256": "092E9C92317EEE3A4E054404F506D2E9CC9653D546AAAE82716382D97290E2B0",
+      "size_bytes": 37227,
+      "category": "Model Output (Large)",
+      "proposed_storage": "External research storage (Zenodo/OSF/cloud \u2014 not yet uploaded)",
+      "availability_status": "LOCAL_ONLY_NOT_PUBLISHED"
+    },
+    {
+      "id": "f5dc28a00f70",
+      "current_local_path": "local_archive/large_model_artifacts/cola/BlogCatalog/anomaly_scores/seed_1_scores.csv",
+      "sha256": "B97F59B1B0864FECE960755309B2733E9EAE369B23C81A9A60C28159741BBFC8",
+      "size_bytes": 2563895,
+      "category": "Model Output (Large)",
+      "proposed_storage": "External research storage (Zenodo/OSF/cloud \u2014 not yet uploaded)",
+      "availability_status": "LOCAL_ONLY_NOT_PUBLISHED"
+    },
+    {
+      "id": "182562d2460c",
+      "current_local_path": "local_archive/large_model_artifacts/cola/BlogCatalog/anomaly_scores/seed_1_scores.npy",
+      "sha256": "442F4B04CBF503276BD71AD99BB4A19CA7F983769DA4EDABB4589BC30AB48BB9",
+      "size_bytes": 710400,
+      "category": "Model Output (Large)",
+      "proposed_storage": "External research storage (Zenodo/OSF/cloud \u2014 not yet uploaded)",
+      "availability_status": "LOCAL_ONLY_NOT_PUBLISHED"
+    },
+    {
+      "id": "93c4d4f0c35f",
+      "current_local_path": "local_archive/large_model_artifacts/cola/BlogCatalog/anomaly_scores/seed_2_scores.npy",
+      "sha256": "BA31AF5A4FE135C50BC03BF101A27ECFC68FDD7EE14F5A3486A49280A63C3EA8",
+      "size_bytes": 710400,
+      "category": "Model Output (Large)",
+      "proposed_storage": "External research storage (Zenodo/OSF/cloud \u2014 not yet uploaded)",
+      "availability_status": "LOCAL_ONLY_NOT_PUBLISHED"
+    },
+    {
+      "id": "ae734a13f756",
+      "current_local_path": "local_archive/large_model_artifacts/cola/BlogCatalog/anomaly_scores/seed_3_scores.npy",
+      "sha256": "3EFB71B9538739F4166295B0E64BA19C45653EB3FC4A72C207D25261D410D23F",
+      "size_bytes": 710400,
+      "category": "Model Output (Large)",
+      "proposed_storage": "External research storage (Zenodo/OSF/cloud \u2014 not yet uploaded)",
+      "availability_status": "LOCAL_ONLY_NOT_PUBLISHED"
+    },
+    {
+      "id": "854411b50eec",
+      "current_local_path": "local_archive/large_model_artifacts/cola/BlogCatalog/anomaly_scores/seed_4_scores.npy",
+      "sha256": "B1BA6A9DA9FD19A3956D05FB7FEF241DD95AD2B62CDA1EBADB522CC6BAE6E476",
+      "size_bytes": 710400,
+      "category": "Model Output (Large)",
+      "proposed_storage": "External research storage (Zenodo/OSF/cloud \u2014 not yet uploaded)",
+      "availability_status": "LOCAL_ONLY_NOT_PUBLISHED"
+    },
+    {
+      "id": "4344050cb2e2",
+      "current_local_path": "local_archive/large_model_artifacts/cola/BlogCatalog/anomaly_scores/seed_5_scores.npy",
+      "sha256": "B2F1464A5AB8F47422AE1F60D57090E0E69841DF0521189EB7517AE59D1C4966",
+      "size_bytes": 710400,
+      "category": "Model Output (Large)",
+      "proposed_storage": "External research storage (Zenodo/OSF/cloud \u2014 not yet uploaded)",
+      "availability_status": "LOCAL_ONLY_NOT_PUBLISHED"
+    },
+    {
+      "id": "5e396ebd0ed5",
+      "current_local_path": "local_archive/large_model_artifacts/cola/BlogCatalog/checkpoints/seed_1_best_model.pt",
+      "sha256": "1EEC7F31A3BCC5C08E3F88DC5EE666A1A3B6C4E1850D0E0EE723A3EBF511781D",
+      "size_bytes": 22822,
+      "category": "Model Output (Large)",
+      "proposed_storage": "External research storage (Zenodo/OSF/cloud \u2014 not yet uploaded)",
+      "availability_status": "LOCAL_ONLY_NOT_PUBLISHED"
+    },
+    {
+      "id": "4b15f1e1ba7d",
+      "current_local_path": "local_archive/large_model_artifacts/cola/BlogCatalog/checkpoints/seed_1_ckpt.pt",
+      "sha256": "62BDBAAC6AE3E38D4F13FAE9D4099C41D7E766FC4A6B65E39935BB549B6EEA7E",
+      "size_bytes": 74194,
+      "category": "Model Output (Large)",
+      "proposed_storage": "External research storage (Zenodo/OSF/cloud \u2014 not yet uploaded)",
+      "availability_status": "LOCAL_ONLY_NOT_PUBLISHED"
+    },
+    {
+      "id": "109f6322c2e2",
+      "current_local_path": "local_archive/large_model_artifacts/cola/BlogCatalog/checkpoints/seed_2_best_model.pt",
+      "sha256": "867B75673E3C281DD1A9369F0AE129D591F41032CEABCAE4B2F4E6C65E7DD8D0",
+      "size_bytes": 22822,
+      "category": "Model Output (Large)",
+      "proposed_storage": "External research storage (Zenodo/OSF/cloud \u2014 not yet uploaded)",
+      "availability_status": "LOCAL_ONLY_NOT_PUBLISHED"
+    },
+    {
+      "id": "6b253145ba45",
+      "current_local_path": "local_archive/large_model_artifacts/cola/BlogCatalog/checkpoints/seed_2_ckpt.pt",
+      "sha256": "E8E6EF5DBC85DF4640820AEDE28E78E7BF9E7F9A0A07EE4A1B1D28AD9EF9B7EB",
+      "size_bytes": 74194,
+      "category": "Model Output (Large)",
+      "proposed_storage": "External research storage (Zenodo/OSF/cloud \u2014 not yet uploaded)",
+      "availability_status": "LOCAL_ONLY_NOT_PUBLISHED"
+    },
+    {
+      "id": "13f2bfa37e55",
+      "current_local_path": "local_archive/large_model_artifacts/cola/BlogCatalog/checkpoints/seed_3_best_model.pt",
+      "sha256": "EDD1571648B356EE02557BB395E30003D5AB25FEC040360DE5C8A00385C17E04",
+      "size_bytes": 22822,
+      "category": "Model Output (Large)",
+      "proposed_storage": "External research storage (Zenodo/OSF/cloud \u2014 not yet uploaded)",
+      "availability_status": "LOCAL_ONLY_NOT_PUBLISHED"
+    },
+    {
+      "id": "46f4904c7b5b",
+      "current_local_path": "local_archive/large_model_artifacts/cola/BlogCatalog/checkpoints/seed_3_ckpt.pt",
+      "sha256": "37F94293E7C76BBFBD2009C5E7688F11C966757E69E8AA98AC13F6C9668FABD9",
+      "size_bytes": 74194,
+      "category": "Model Output (Large)",
+      "proposed_storage": "External research storage (Zenodo/OSF/cloud \u2014 not yet uploaded)",
+      "availability_status": "LOCAL_ONLY_NOT_PUBLISHED"
+    },
+    {
+      "id": "fdbeb6e705d8",
+      "current_local_path": "local_archive/large_model_artifacts/cola/BlogCatalog/checkpoints/seed_4_best_model.pt",
+      "sha256": "5D7A74ED879608046CE51208C85C18742077B3A0908B93610677916B66479B1B",
+      "size_bytes": 22822,
+      "category": "Model Output (Large)",
+      "proposed_storage": "External research storage (Zenodo/OSF/cloud \u2014 not yet uploaded)",
+      "availability_status": "LOCAL_ONLY_NOT_PUBLISHED"
+    },
+    {
+      "id": "5c49c84387c8",
+      "current_local_path": "local_archive/large_model_artifacts/cola/BlogCatalog/checkpoints/seed_4_ckpt.pt",
+      "sha256": "FCF0229A0D4EB7CCC0259C130FCC52892FEF7290F2C8B1B8DF56841F235A9486",
+      "size_bytes": 74194,
+      "category": "Model Output (Large)",
+      "proposed_storage": "External research storage (Zenodo/OSF/cloud \u2014 not yet uploaded)",
+      "availability_status": "LOCAL_ONLY_NOT_PUBLISHED"
+    },
+    {
+      "id": "7f0c9faec069",
+      "current_local_path": "local_archive/large_model_artifacts/cola/BlogCatalog/checkpoints/seed_5_best_model.pt",
+      "sha256": "9D30981649303A44A167E0030034439A3485E90A0DAD236AE14B68EE9A1AB4F6",
+      "size_bytes": 22822,
+      "category": "Model Output (Large)",
+      "proposed_storage": "External research storage (Zenodo/OSF/cloud \u2014 not yet uploaded)",
+      "availability_status": "LOCAL_ONLY_NOT_PUBLISHED"
+    },
+    {
+      "id": "3a32e860f135",
+      "current_local_path": "local_archive/large_model_artifacts/cola/BlogCatalog/checkpoints/seed_5_ckpt.pt",
+      "sha256": "6A31ECD5F50FA53BA747551581AA754EA4F164265FF93D289C10A5BB2061F4E2",
+      "size_bytes": 74194,
+      "category": "Model Output (Large)",
+      "proposed_storage": "External research storage (Zenodo/OSF/cloud \u2014 not yet uploaded)",
+      "availability_status": "LOCAL_ONLY_NOT_PUBLISHED"
+    },
+    {
+      "id": "76fa2ef81114",
+      "current_local_path": "local_archive/large_model_artifacts/cola/Email-Enron/anomaly_scores/curves_seed1.npz",
+      "sha256": "FA72963AE0038425093F5B4A1F5F4D05E90D2920ACA785AEC909EE3831BC2911",
+      "size_bytes": 25526,
+      "category": "Model Output (Large)",
+      "proposed_storage": "External research storage (Zenodo/OSF/cloud \u2014 not yet uploaded)",
+      "availability_status": "LOCAL_ONLY_NOT_PUBLISHED"
+    },
+    {
+      "id": "8ae460b1adfd",
+      "current_local_path": "local_archive/large_model_artifacts/cola/Email-Enron/anomaly_scores/seed_10_scores.npy",
+      "sha256": "DEAABD71AAE53F19669E9D65FC2A88799B5C798C0861126A0C88904A23A8F1C6",
+      "size_bytes": 293664,
+      "category": "Model Output (Large)",
+      "proposed_storage": "External research storage (Zenodo/OSF/cloud \u2014 not yet uploaded)",
+      "availability_status": "LOCAL_ONLY_NOT_PUBLISHED"
+    },
+    {
+      "id": "8dc1370f8604",
+      "current_local_path": "local_archive/large_model_artifacts/cola/Email-Enron/anomaly_scores/seed_11_scores.npy",
+      "sha256": "85D209424E85B08469BA3F2E6B5A91F979607F4FA9F6E6F3CEEBB191884C1C4A",
+      "size_bytes": 293664,
+      "category": "Model Output (Large)",
+      "proposed_storage": "External research storage (Zenodo/OSF/cloud \u2014 not yet uploaded)",
+      "availability_status": "LOCAL_ONLY_NOT_PUBLISHED"
+    },
+    {
+      "id": "97dbef582dbe",
+      "current_local_path": "local_archive/large_model_artifacts/cola/Email-Enron/anomaly_scores/seed_12_scores.npy",
+      "sha256": "2ACEC988C3C0E4A440225E17CA5863AF5D8C1373603E23EFA483485916C8EEA6",
+      "size_bytes": 293664,
+      "category": "Model Output (Large)",
+      "proposed_storage": "External research storage (Zenodo/OSF/cloud \u2014 not yet uploaded)",
+      "availability_status": "LOCAL_ONLY_NOT_PUBLISHED"
+    },
+    {
+      "id": "2ae99a07e20f",
+      "current_local_path": "local_archive/large_model_artifacts/cola/Email-Enron/anomaly_scores/seed_13_scores.npy",
+      "sha256": "42E2C65D6D8E854F3FF65501E97FA384C17838D8F106BA64895132493702BE7F",
+      "size_bytes": 293664,
+      "category": "Model Output (Large)",
+      "proposed_storage": "External research storage (Zenodo/OSF/cloud \u2014 not yet uploaded)",
+      "availability_status": "LOCAL_ONLY_NOT_PUBLISHED"
+    },
+    {
+      "id": "a1cdf7b17096",
+      "current_local_path": "local_archive/large_model_artifacts/cola/Email-Enron/anomaly_scores/seed_14_scores.npy",
+      "sha256": "FC37EAE469DF7C2F7B89A67E7C5D8984E5FE7A4441884309D36A37326AA3D2BE",
+      "size_bytes": 293664,
+      "category": "Model Output (Large)",
+      "proposed_storage": "External research storage (Zenodo/OSF/cloud \u2014 not yet uploaded)",
+      "availability_status": "LOCAL_ONLY_NOT_PUBLISHED"
+    },
+    {
+      "id": "9baee098125c",
+      "current_local_path": "local_archive/large_model_artifacts/cola/Email-Enron/anomaly_scores/seed_15_scores.npy",
+      "sha256": "8499A667542F62478AED53D9585143CA6E7D8416B170054F0961F5AD30C5B876",
+      "size_bytes": 293664,
+      "category": "Model Output (Large)",
+      "proposed_storage": "External research storage (Zenodo/OSF/cloud \u2014 not yet uploaded)",
+      "availability_status": "LOCAL_ONLY_NOT_PUBLISHED"
+    },
+    {
+      "id": "9495ad9229c7",
+      "current_local_path": "local_archive/large_model_artifacts/cola/Email-Enron/anomaly_scores/seed_1_scores.csv",
+      "sha256": "6AC1B98081F2A2F1D81647953A6DA1A81DD45AB22F191F1B83950C0B3CB14877",
+      "size_bytes": 1051185,
+      "category": "Model Output (Large)",
+      "proposed_storage": "External research storage (Zenodo/OSF/cloud \u2014 not yet uploaded)",
+      "availability_status": "LOCAL_ONLY_NOT_PUBLISHED"
+    },
+    {
+      "id": "fb5282d94e92",
+      "current_local_path": "local_archive/large_model_artifacts/cola/Email-Enron/anomaly_scores/seed_1_scores.npy",
+      "sha256": "01815BB86F8E1FF4549FD79C1622CD6C7243D8D4DADE6C9DB6A29D06AB68BDBC",
+      "size_bytes": 293664,
+      "category": "Model Output (Large)",
+      "proposed_storage": "External research storage (Zenodo/OSF/cloud \u2014 not yet uploaded)",
+      "availability_status": "LOCAL_ONLY_NOT_PUBLISHED"
+    },
+    {
+      "id": "16a59832e0d0",
+      "current_local_path": "local_archive/large_model_artifacts/cola/Email-Enron/anomaly_scores/seed_2_scores.npy",
+      "sha256": "F819F35B989E1DCACA49CD112BCD3B665481B30F5E45FA261060DD8D45EAA694",
+      "size_bytes": 293664,
+      "category": "Model Output (Large)",
+      "proposed_storage": "External research storage (Zenodo/OSF/cloud \u2014 not yet uploaded)",
+      "availability_status": "LOCAL_ONLY_NOT_PUBLISHED"
+    },
+    {
+      "id": "11f0b099d7d5",
+      "current_local_path": "local_archive/large_model_artifacts/cola/Email-Enron/anomaly_scores/seed_3_scores.npy",
+      "sha256": "61CA473DBC3B94FDA512F8EB1A924E4378FDA0269578C850176AF9E992A2FFAD",
+      "size_bytes": 293664,
+      "category": "Model Output (Large)",
+      "proposed_storage": "External research storage (Zenodo/OSF/cloud \u2014 not yet uploaded)",
+      "availability_status": "LOCAL_ONLY_NOT_PUBLISHED"
+    },
+    {
+      "id": "776f4887b0b6",
+      "current_local_path": "local_archive/large_model_artifacts/cola/Email-Enron/anomaly_scores/seed_4_scores.npy",
+      "sha256": "90CBEFCDABEE25B60B4105D25F149C2A9063EDEC9434B10320098A1EF53D8903",
+      "size_bytes": 293664,
+      "category": "Model Output (Large)",
+      "proposed_storage": "External research storage (Zenodo/OSF/cloud \u2014 not yet uploaded)",
+      "availability_status": "LOCAL_ONLY_NOT_PUBLISHED"
+    },
+    {
+      "id": "77cacd201367",
+      "current_local_path": "local_archive/large_model_artifacts/cola/Email-Enron/anomaly_scores/seed_5_scores.npy",
+      "sha256": "4FCCB2A28B14D576394B4611EE55DA31D7BC4C6CB56692C676C841CE477CBE73",
+      "size_bytes": 293664,
+      "category": "Model Output (Large)",
+      "proposed_storage": "External research storage (Zenodo/OSF/cloud \u2014 not yet uploaded)",
+      "availability_status": "LOCAL_ONLY_NOT_PUBLISHED"
+    },
+    {
+      "id": "6b56dfc7dfb3",
+      "current_local_path": "local_archive/large_model_artifacts/cola/Email-Enron/anomaly_scores/seed_6_scores.npy",
+      "sha256": "188739C491023D1B6CD2B063EECBE359FC1527CA1736BD036649476271AB4F3E",
+      "size_bytes": 293664,
+      "category": "Model Output (Large)",
+      "proposed_storage": "External research storage (Zenodo/OSF/cloud \u2014 not yet uploaded)",
+      "availability_status": "LOCAL_ONLY_NOT_PUBLISHED"
+    },
+    {
+      "id": "78d6191ee822",
+      "current_local_path": "local_archive/large_model_artifacts/cola/Email-Enron/anomaly_scores/seed_7_scores.npy",
+      "sha256": "05129A332D7A00D835CC356BCC9E18B38FB5CCA34DA7E6657E4414488A07AD1B",
+      "size_bytes": 293664,
+      "category": "Model Output (Large)",
+      "proposed_storage": "External research storage (Zenodo/OSF/cloud \u2014 not yet uploaded)",
+      "availability_status": "LOCAL_ONLY_NOT_PUBLISHED"
+    },
+    {
+      "id": "8d8b2214526c",
+      "current_local_path": "local_archive/large_model_artifacts/cola/Email-Enron/anomaly_scores/seed_8_scores.npy",
+      "sha256": "2F88269A2B2A62AC01C4FEEB6EB64CE84A3C8F110C082D571D1449A9DCD4BA6E",
+      "size_bytes": 293664,
+      "category": "Model Output (Large)",
+      "proposed_storage": "External research storage (Zenodo/OSF/cloud \u2014 not yet uploaded)",
+      "availability_status": "LOCAL_ONLY_NOT_PUBLISHED"
+    },
+    {
+      "id": "50a3325bd6cc",
+      "current_local_path": "local_archive/large_model_artifacts/cola/Email-Enron/anomaly_scores/seed_9_scores.npy",
+      "sha256": "9C6B5FE96486A1FF8241DE89C99C5C296200DEF8F092BE3546A30B4BDF53BEF8",
+      "size_bytes": 293664,
+      "category": "Model Output (Large)",
+      "proposed_storage": "External research storage (Zenodo/OSF/cloud \u2014 not yet uploaded)",
+      "availability_status": "LOCAL_ONLY_NOT_PUBLISHED"
+    },
+    {
+      "id": "8b7281108f0e",
+      "current_local_path": "local_archive/large_model_artifacts/cola/Email-Enron/checkpoints/seed_10_best_model.pt",
+      "sha256": "77986CBB283940F5E02FAE8A22A56D902F8276BC5233BDD17133E6D3D8B2FC73",
+      "size_bytes": 22831,
+      "category": "Model Output (Large)",
+      "proposed_storage": "External research storage (Zenodo/OSF/cloud \u2014 not yet uploaded)",
+      "availability_status": "LOCAL_ONLY_NOT_PUBLISHED"
+    },
+    {
+      "id": "84115cd1d0bb",
+      "current_local_path": "local_archive/large_model_artifacts/cola/Email-Enron/checkpoints/seed_10_ckpt.pt",
+      "sha256": "6BC02D9210C443DB5AE89914769398F38A522F96B0786E71132B60AB767D8248",
+      "size_bytes": 74222,
+      "category": "Model Output (Large)",
+      "proposed_storage": "External research storage (Zenodo/OSF/cloud \u2014 not yet uploaded)",
+      "availability_status": "LOCAL_ONLY_NOT_PUBLISHED"
+    },
+    {
+      "id": "f9c476448412",
+      "current_local_path": "local_archive/large_model_artifacts/cola/Email-Enron/checkpoints/seed_11_best_model.pt",
+      "sha256": "CAC27EDE774A48443A7460BB9340EF7FB9DCDA310DB47D94A3792C1FE2D3FB4A",
+      "size_bytes": 22831,
+      "category": "Model Output (Large)",
+      "proposed_storage": "External research storage (Zenodo/OSF/cloud \u2014 not yet uploaded)",
+      "availability_status": "LOCAL_ONLY_NOT_PUBLISHED"
+    },
+    {
+      "id": "a250668f0c82",
+      "current_local_path": "local_archive/large_model_artifacts/cola/Email-Enron/checkpoints/seed_11_ckpt.pt",
+      "sha256": "728A7CCEE35F7B9DC6B4C0F9F652DFCA0D206D24401653D04EC95872FE7695F2",
+      "size_bytes": 74222,
+      "category": "Model Output (Large)",
+      "proposed_storage": "External research storage (Zenodo/OSF/cloud \u2014 not yet uploaded)",
+      "availability_status": "LOCAL_ONLY_NOT_PUBLISHED"
+    },
+    {
+      "id": "774b0a17837d",
+      "current_local_path": "local_archive/large_model_artifacts/cola/Email-Enron/checkpoints/seed_12_best_model.pt",
+      "sha256": "341DD8A1644E7523F00925D428E232DB7454729B6E233CCD17D381DE2472BEB9",
+      "size_bytes": 22831,
+      "category": "Model Output (Large)",
+      "proposed_storage": "External research storage (Zenodo/OSF/cloud \u2014 not yet uploaded)",
+      "availability_status": "LOCAL_ONLY_NOT_PUBLISHED"
+    },
+    {
+      "id": "dd794a8c59aa",
+      "current_local_path": "local_archive/large_model_artifacts/cola/Email-Enron/checkpoints/seed_12_ckpt.pt",
+      "sha256": "1C85D3B99304625BDAA7BA5ACCCF84A8B96979A020EF1EEA29B51C871819F162",
+      "size_bytes": 74222,
+      "category": "Model Output (Large)",
+      "proposed_storage": "External research storage (Zenodo/OSF/cloud \u2014 not yet uploaded)",
+      "availability_status": "LOCAL_ONLY_NOT_PUBLISHED"
+    },
+    {
+      "id": "5e700ad96d5f",
+      "current_local_path": "local_archive/large_model_artifacts/cola/Email-Enron/checkpoints/seed_13_best_model.pt",
+      "sha256": "3160D34028008216ED0A3146676A7BB1E7E2D7E535972E1350DC7BE09E83FD05",
+      "size_bytes": 22831,
+      "category": "Model Output (Large)",
+      "proposed_storage": "External research storage (Zenodo/OSF/cloud \u2014 not yet uploaded)",
+      "availability_status": "LOCAL_ONLY_NOT_PUBLISHED"
+    },
+    {
+      "id": "1daaffb8f4a8",
+      "current_local_path": "local_archive/large_model_artifacts/cola/Email-Enron/checkpoints/seed_13_ckpt.pt",
+      "sha256": "48F1FC288C193FDD1698E79AD6CEAFCB79475FE3B71DF5D03E8D8BC98B1CC272",
+      "size_bytes": 74222,
+      "category": "Model Output (Large)",
+      "proposed_storage": "External research storage (Zenodo/OSF/cloud \u2014 not yet uploaded)",
+      "availability_status": "LOCAL_ONLY_NOT_PUBLISHED"
+    },
+    {
+      "id": "9d3c58c00deb",
+      "current_local_path": "local_archive/large_model_artifacts/cola/Email-Enron/checkpoints/seed_14_best_model.pt",
+      "sha256": "3A36C3DE8F44CEBC03CEA8C164FF7CC8EF2AD8CDAAAC9B1A6A1AB60BFA11DD5F",
+      "size_bytes": 22831,
+      "category": "Model Output (Large)",
+      "proposed_storage": "External research storage (Zenodo/OSF/cloud \u2014 not yet uploaded)",
+      "availability_status": "LOCAL_ONLY_NOT_PUBLISHED"
+    },
+    {
+      "id": "af5f6467db8c",
+      "current_local_path": "local_archive/large_model_artifacts/cola/Email-Enron/checkpoints/seed_14_ckpt.pt",
+      "sha256": "647F60C5569178D74CF6E3EC29F7AD687360AB027D5CD343763B0C9FDD76ED0D",
+      "size_bytes": 74222,
+      "category": "Model Output (Large)",
+      "proposed_storage": "External research storage (Zenodo/OSF/cloud \u2014 not yet uploaded)",
+      "availability_status": "LOCAL_ONLY_NOT_PUBLISHED"
+    },
+    {
+      "id": "6ee330fa24ab",
+      "current_local_path": "local_archive/large_model_artifacts/cola/Email-Enron/checkpoints/seed_15_best_model.pt",
+      "sha256": "8C0CB745C013A804327207C41B8DC64F11496A7F89D5DF4537AA67FBF9893E89",
+      "size_bytes": 22831,
+      "category": "Model Output (Large)",
+      "proposed_storage": "External research storage (Zenodo/OSF/cloud \u2014 not yet uploaded)",
+      "availability_status": "LOCAL_ONLY_NOT_PUBLISHED"
+    },
+    {
+      "id": "ec2b0f44dd05",
+      "current_local_path": "local_archive/large_model_artifacts/cola/Email-Enron/checkpoints/seed_15_ckpt.pt",
+      "sha256": "D4203CBE18B487CFAB73F30D677E71B3842C2E7A525A91C59256F542064A411A",
+      "size_bytes": 74222,
+      "category": "Model Output (Large)",
+      "proposed_storage": "External research storage (Zenodo/OSF/cloud \u2014 not yet uploaded)",
+      "availability_status": "LOCAL_ONLY_NOT_PUBLISHED"
+    },
+    {
+      "id": "0f85733b371a",
+      "current_local_path": "local_archive/large_model_artifacts/cola/Email-Enron/checkpoints/seed_1_best_model.pt",
+      "sha256": "A9F77C4DCD03CB090F9B4AE53782BC663AA7D0698BE9F19D57DC968B27B31CD6",
+      "size_bytes": 22822,
+      "category": "Model Output (Large)",
+      "proposed_storage": "External research storage (Zenodo/OSF/cloud \u2014 not yet uploaded)",
+      "availability_status": "LOCAL_ONLY_NOT_PUBLISHED"
+    },
+    {
+      "id": "984fe9c71490",
+      "current_local_path": "local_archive/large_model_artifacts/cola/Email-Enron/checkpoints/seed_1_ckpt.pt",
+      "sha256": "6AAA363C830841CC72147855E7EA6A550B0BEE795A096F100B5F02A01E14AD21",
+      "size_bytes": 74130,
+      "category": "Model Output (Large)",
+      "proposed_storage": "External research storage (Zenodo/OSF/cloud \u2014 not yet uploaded)",
+      "availability_status": "LOCAL_ONLY_NOT_PUBLISHED"
+    },
+    {
+      "id": "227e61098eb6",
+      "current_local_path": "local_archive/large_model_artifacts/cola/Email-Enron/checkpoints/seed_2_best_model.pt",
+      "sha256": "8BFBDC8B93F73680060E6F222AE25E5ED2F0CA10F72B8A1029EBC7F0F6517A61",
+      "size_bytes": 22822,
+      "category": "Model Output (Large)",
+      "proposed_storage": "External research storage (Zenodo/OSF/cloud \u2014 not yet uploaded)",
+      "availability_status": "LOCAL_ONLY_NOT_PUBLISHED"
+    },
+    {
+      "id": "a40a524ef6d3",
+      "current_local_path": "local_archive/large_model_artifacts/cola/Email-Enron/checkpoints/seed_2_ckpt.pt",
+      "sha256": "DA135F9891154B20DE7406D516E1A0F6B3ABC1F92A455F05FF3CB93D29A1B4F5",
+      "size_bytes": 74194,
+      "category": "Model Output (Large)",
+      "proposed_storage": "External research storage (Zenodo/OSF/cloud \u2014 not yet uploaded)",
+      "availability_status": "LOCAL_ONLY_NOT_PUBLISHED"
+    },
+    {
+      "id": "82565d160f34",
+      "current_local_path": "local_archive/large_model_artifacts/cola/Email-Enron/checkpoints/seed_3_best_model.pt",
+      "sha256": "72DAAF08EA98EBDF3EB35A2BD04806C9A97EA14F67BCF5E2D9664C435D544118",
+      "size_bytes": 22822,
+      "category": "Model Output (Large)",
+      "proposed_storage": "External research storage (Zenodo/OSF/cloud \u2014 not yet uploaded)",
+      "availability_status": "LOCAL_ONLY_NOT_PUBLISHED"
+    },
+    {
+      "id": "f311b2187398",
+      "current_local_path": "local_archive/large_model_artifacts/cola/Email-Enron/checkpoints/seed_3_ckpt.pt",
+      "sha256": "794F6058A9B88E38967C9C71F59F9E9A99AD142EDDB9F2BB7721D9E2B7B70D74",
+      "size_bytes": 74194,
+      "category": "Model Output (Large)",
+      "proposed_storage": "External research storage (Zenodo/OSF/cloud \u2014 not yet uploaded)",
+      "availability_status": "LOCAL_ONLY_NOT_PUBLISHED"
+    },
+    {
+      "id": "5219aa83e4e1",
+      "current_local_path": "local_archive/large_model_artifacts/cola/Email-Enron/checkpoints/seed_4_best_model.pt",
+      "sha256": "E475031C87D4ED90F55DF054305A7C11DBB6A53BA5992DF3C5DFA559246B7DE1",
+      "size_bytes": 22822,
+      "category": "Model Output (Large)",
+      "proposed_storage": "External research storage (Zenodo/OSF/cloud \u2014 not yet uploaded)",
+      "availability_status": "LOCAL_ONLY_NOT_PUBLISHED"
+    },
+    {
+      "id": "9c8c5675403d",
+      "current_local_path": "local_archive/large_model_artifacts/cola/Email-Enron/checkpoints/seed_4_ckpt.pt",
+      "sha256": "98C69FAE2941FCE778518BD1842EE5BA38E53F548601136C0285BE14B57495D2",
+      "size_bytes": 74194,
+      "category": "Model Output (Large)",
+      "proposed_storage": "External research storage (Zenodo/OSF/cloud \u2014 not yet uploaded)",
+      "availability_status": "LOCAL_ONLY_NOT_PUBLISHED"
+    },
+    {
+      "id": "596b95c99334",
+      "current_local_path": "local_archive/large_model_artifacts/cola/Email-Enron/checkpoints/seed_5_best_model.pt",
+      "sha256": "1ECA7F36C8B3698CF148C7E6B9B8E9767FDBE7C3F9F6669230391282444264A4",
+      "size_bytes": 22822,
+      "category": "Model Output (Large)",
+      "proposed_storage": "External research storage (Zenodo/OSF/cloud \u2014 not yet uploaded)",
+      "availability_status": "LOCAL_ONLY_NOT_PUBLISHED"
+    },
+    {
+      "id": "004583dab105",
+      "current_local_path": "local_archive/large_model_artifacts/cola/Email-Enron/checkpoints/seed_5_ckpt.pt",
+      "sha256": "576153F8E0B7890AD67E729B2BCAF9AEB90E41C066084D433E033C34CBC80CCB",
+      "size_bytes": 74194,
+      "category": "Model Output (Large)",
+      "proposed_storage": "External research storage (Zenodo/OSF/cloud \u2014 not yet uploaded)",
+      "availability_status": "LOCAL_ONLY_NOT_PUBLISHED"
+    },
+    {
+      "id": "d817d9f248b8",
+      "current_local_path": "local_archive/large_model_artifacts/cola/Email-Enron/checkpoints/seed_6_best_model.pt",
+      "sha256": "D8BA68354CE7D88152DAF8E0C867B03DCA328428105B902894666EA313E47802",
+      "size_bytes": 22822,
+      "category": "Model Output (Large)",
+      "proposed_storage": "External research storage (Zenodo/OSF/cloud \u2014 not yet uploaded)",
+      "availability_status": "LOCAL_ONLY_NOT_PUBLISHED"
+    },
+    {
+      "id": "019b7e8860bf",
+      "current_local_path": "local_archive/large_model_artifacts/cola/Email-Enron/checkpoints/seed_6_ckpt.pt",
+      "sha256": "10B249B9ED2A198CD482A295442545486F4B9B95D826CF584F33353EDC476EA2",
+      "size_bytes": 74194,
+      "category": "Model Output (Large)",
+      "proposed_storage": "External research storage (Zenodo/OSF/cloud \u2014 not yet uploaded)",
+      "availability_status": "LOCAL_ONLY_NOT_PUBLISHED"
+    },
+    {
+      "id": "b4e8074bfa38",
+      "current_local_path": "local_archive/large_model_artifacts/cola/Email-Enron/checkpoints/seed_7_best_model.pt",
+      "sha256": "D46C855DDB9D7E4C60F1106CB184AF540F03FAD3CEA0A957F04EE4B92442E6C4",
+      "size_bytes": 22822,
+      "category": "Model Output (Large)",
+      "proposed_storage": "External research storage (Zenodo/OSF/cloud \u2014 not yet uploaded)",
+      "availability_status": "LOCAL_ONLY_NOT_PUBLISHED"
+    },
+    {
+      "id": "241e9d4230bb",
+      "current_local_path": "local_archive/large_model_artifacts/cola/Email-Enron/checkpoints/seed_7_ckpt.pt",
+      "sha256": "70F6DB8EFDEF438CE512E72D45E56EBB39AD7C3A712183C223E5D26B170D15D3",
+      "size_bytes": 74194,
+      "category": "Model Output (Large)",
+      "proposed_storage": "External research storage (Zenodo/OSF/cloud \u2014 not yet uploaded)",
+      "availability_status": "LOCAL_ONLY_NOT_PUBLISHED"
+    },
+    {
+      "id": "946edba84758",
+      "current_local_path": "local_archive/large_model_artifacts/cola/Email-Enron/checkpoints/seed_8_best_model.pt",
+      "sha256": "6BB60E9D473994E3CD841C4AA1067DDB502F3A05CF4FAE0259D9EB7ECBC8F4D3",
+      "size_bytes": 22822,
+      "category": "Model Output (Large)",
+      "proposed_storage": "External research storage (Zenodo/OSF/cloud \u2014 not yet uploaded)",
+      "availability_status": "LOCAL_ONLY_NOT_PUBLISHED"
+    },
+    {
+      "id": "215e78f49dce",
+      "current_local_path": "local_archive/large_model_artifacts/cola/Email-Enron/checkpoints/seed_8_ckpt.pt",
+      "sha256": "DD79D6459A52B819C64B1A6EE6B2031715938DE54A661ACBDA7091BBE5EAC37E",
+      "size_bytes": 74194,
+      "category": "Model Output (Large)",
+      "proposed_storage": "External research storage (Zenodo/OSF/cloud \u2014 not yet uploaded)",
+      "availability_status": "LOCAL_ONLY_NOT_PUBLISHED"
+    },
+    {
+      "id": "d0bb16508922",
+      "current_local_path": "local_archive/large_model_artifacts/cola/Email-Enron/checkpoints/seed_9_best_model.pt",
+      "sha256": "4340AEACC8A9E6F06145EE47B4BF8C96404A4277EB94E85DF5895A5E53FAFD4F",
+      "size_bytes": 22822,
+      "category": "Model Output (Large)",
+      "proposed_storage": "External research storage (Zenodo/OSF/cloud \u2014 not yet uploaded)",
+      "availability_status": "LOCAL_ONLY_NOT_PUBLISHED"
+    },
+    {
+      "id": "fda3dd387050",
+      "current_local_path": "local_archive/large_model_artifacts/cola/Email-Enron/checkpoints/seed_9_ckpt.pt",
+      "sha256": "1D7116A0DBBA80222761FDDEEEEFA23DD658D6D59C1FE096AF2BCDC52857BA03",
+      "size_bytes": 74194,
+      "category": "Model Output (Large)",
+      "proposed_storage": "External research storage (Zenodo/OSF/cloud \u2014 not yet uploaded)",
+      "availability_status": "LOCAL_ONLY_NOT_PUBLISHED"
+    },
+    {
+      "id": "eaff64991088",
+      "current_local_path": "local_archive/large_model_artifacts/cola/Epinions/anomaly_scores/curves_seed1.npz",
+      "sha256": "9FA2F929A30ECA82092C0AEEC744A720BDBA4ACCAE77BF89B476774E946E56A6",
+      "size_bytes": 40830,
+      "category": "Model Output (Large)",
+      "proposed_storage": "External research storage (Zenodo/OSF/cloud \u2014 not yet uploaded)",
+      "availability_status": "LOCAL_ONLY_NOT_PUBLISHED"
+    },
+    {
+      "id": "2e175f743b7e",
+      "current_local_path": "local_archive/large_model_artifacts/cola/Epinions/anomaly_scores/seed_1_scores.csv",
+      "sha256": "F922D5A13F2AAF199D33BA75598FCF2294D9DBE5F1652E56365ACC2D2947C964",
+      "size_bytes": 3839215,
+      "category": "Model Output (Large)",
+      "proposed_storage": "External research storage (Zenodo/OSF/cloud \u2014 not yet uploaded)",
+      "availability_status": "LOCAL_ONLY_NOT_PUBLISHED"
+    },
+    {
+      "id": "4632c9c3fe37",
+      "current_local_path": "local_archive/large_model_artifacts/cola/Epinions/anomaly_scores/seed_1_scores.npy",
+      "sha256": "F31FF5D6783D24654D33BB16CD1504A05690B56663FADB2F96FAF1334E403B46",
+      "size_bytes": 1054752,
+      "category": "Model Output (Large)",
+      "proposed_storage": "External research storage (Zenodo/OSF/cloud \u2014 not yet uploaded)",
+      "availability_status": "LOCAL_ONLY_NOT_PUBLISHED"
+    },
+    {
+      "id": "af33ea263fd9",
+      "current_local_path": "local_archive/large_model_artifacts/cola/Epinions/anomaly_scores/seed_2_scores.npy",
+      "sha256": "A2D7F37CCECBE3168C37944FB10210B9B162BD7848AC7EBADE10C4523D15BD20",
+      "size_bytes": 1054752,
+      "category": "Model Output (Large)",
+      "proposed_storage": "External research storage (Zenodo/OSF/cloud \u2014 not yet uploaded)",
+      "availability_status": "LOCAL_ONLY_NOT_PUBLISHED"
+    },
+    {
+      "id": "79f8a82cec7a",
+      "current_local_path": "local_archive/large_model_artifacts/cola/Epinions/anomaly_scores/seed_3_scores.npy",
+      "sha256": "22AA46CA02975FF464E28ADD70A2AD137702421E936C11536E72ECF1C0933B4A",
+      "size_bytes": 1054752,
+      "category": "Model Output (Large)",
+      "proposed_storage": "External research storage (Zenodo/OSF/cloud \u2014 not yet uploaded)",
+      "availability_status": "LOCAL_ONLY_NOT_PUBLISHED"
+    },
+    {
+      "id": "4b2dfa48b37c",
+      "current_local_path": "local_archive/large_model_artifacts/cola/Epinions/anomaly_scores/seed_4_scores.npy",
+      "sha256": "60A42662130E222BE04A80994429BFAC4052C51476C0171BA25A9DAAE3C1CD2A",
+      "size_bytes": 1054752,
+      "category": "Model Output (Large)",
+      "proposed_storage": "External research storage (Zenodo/OSF/cloud \u2014 not yet uploaded)",
+      "availability_status": "LOCAL_ONLY_NOT_PUBLISHED"
+    },
+    {
+      "id": "13bf4b2d28ce",
+      "current_local_path": "local_archive/large_model_artifacts/cola/Epinions/anomaly_scores/seed_5_scores.npy",
+      "sha256": "61A92256BC33535579EAB3C17F29A2CE6624B5076113682C8FF25E1475E191EB",
+      "size_bytes": 1054752,
+      "category": "Model Output (Large)",
+      "proposed_storage": "External research storage (Zenodo/OSF/cloud \u2014 not yet uploaded)",
+      "availability_status": "LOCAL_ONLY_NOT_PUBLISHED"
+    },
+    {
+      "id": "e9ee77c4afab",
+      "current_local_path": "local_archive/large_model_artifacts/cola/Epinions/checkpoints/seed_1_best_model.pt",
+      "sha256": "BE80D538DE560AD48C106793EE0A9D9601E66175FD74D1CD948A37AC3292A094",
+      "size_bytes": 24102,
+      "category": "Model Output (Large)",
+      "proposed_storage": "External research storage (Zenodo/OSF/cloud \u2014 not yet uploaded)",
+      "availability_status": "LOCAL_ONLY_NOT_PUBLISHED"
+    },
+    {
+      "id": "07564fa48283",
+      "current_local_path": "local_archive/large_model_artifacts/cola/Epinions/checkpoints/seed_1_ckpt.pt",
+      "sha256": "AB932D8DF78849A603BBA1531D653CD03031076D70124617A680994AB60B1F35",
+      "size_bytes": 78034,
+      "category": "Model Output (Large)",
+      "proposed_storage": "External research storage (Zenodo/OSF/cloud \u2014 not yet uploaded)",
+      "availability_status": "LOCAL_ONLY_NOT_PUBLISHED"
+    },
+    {
+      "id": "6500553e8681",
+      "current_local_path": "local_archive/large_model_artifacts/cola/Epinions/checkpoints/seed_2_best_model.pt",
+      "sha256": "4DFCDE17CD098B6149429D1652EE0FC5ED597B9A6CDAAB100FF89206FA0A1DF3",
+      "size_bytes": 24102,
+      "category": "Model Output (Large)",
+      "proposed_storage": "External research storage (Zenodo/OSF/cloud \u2014 not yet uploaded)",
+      "availability_status": "LOCAL_ONLY_NOT_PUBLISHED"
+    },
+    {
+      "id": "fef972699e5e",
+      "current_local_path": "local_archive/large_model_artifacts/cola/Epinions/checkpoints/seed_2_ckpt.pt",
+      "sha256": "296F3AD479265A0A2CD5BD803BB93467205358B8077C985E2D6EAEB7EF1BE9E6",
+      "size_bytes": 78034,
+      "category": "Model Output (Large)",
+      "proposed_storage": "External research storage (Zenodo/OSF/cloud \u2014 not yet uploaded)",
+      "availability_status": "LOCAL_ONLY_NOT_PUBLISHED"
+    },
+    {
+      "id": "075de14cca93",
+      "current_local_path": "local_archive/large_model_artifacts/cola/Epinions/checkpoints/seed_3_best_model.pt",
+      "sha256": "3210097EA484F80418D529506F933306380C3D5A42A1E5FEB7C9892158BCEB51",
+      "size_bytes": 24102,
+      "category": "Model Output (Large)",
+      "proposed_storage": "External research storage (Zenodo/OSF/cloud \u2014 not yet uploaded)",
+      "availability_status": "LOCAL_ONLY_NOT_PUBLISHED"
+    },
+    {
+      "id": "09bde02a9239",
+      "current_local_path": "local_archive/large_model_artifacts/cola/Epinions/checkpoints/seed_3_ckpt.pt",
+      "sha256": "E0DDE3AFCD2BE6B6FAA20706B877903DB5155C458985949E306EAD38EDF15F2D",
+      "size_bytes": 78034,
+      "category": "Model Output (Large)",
+      "proposed_storage": "External research storage (Zenodo/OSF/cloud \u2014 not yet uploaded)",
+      "availability_status": "LOCAL_ONLY_NOT_PUBLISHED"
+    },
+    {
+      "id": "1f698d49ff74",
+      "current_local_path": "local_archive/large_model_artifacts/cola/Epinions/checkpoints/seed_4_best_model.pt",
+      "sha256": "13837768727C53B579AF2D68BD20DF59C73471C3E4ABD070B1CDA2291A56B026",
+      "size_bytes": 24102,
+      "category": "Model Output (Large)",
+      "proposed_storage": "External research storage (Zenodo/OSF/cloud \u2014 not yet uploaded)",
+      "availability_status": "LOCAL_ONLY_NOT_PUBLISHED"
+    },
+    {
+      "id": "efff87aada43",
+      "current_local_path": "local_archive/large_model_artifacts/cola/Epinions/checkpoints/seed_4_ckpt.pt",
+      "sha256": "921866D304417E0C56E12A3D06D5333EFB13CDAF7AFC564474F18B6F2791828A",
+      "size_bytes": 78034,
+      "category": "Model Output (Large)",
+      "proposed_storage": "External research storage (Zenodo/OSF/cloud \u2014 not yet uploaded)",
+      "availability_status": "LOCAL_ONLY_NOT_PUBLISHED"
+    },
+    {
+      "id": "f5bca77383b2",
+      "current_local_path": "local_archive/large_model_artifacts/cola/Epinions/checkpoints/seed_5_best_model.pt",
+      "sha256": "6706DEF6C806A38B721F365C2AFE9F053CECACDBE6A025711BB4EF227C1BE530",
+      "size_bytes": 24102,
+      "category": "Model Output (Large)",
+      "proposed_storage": "External research storage (Zenodo/OSF/cloud \u2014 not yet uploaded)",
+      "availability_status": "LOCAL_ONLY_NOT_PUBLISHED"
+    },
+    {
+      "id": "3c172f49946d",
+      "current_local_path": "local_archive/large_model_artifacts/cola/Epinions/checkpoints/seed_5_ckpt.pt",
+      "sha256": "9D4B4CB5590E38A52CD9F15B5C3C409A9BC171F97C54878B3221C2CC09CBDD83",
+      "size_bytes": 78034,
+      "category": "Model Output (Large)",
+      "proposed_storage": "External research storage (Zenodo/OSF/cloud \u2014 not yet uploaded)",
+      "availability_status": "LOCAL_ONLY_NOT_PUBLISHED"
+    },
+    {
+      "id": "0a1824169a72",
+      "current_local_path": "local_archive/large_model_artifacts/cola/Wiki-Talk/anomaly_scores/curves_seed1.npz",
+      "sha256": "E63F750181CA308D0EF7F0D0B4D3999BB4AC18C7B31B590F79946F0581A046C8",
+      "size_bytes": 48371,
+      "category": "Model Output (Large)",
+      "proposed_storage": "External research storage (Zenodo/OSF/cloud \u2014 not yet uploaded)",
+      "availability_status": "LOCAL_ONLY_NOT_PUBLISHED"
+    },
+    {
+      "id": "aea70dced566",
+      "current_local_path": "local_archive/large_model_artifacts/cola/Wiki-Talk/anomaly_scores/seed_1_scores.csv",
+      "sha256": "A3F359328183763E9985BEA1D3EA455B0A6DA783E70E70F077741ED8F109DE7D",
+      "size_bytes": 72919138,
+      "category": "Model Output (Large)",
+      "proposed_storage": "External research storage (Zenodo/OSF/cloud \u2014 not yet uploaded)",
+      "availability_status": "LOCAL_ONLY_NOT_PUBLISHED"
+    },
+    {
+      "id": "591ff4c8dff9",
+      "current_local_path": "local_archive/large_model_artifacts/cola/Wiki-Talk/anomaly_scores/seed_1_scores.npy",
+      "sha256": "E5057FE36811ECE42ECBCDD88F378CCBFA823248E0032ACB0F01D29FD77430DB",
+      "size_bytes": 19155208,
+      "category": "Model Output (Large)",
+      "proposed_storage": "External research storage (Zenodo/OSF/cloud \u2014 not yet uploaded)",
+      "availability_status": "LOCAL_ONLY_NOT_PUBLISHED"
+    },
+    {
+      "id": "4c80261ca1bd",
+      "current_local_path": "local_archive/large_model_artifacts/cola/Wiki-Talk/checkpoints/seed_1_best_model.pt",
+      "sha256": "59DC0D1C890B30763238C120DA413A73450DD872CCF57422DD6153499FB988C8",
+      "size_bytes": 22822,
+      "category": "Model Output (Large)",
+      "proposed_storage": "External research storage (Zenodo/OSF/cloud \u2014 not yet uploaded)",
+      "availability_status": "LOCAL_ONLY_NOT_PUBLISHED"
+    },
+    {
+      "id": "06bc5f74cac3",
+      "current_local_path": "local_archive/large_model_artifacts/cola/Wiki-Talk/checkpoints/seed_1_ckpt.pt",
+      "sha256": "66718E22A89CBAAC557020F930DF7A936CE174411A7D5C0140A564F78B22CBD2",
+      "size_bytes": 74130,
+      "category": "Model Output (Large)",
+      "proposed_storage": "External research storage (Zenodo/OSF/cloud \u2014 not yet uploaded)",
+      "availability_status": "LOCAL_ONLY_NOT_PUBLISHED"
+    },
+    {
+      "id": "e5b9e0e566af",
+      "current_local_path": "local_archive/large_model_artifacts/cola/Wiki-Talk/checkpoints/seed_1_inf_ckpt.pt",
+      "sha256": "E57B554CAED080047879F1F629CBEA085E033F3D5AD2E6845ACAFCDA62990069",
+      "size_bytes": 19156961,
+      "category": "Model Output (Large)",
+      "proposed_storage": "External research storage (Zenodo/OSF/cloud \u2014 not yet uploaded)",
+      "availability_status": "LOCAL_ONLY_NOT_PUBLISHED"
+    },
+    {
+      "id": "128bd6fd55d6",
+      "current_local_path": "local_archive/large_model_artifacts/dominant/Epinions/anomaly_scores.csv",
+      "sha256": "AC95BF570726F3F59DFAEF13BF7DC2F83B3800DA30FEDD362F45EB8BD772B347",
+      "size_bytes": 2527333,
+      "category": "Model Output (Large)",
+      "proposed_storage": "External research storage (Zenodo/OSF/cloud \u2014 not yet uploaded)",
+      "availability_status": "LOCAL_ONLY_NOT_PUBLISHED"
+    },
+    {
+      "id": "e9cdec6dda4c",
+      "current_local_path": "local_archive/large_model_artifacts/dominant/Wiki-Talk/anomaly_scores.csv",
+      "sha256": "6ECB85E130E7C6839B0230B852D4F5EE3093D2B903C3EC2CE57367DD3C8EFA0C",
+      "size_bytes": 49196305,
+      "category": "Model Output (Large)",
+      "proposed_storage": "External research storage (Zenodo/OSF/cloud \u2014 not yet uploaded)",
+      "availability_status": "LOCAL_ONLY_NOT_PUBLISHED"
+    },
+    {
+      "id": "042c4beaf118",
+      "current_local_path": "local_archive/large_model_artifacts/gadam/dec26_outputs/GADAM_track1_BlogCatalog_ranking_seed1.npy",
+      "sha256": "65BAC2C3B8AA380CCC9D87EDBCA91A7DAAAE769DC3EE901FE3E7EA2F0F452681",
+      "size_bytes": 355264,
+      "category": "Model Output (Large)",
+      "proposed_storage": "External research storage (Zenodo/OSF/cloud \u2014 not yet uploaded)",
+      "availability_status": "LOCAL_ONLY_NOT_PUBLISHED"
+    },
+    {
+      "id": "20de9449d087",
+      "current_local_path": "local_archive/large_model_artifacts/gadam/dec26_outputs/GADAM_track1_BlogCatalog_scores_seed1.npy",
+      "sha256": "C16B5B323BA3999839879484B9F6E7E44202AA292885FCA42E56510CF872EA9E",
+      "size_bytes": 355264,
+      "category": "Model Output (Large)",
+      "proposed_storage": "External research storage (Zenodo/OSF/cloud \u2014 not yet uploaded)",
+      "availability_status": "LOCAL_ONLY_NOT_PUBLISHED"
+    },
+    {
+      "id": "844213b7e3f3",
+      "current_local_path": "local_archive/large_model_artifacts/gadam/dec26_outputs/GADAM_track1_Email-Enron_ranking_seed1.npy",
+      "sha256": "0A48F28D52B32EF7B072788DE1D7E4634F99B9C57616E73DCF8446CB7F2149A7",
+      "size_bytes": 146896,
+      "category": "Model Output (Large)",
+      "proposed_storage": "External research storage (Zenodo/OSF/cloud \u2014 not yet uploaded)",
+      "availability_status": "LOCAL_ONLY_NOT_PUBLISHED"
+    },
+    {
+      "id": "f35fc3480c70",
+      "current_local_path": "local_archive/large_model_artifacts/gadam/dec26_outputs/GADAM_track1_Email-Enron_scores_seed1.npy",
+      "sha256": "D5767DFD3A80156948D8DD4FFC92CE3389EDA0B5D9AF83FC5C3DC3727988BC6B",
+      "size_bytes": 146896,
+      "category": "Model Output (Large)",
+      "proposed_storage": "External research storage (Zenodo/OSF/cloud \u2014 not yet uploaded)",
+      "availability_status": "LOCAL_ONLY_NOT_PUBLISHED"
+    },
+    {
+      "id": "66e89227448c",
+      "current_local_path": "local_archive/large_model_artifacts/gadam/dec26_outputs/GADAM_track1_Epinions_ranking_seed1.npy",
+      "sha256": "CCEAA4868C0EFAA6CB5748836F88D87CFAD35F2617DCBA4B2E9DBACC1A8AEECA",
+      "size_bytes": 527440,
+      "category": "Model Output (Large)",
+      "proposed_storage": "External research storage (Zenodo/OSF/cloud \u2014 not yet uploaded)",
+      "availability_status": "LOCAL_ONLY_NOT_PUBLISHED"
+    },
+    {
+      "id": "33ad1958d906",
+      "current_local_path": "local_archive/large_model_artifacts/gadam/dec26_outputs/GADAM_track1_Epinions_scores_seed1.npy",
+      "sha256": "C818092D525868E5763FB6CE76368499513B99EDAE1F0C03BAAE662B43E59F0C",
+      "size_bytes": 527440,
+      "category": "Model Output (Large)",
+      "proposed_storage": "External research storage (Zenodo/OSF/cloud \u2014 not yet uploaded)",
+      "availability_status": "LOCAL_ONLY_NOT_PUBLISHED"
+    },
+    {
+      "id": "55849f644b37",
+      "current_local_path": "local_archive/large_model_artifacts/gadam/dec26_outputs/GADAM_track2_BlogCatalog_5K_ranking_seed1.npy",
+      "sha256": "DCC81DF89097C10008D9FE0043366D2FFD9BA7264D80CBA7CCC9E5C35527C6CE",
+      "size_bytes": 20912,
+      "category": "Model Output (Large)",
+      "proposed_storage": "External research storage (Zenodo/OSF/cloud \u2014 not yet uploaded)",
+      "availability_status": "LOCAL_ONLY_NOT_PUBLISHED"
+    },
+    {
+      "id": "26ab7f7cc16b",
+      "current_local_path": "local_archive/large_model_artifacts/gadam/dec26_outputs/GADAM_track2_BlogCatalog_5K_scores_seed1.npy",
+      "sha256": "4816CDBBA86F0C9B9D2AD4CAEC57EBBCEDCE5309AD3D4592526173EF6956982C",
+      "size_bytes": 20912,
+      "category": "Model Output (Large)",
+      "proposed_storage": "External research storage (Zenodo/OSF/cloud \u2014 not yet uploaded)",
+      "availability_status": "LOCAL_ONLY_NOT_PUBLISHED"
+    },
+    {
+      "id": "33976e32c460",
+      "current_local_path": "local_archive/large_model_artifacts/gadam/dec26_outputs/GADAM_track2_books_ranking_seed1.npy",
+      "sha256": "047A731741D30D699699D461A65ED73F465B0B9A18DC802838798AAEED342DE3",
+      "size_bytes": 5800,
+      "category": "Model Output (Large)",
+      "proposed_storage": "External research storage (Zenodo/OSF/cloud \u2014 not yet uploaded)",
+      "availability_status": "LOCAL_ONLY_NOT_PUBLISHED"
+    },
+    {
+      "id": "0b2cce3ae3c4",
+      "current_local_path": "local_archive/large_model_artifacts/gadam/dec26_outputs/GADAM_track2_books_scores_seed1.npy",
+      "sha256": "9AE019722C6CF9CE2A4DA2B87A90D71B79C51B4CE58E5801A6BAE6224BF4F4B5",
+      "size_bytes": 5800,
+      "category": "Model Output (Large)",
+      "proposed_storage": "External research storage (Zenodo/OSF/cloud \u2014 not yet uploaded)",
+      "availability_status": "LOCAL_ONLY_NOT_PUBLISHED"
+    },
+    {
+      "id": "7436807319e3",
+      "current_local_path": "local_archive/large_model_artifacts/gadam/dec26_outputs/GADAM_track2_disney_ranking_seed1.npy",
+      "sha256": "6674D6B886F57C43E7A85FC693FCAAC999BF3C0631ADD4B8E41813155AC8A86B",
+      "size_bytes": 624,
+      "category": "Model Output (Large)",
+      "proposed_storage": "External research storage (Zenodo/OSF/cloud \u2014 not yet uploaded)",
+      "availability_status": "LOCAL_ONLY_NOT_PUBLISHED"
+    },
+    {
+      "id": "93bf79a693f2",
+      "current_local_path": "local_archive/large_model_artifacts/gadam/dec26_outputs/GADAM_track2_disney_scores_seed1.npy",
+      "sha256": "CE7FB6687DACB823B5D5721ACD33D1EB46D0CF48F9B0AC6C09D7C9E882550866",
+      "size_bytes": 624,
+      "category": "Model Output (Large)",
+      "proposed_storage": "External research storage (Zenodo/OSF/cloud \u2014 not yet uploaded)",
+      "availability_status": "LOCAL_ONLY_NOT_PUBLISHED"
+    },
+    {
+      "id": "3670e239eec8",
+      "current_local_path": "local_archive/large_model_artifacts/gadam/dec26_outputs/GADAM_track2_reddit_ranking_seed1.npy",
+      "sha256": "7EC712924508C7BDC891B65D49D9AE358F8940AB80070583DA4D57AD5DF59ADB",
+      "size_bytes": 44064,
+      "category": "Model Output (Large)",
+      "proposed_storage": "External research storage (Zenodo/OSF/cloud \u2014 not yet uploaded)",
+      "availability_status": "LOCAL_ONLY_NOT_PUBLISHED"
+    },
+    {
+      "id": "48436acacea4",
+      "current_local_path": "local_archive/large_model_artifacts/gadam/dec26_outputs/GADAM_track2_reddit_scores_seed1.npy",
+      "sha256": "ABA76E414AC0F023CF1805EDBC05C9BBDAF41A90EE9D44034B3299BC5C624EA3",
+      "size_bytes": 44064,
+      "category": "Model Output (Large)",
+      "proposed_storage": "External research storage (Zenodo/OSF/cloud \u2014 not yet uploaded)",
+      "availability_status": "LOCAL_ONLY_NOT_PUBLISHED"
+    },
+    {
+      "id": "f3dd88dd3e4f",
+      "current_local_path": "local_archive/large_model_artifacts/gadam/dec26_outputs/_tmp/best_local_s1.pt",
+      "sha256": "15E6D65B209DB2BF0E12F82557BCC827F032BF4C6BA0B3E76A00FF2A8BB1B5C3",
+      "size_bytes": 6014,
+      "category": "Model Output (Large)",
+      "proposed_storage": "External research storage (Zenodo/OSF/cloud \u2014 not yet uploaded)",
+      "availability_status": "LOCAL_ONLY_NOT_PUBLISHED"
+    },
+    {
+      "id": "4efbe555b266",
+      "current_local_path": "local_archive/large_model_artifacts/gradate/dec26_outputs/GRADATE_track1_BlogCatalog_ranking_seed1.npy",
+      "sha256": "96AA4F5B10BDDBA30481375A771FE6EB2E87EEF36865434F09C0D9752EB72EEF",
+      "size_bytes": 355264,
+      "category": "Model Output (Large)",
+      "proposed_storage": "External research storage (Zenodo/OSF/cloud \u2014 not yet uploaded)",
+      "availability_status": "LOCAL_ONLY_NOT_PUBLISHED"
+    },
+    {
+      "id": "8b950a1c3359",
+      "current_local_path": "local_archive/large_model_artifacts/gradate/dec26_outputs/GRADATE_track1_BlogCatalog_scores_seed1.npy",
+      "sha256": "6510A74F0786BBA4C3D58B433E50E1632582CFE7735A77DA74B4B6D455CE0524",
+      "size_bytes": 355264,
+      "category": "Model Output (Large)",
+      "proposed_storage": "External research storage (Zenodo/OSF/cloud \u2014 not yet uploaded)",
+      "availability_status": "LOCAL_ONLY_NOT_PUBLISHED"
+    },
+    {
+      "id": "e93f3bc00340",
+      "current_local_path": "local_archive/large_model_artifacts/gradate/dec26_outputs/GRADATE_track1_Email-Enron_ranking_seed1.npy",
+      "sha256": "5D3C490A2EA2BE4A074954D87092D85F893B39413621B424B51EEEAEEE26E597",
+      "size_bytes": 146896,
+      "category": "Model Output (Large)",
+      "proposed_storage": "External research storage (Zenodo/OSF/cloud \u2014 not yet uploaded)",
+      "availability_status": "LOCAL_ONLY_NOT_PUBLISHED"
+    },
+    {
+      "id": "18a8e6691ee8",
+      "current_local_path": "local_archive/large_model_artifacts/gradate/dec26_outputs/GRADATE_track1_Email-Enron_scores_seed1.npy",
+      "sha256": "427257E7DFC078EE785F7A935AF57CF84B91D8FF5A604F7600B03029293E6675",
+      "size_bytes": 146896,
+      "category": "Model Output (Large)",
+      "proposed_storage": "External research storage (Zenodo/OSF/cloud \u2014 not yet uploaded)",
+      "availability_status": "LOCAL_ONLY_NOT_PUBLISHED"
+    },
+    {
+      "id": "c577e75ffb14",
+      "current_local_path": "local_archive/large_model_artifacts/gradate/dec26_outputs/GRADATE_track1_Epinions_ranking_seed1.npy",
+      "sha256": "4EBE9F772A35B602D068B1012B68B9D74BF03967F8DFCC07B8A05FE9E4D8A08F",
+      "size_bytes": 527440,
+      "category": "Model Output (Large)",
+      "proposed_storage": "External research storage (Zenodo/OSF/cloud \u2014 not yet uploaded)",
+      "availability_status": "LOCAL_ONLY_NOT_PUBLISHED"
+    },
+    {
+      "id": "2d19873e5f48",
+      "current_local_path": "local_archive/large_model_artifacts/gradate/dec26_outputs/GRADATE_track1_Epinions_scores_seed1.npy",
+      "sha256": "FCFA2B56AE55723CD66D58447344E45CE0C12CC13B19EDB02B18F838633592DB",
+      "size_bytes": 527440,
+      "category": "Model Output (Large)",
+      "proposed_storage": "External research storage (Zenodo/OSF/cloud \u2014 not yet uploaded)",
+      "availability_status": "LOCAL_ONLY_NOT_PUBLISHED"
+    },
+    {
+      "id": "8fffc0d05de9",
+      "current_local_path": "local_archive/large_model_artifacts/gradate/dec26_outputs/GRADATE_track2_BlogCatalog_5K_ranking_seed1.npy",
+      "sha256": "BE82FDED3B4702F33D432FAB07043E81A17E176245D819966049663C4ACC4091",
+      "size_bytes": 20912,
+      "category": "Model Output (Large)",
+      "proposed_storage": "External research storage (Zenodo/OSF/cloud \u2014 not yet uploaded)",
+      "availability_status": "LOCAL_ONLY_NOT_PUBLISHED"
+    },
+    {
+      "id": "c97b71b06a74",
+      "current_local_path": "local_archive/large_model_artifacts/gradate/dec26_outputs/GRADATE_track2_BlogCatalog_5K_scores_seed1.npy",
+      "sha256": "B6ECABFE9D941CB4FB8B95E41796A5196B78340CF72FC0D2C1D6E3CE10F0EB8A",
+      "size_bytes": 20912,
+      "category": "Model Output (Large)",
+      "proposed_storage": "External research storage (Zenodo/OSF/cloud \u2014 not yet uploaded)",
+      "availability_status": "LOCAL_ONLY_NOT_PUBLISHED"
+    },
+    {
+      "id": "1e910d27d7a8",
+      "current_local_path": "local_archive/large_model_artifacts/gradate/dec26_outputs/GRADATE_track2_books_ranking_seed1.npy",
+      "sha256": "F90B1B8B3005B4F0CE57673F7E106E78A0C3586A46DFDCB1A52E4B80EE2B2CFE",
+      "size_bytes": 5800,
+      "category": "Model Output (Large)",
+      "proposed_storage": "External research storage (Zenodo/OSF/cloud \u2014 not yet uploaded)",
+      "availability_status": "LOCAL_ONLY_NOT_PUBLISHED"
+    },
+    {
+      "id": "922def777bd6",
+      "current_local_path": "local_archive/large_model_artifacts/gradate/dec26_outputs/GRADATE_track2_books_scores_seed1.npy",
+      "sha256": "4E0FA596150C640A9C8C9149CFE3EE8159DC7C284727CC96F1C4E01BCCF0C57C",
+      "size_bytes": 5800,
+      "category": "Model Output (Large)",
+      "proposed_storage": "External research storage (Zenodo/OSF/cloud \u2014 not yet uploaded)",
+      "availability_status": "LOCAL_ONLY_NOT_PUBLISHED"
+    },
+    {
+      "id": "26167e7e35a5",
+      "current_local_path": "local_archive/large_model_artifacts/gradate/dec26_outputs/GRADATE_track2_disney_ranking_seed1.npy",
+      "sha256": "6A6AEAE348279613263ED029AE83837803C3E5920F42700A4CA2EF5D6DC4B3CB",
+      "size_bytes": 624,
+      "category": "Model Output (Large)",
+      "proposed_storage": "External research storage (Zenodo/OSF/cloud \u2014 not yet uploaded)",
+      "availability_status": "LOCAL_ONLY_NOT_PUBLISHED"
+    },
+    {
+      "id": "97ca01476976",
+      "current_local_path": "local_archive/large_model_artifacts/gradate/dec26_outputs/GRADATE_track2_disney_scores_seed1.npy",
+      "sha256": "59FCC34F98F930A48EE4539030806E3A367D62917BBDDBFB0DD2F93C95DE47DE",
+      "size_bytes": 624,
+      "category": "Model Output (Large)",
+      "proposed_storage": "External research storage (Zenodo/OSF/cloud \u2014 not yet uploaded)",
+      "availability_status": "LOCAL_ONLY_NOT_PUBLISHED"
+    },
+    {
+      "id": "04c5e6919392",
+      "current_local_path": "local_archive/large_model_artifacts/gradate/dec26_outputs/GRADATE_track2_reddit_ranking_seed1.npy",
+      "sha256": "1A9975FB9E9367C009FC7221281C1F098128E02C75C66012365AC7ED2449592D",
+      "size_bytes": 44064,
+      "category": "Model Output (Large)",
+      "proposed_storage": "External research storage (Zenodo/OSF/cloud \u2014 not yet uploaded)",
+      "availability_status": "LOCAL_ONLY_NOT_PUBLISHED"
+    },
+    {
+      "id": "e43fd6e488c2",
+      "current_local_path": "local_archive/large_model_artifacts/gradate/dec26_outputs/GRADATE_track2_reddit_scores_seed1.npy",
+      "sha256": "9DDB705C77CE1365B960345885196265F30273A01190FC90D0A4EF158C7D080B",
+      "size_bytes": 44064,
+      "category": "Model Output (Large)",
+      "proposed_storage": "External research storage (Zenodo/OSF/cloud \u2014 not yet uploaded)",
+      "availability_status": "LOCAL_ONLY_NOT_PUBLISHED"
+    },
+    {
+      "id": "10014efe2c19",
+      "current_local_path": "local_archive/large_model_artifacts/nlgad/dec26_outputs/NLGAD_track1_BlogCatalog_ranking_seed1.npy",
+      "sha256": "E2AD8A7DF1EB0BC5FA54C6D16A315893C9557BC112D22DF5F14A3B1EBAA21472",
+      "size_bytes": 355264,
+      "category": "Model Output (Large)",
+      "proposed_storage": "External research storage (Zenodo/OSF/cloud \u2014 not yet uploaded)",
+      "availability_status": "LOCAL_ONLY_NOT_PUBLISHED"
+    },
+    {
+      "id": "a95a967509df",
+      "current_local_path": "local_archive/large_model_artifacts/nlgad/dec26_outputs/NLGAD_track1_BlogCatalog_scores_seed1.npy",
+      "sha256": "9A536E682702316A05A17E48BAF559A894F02784E9EBDA1E83865D8F87D8E261",
+      "size_bytes": 355264,
+      "category": "Model Output (Large)",
+      "proposed_storage": "External research storage (Zenodo/OSF/cloud \u2014 not yet uploaded)",
+      "availability_status": "LOCAL_ONLY_NOT_PUBLISHED"
+    },
+    {
+      "id": "f5b66328a90f",
+      "current_local_path": "local_archive/large_model_artifacts/nlgad/dec26_outputs/NLGAD_track1_Email-Enron_ranking_seed1.npy",
+      "sha256": "56FECF45C8A43F536B20707ABCF8B65F82CCC420A6B33B151D4C8CBB883D9680",
+      "size_bytes": 146896,
+      "category": "Model Output (Large)",
+      "proposed_storage": "External research storage (Zenodo/OSF/cloud \u2014 not yet uploaded)",
+      "availability_status": "LOCAL_ONLY_NOT_PUBLISHED"
+    },
+    {
+      "id": "8a8416ac844e",
+      "current_local_path": "local_archive/large_model_artifacts/nlgad/dec26_outputs/NLGAD_track1_Email-Enron_scores_seed1.npy",
+      "sha256": "4866E63B9DA02E3B1BF96EE43D192E72D1B5B5D01DAEC8B43D5D50071D24D312",
+      "size_bytes": 146896,
+      "category": "Model Output (Large)",
+      "proposed_storage": "External research storage (Zenodo/OSF/cloud \u2014 not yet uploaded)",
+      "availability_status": "LOCAL_ONLY_NOT_PUBLISHED"
+    },
+    {
+      "id": "f43bc82ed030",
+      "current_local_path": "local_archive/large_model_artifacts/nlgad/dec26_outputs/NLGAD_track1_Epinions_ranking_seed1.npy",
+      "sha256": "6E38B1DC151D8932EAD5817B66BC3EBF3BA45E4F7D1C3BAD02B7483BAB0D85B4",
+      "size_bytes": 527440,
+      "category": "Model Output (Large)",
+      "proposed_storage": "External research storage (Zenodo/OSF/cloud \u2014 not yet uploaded)",
+      "availability_status": "LOCAL_ONLY_NOT_PUBLISHED"
+    },
+    {
+      "id": "618cf75dc1e9",
+      "current_local_path": "local_archive/large_model_artifacts/nlgad/dec26_outputs/NLGAD_track1_Epinions_scores_seed1.npy",
+      "sha256": "4D129463B560B239C4911954CFC26BF19A55C80E9A0CBE3CB7FE6A7EEA038F8E",
+      "size_bytes": 527440,
+      "category": "Model Output (Large)",
+      "proposed_storage": "External research storage (Zenodo/OSF/cloud \u2014 not yet uploaded)",
+      "availability_status": "LOCAL_ONLY_NOT_PUBLISHED"
+    },
+    {
+      "id": "f67a3d8a7405",
+      "current_local_path": "local_archive/large_model_artifacts/nlgad/dec26_outputs/NLGAD_track2_BlogCatalog_5K_ranking_seed1.npy",
+      "sha256": "6EAB6A63A114085B89011CAE50B72744C8BA811B607011C74AC5FCF303D48F49",
+      "size_bytes": 20912,
+      "category": "Model Output (Large)",
+      "proposed_storage": "External research storage (Zenodo/OSF/cloud \u2014 not yet uploaded)",
+      "availability_status": "LOCAL_ONLY_NOT_PUBLISHED"
+    },
+    {
+      "id": "746c1a2a9de9",
+      "current_local_path": "local_archive/large_model_artifacts/nlgad/dec26_outputs/NLGAD_track2_BlogCatalog_5K_scores_seed1.npy",
+      "sha256": "207DF3AFAD615B8EC1BE531835151C3C6936183885C200C4E72CD6A5342A7FA9",
+      "size_bytes": 20912,
+      "category": "Model Output (Large)",
+      "proposed_storage": "External research storage (Zenodo/OSF/cloud \u2014 not yet uploaded)",
+      "availability_status": "LOCAL_ONLY_NOT_PUBLISHED"
+    },
+    {
+      "id": "ae8025da5c0f",
+      "current_local_path": "local_archive/large_model_artifacts/nlgad/dec26_outputs/NLGAD_track2_books_ranking_seed1.npy",
+      "sha256": "9E8A3D28A49033F9A8E54E0134D7FADD070618EAEF9E4BDD601FE5C9216B1DA9",
+      "size_bytes": 5800,
+      "category": "Model Output (Large)",
+      "proposed_storage": "External research storage (Zenodo/OSF/cloud \u2014 not yet uploaded)",
+      "availability_status": "LOCAL_ONLY_NOT_PUBLISHED"
+    },
+    {
+      "id": "9813b85d9142",
+      "current_local_path": "local_archive/large_model_artifacts/nlgad/dec26_outputs/NLGAD_track2_books_scores_seed1.npy",
+      "sha256": "AA5065E8CAD17741275FB0E93A450F632E41686C6CF500B2A65AAF365C4EE76D",
+      "size_bytes": 5800,
+      "category": "Model Output (Large)",
+      "proposed_storage": "External research storage (Zenodo/OSF/cloud \u2014 not yet uploaded)",
+      "availability_status": "LOCAL_ONLY_NOT_PUBLISHED"
+    },
+    {
+      "id": "1ee88bdc3e24",
+      "current_local_path": "local_archive/large_model_artifacts/nlgad/dec26_outputs/NLGAD_track2_disney_ranking_seed1.npy",
+      "sha256": "58591711EB451F5127B4CC1CE3CA8B7780E805B9290DFF9BB846F598DB2F1C31",
+      "size_bytes": 624,
+      "category": "Model Output (Large)",
+      "proposed_storage": "External research storage (Zenodo/OSF/cloud \u2014 not yet uploaded)",
+      "availability_status": "LOCAL_ONLY_NOT_PUBLISHED"
+    },
+    {
+      "id": "9f624074a5b2",
+      "current_local_path": "local_archive/large_model_artifacts/nlgad/dec26_outputs/NLGAD_track2_disney_scores_seed1.npy",
+      "sha256": "A37B3313AA4611DFFEA7A0439F6E6C5C12BC3D08E91B4CA2BA2709962B4A4453",
+      "size_bytes": 624,
+      "category": "Model Output (Large)",
+      "proposed_storage": "External research storage (Zenodo/OSF/cloud \u2014 not yet uploaded)",
+      "availability_status": "LOCAL_ONLY_NOT_PUBLISHED"
+    },
+    {
+      "id": "8b356434ccaf",
+      "current_local_path": "local_archive/large_model_artifacts/nlgad/dec26_outputs/NLGAD_track2_reddit_ranking_seed1.npy",
+      "sha256": "6BDAAA6FC74DD4EA7A4FB987E13051DCFF06984FD3B952ADD2C2603A1CF5D0C9",
+      "size_bytes": 44064,
+      "category": "Model Output (Large)",
+      "proposed_storage": "External research storage (Zenodo/OSF/cloud \u2014 not yet uploaded)",
+      "availability_status": "LOCAL_ONLY_NOT_PUBLISHED"
+    },
+    {
+      "id": "30c4c6f73d26",
+      "current_local_path": "local_archive/large_model_artifacts/nlgad/dec26_outputs/NLGAD_track2_reddit_scores_seed1.npy",
+      "sha256": "38A542AC1F5ACB5AF172CB943602C623206CAD5946C78BEE4435674712DEDFD8",
+      "size_bytes": 44064,
+      "category": "Model Output (Large)",
+      "proposed_storage": "External research storage (Zenodo/OSF/cloud \u2014 not yet uploaded)",
+      "availability_status": "LOCAL_ONLY_NOT_PUBLISHED"
+    },
+    {
+      "id": "14ebe1e20235",
+      "current_local_path": "local_archive/large_model_artifacts/vgod/dec26_outputs/VGOD_track1_BlogCatalog_ranking_seed1.npy",
+      "sha256": "2CF9698B72E45F12E4B1F17C499D463E049A7FA16DE4D994E9BBBAC63D810016",
+      "size_bytes": 355264,
+      "category": "Model Output (Large)",
+      "proposed_storage": "External research storage (Zenodo/OSF/cloud \u2014 not yet uploaded)",
+      "availability_status": "LOCAL_ONLY_NOT_PUBLISHED"
+    },
+    {
+      "id": "22ac79c7ed12",
+      "current_local_path": "local_archive/large_model_artifacts/vgod/dec26_outputs/VGOD_track1_BlogCatalog_scores_seed1.npy",
+      "sha256": "2C967B8ABA47AF5ABD5800253CA6961F8B2313B5E284936D3473BFF6E026C3BF",
+      "size_bytes": 355264,
+      "category": "Model Output (Large)",
+      "proposed_storage": "External research storage (Zenodo/OSF/cloud \u2014 not yet uploaded)",
+      "availability_status": "LOCAL_ONLY_NOT_PUBLISHED"
+    },
+    {
+      "id": "8f727362e0f3",
+      "current_local_path": "local_archive/large_model_artifacts/vgod/dec26_outputs/VGOD_track1_Email-Enron_ranking_seed1.npy",
+      "sha256": "2650A92A19CFDDEAA1DC472461A3218E93ABB010A4F203A9488AC3198FAF97F8",
+      "size_bytes": 146896,
+      "category": "Model Output (Large)",
+      "proposed_storage": "External research storage (Zenodo/OSF/cloud \u2014 not yet uploaded)",
+      "availability_status": "LOCAL_ONLY_NOT_PUBLISHED"
+    },
+    {
+      "id": "40063bc6f7f3",
+      "current_local_path": "local_archive/large_model_artifacts/vgod/dec26_outputs/VGOD_track1_Email-Enron_scores_seed1.npy",
+      "sha256": "9CAD27877EDBEB808D0027FAD28BA173FA4E77A38D2D0ABE7951028DA16AEC90",
+      "size_bytes": 146896,
+      "category": "Model Output (Large)",
+      "proposed_storage": "External research storage (Zenodo/OSF/cloud \u2014 not yet uploaded)",
+      "availability_status": "LOCAL_ONLY_NOT_PUBLISHED"
+    },
+    {
+      "id": "11230ab24640",
+      "current_local_path": "local_archive/large_model_artifacts/vgod/dec26_outputs/VGOD_track1_Epinions_ranking_seed1.npy",
+      "sha256": "620924BC9C08EF4F16A59AB4945825B7BEDCCA58B24B2991A71B61F03A2AB00B",
+      "size_bytes": 527440,
+      "category": "Model Output (Large)",
+      "proposed_storage": "External research storage (Zenodo/OSF/cloud \u2014 not yet uploaded)",
+      "availability_status": "LOCAL_ONLY_NOT_PUBLISHED"
+    },
+    {
+      "id": "0bcfae1777b1",
+      "current_local_path": "local_archive/large_model_artifacts/vgod/dec26_outputs/VGOD_track1_Epinions_scores_seed1.npy",
+      "sha256": "321AF820A08B7B9A6F853309E6A4C752BAB615323500B8649A58DD883485E30E",
+      "size_bytes": 527440,
+      "category": "Model Output (Large)",
+      "proposed_storage": "External research storage (Zenodo/OSF/cloud \u2014 not yet uploaded)",
+      "availability_status": "LOCAL_ONLY_NOT_PUBLISHED"
+    },
+    {
+      "id": "9f6f18dcb871",
+      "current_local_path": "local_archive/large_model_artifacts/vgod/dec26_outputs/VGOD_track2_BlogCatalog_5K_ranking_seed1.npy",
+      "sha256": "11F43CA2830D8C7A1DFE48CE8209E7045559DF830786AC405DD33E9FE790934D",
+      "size_bytes": 20912,
+      "category": "Model Output (Large)",
+      "proposed_storage": "External research storage (Zenodo/OSF/cloud \u2014 not yet uploaded)",
+      "availability_status": "LOCAL_ONLY_NOT_PUBLISHED"
+    },
+    {
+      "id": "b1c3d897060a",
+      "current_local_path": "local_archive/large_model_artifacts/vgod/dec26_outputs/VGOD_track2_BlogCatalog_5K_scores_seed1.npy",
+      "sha256": "49DFB5424C59D93FAF7717E4253FAC9652BF5F39D46ADED9793192D623FF860B",
+      "size_bytes": 20912,
+      "category": "Model Output (Large)",
+      "proposed_storage": "External research storage (Zenodo/OSF/cloud \u2014 not yet uploaded)",
+      "availability_status": "LOCAL_ONLY_NOT_PUBLISHED"
+    },
+    {
+      "id": "91ec94397401",
+      "current_local_path": "local_archive/large_model_artifacts/vgod/dec26_outputs/VGOD_track2_books_ranking_seed1.npy",
+      "sha256": "C4C84E18364627DECBB46539C6838F69CDE6914ECC8AE3A214C9C3FC74D1A938",
+      "size_bytes": 5800,
+      "category": "Model Output (Large)",
+      "proposed_storage": "External research storage (Zenodo/OSF/cloud \u2014 not yet uploaded)",
+      "availability_status": "LOCAL_ONLY_NOT_PUBLISHED"
+    },
+    {
+      "id": "35065f5def0a",
+      "current_local_path": "local_archive/large_model_artifacts/vgod/dec26_outputs/VGOD_track2_books_scores_seed1.npy",
+      "sha256": "BBD4BAC39D69A4CF2DFF07FC690C78D3525E90E08F3206D6622FB4C2354EBEAA",
+      "size_bytes": 5800,
+      "category": "Model Output (Large)",
+      "proposed_storage": "External research storage (Zenodo/OSF/cloud \u2014 not yet uploaded)",
+      "availability_status": "LOCAL_ONLY_NOT_PUBLISHED"
+    },
+    {
+      "id": "54ae3c466013",
+      "current_local_path": "local_archive/large_model_artifacts/vgod/dec26_outputs/VGOD_track2_disney_ranking_seed1.npy",
+      "sha256": "BD628CD62F4262135FEC558BDDABD273A3F2C104320DD9934FF18EDC4334EEF8",
+      "size_bytes": 624,
+      "category": "Model Output (Large)",
+      "proposed_storage": "External research storage (Zenodo/OSF/cloud \u2014 not yet uploaded)",
+      "availability_status": "LOCAL_ONLY_NOT_PUBLISHED"
+    },
+    {
+      "id": "669760206306",
+      "current_local_path": "local_archive/large_model_artifacts/vgod/dec26_outputs/VGOD_track2_disney_scores_seed1.npy",
+      "sha256": "B387B35FF90CD9B919109CDC321ED560FB29E980480EA2CBA7B79479A2833899",
+      "size_bytes": 624,
+      "category": "Model Output (Large)",
+      "proposed_storage": "External research storage (Zenodo/OSF/cloud \u2014 not yet uploaded)",
+      "availability_status": "LOCAL_ONLY_NOT_PUBLISHED"
+    },
+    {
+      "id": "da7e3851f672",
+      "current_local_path": "local_archive/large_model_artifacts/vgod/dec26_outputs/VGOD_track2_reddit_ranking_seed1.npy",
+      "sha256": "BD22A29331677D7CBA59CB9FFCC1835184ECA2E1B2F7257608ADFB76481E28C0",
+      "size_bytes": 44064,
+      "category": "Model Output (Large)",
+      "proposed_storage": "External research storage (Zenodo/OSF/cloud \u2014 not yet uploaded)",
+      "availability_status": "LOCAL_ONLY_NOT_PUBLISHED"
+    },
+    {
+      "id": "53f6b74098e2",
+      "current_local_path": "local_archive/large_model_artifacts/vgod/dec26_outputs/VGOD_track2_reddit_scores_seed1.npy",
+      "sha256": "D7EC09AEECAB0A0897911042DB36F153912F1FC076BE791EDDA0EFF06E793550",
+      "size_bytes": 44064,
+      "category": "Model Output (Large)",
+      "proposed_storage": "External research storage (Zenodo/OSF/cloud \u2014 not yet uploaded)",
+      "availability_status": "LOCAL_ONLY_NOT_PUBLISHED"
+    },
+    {
+      "id": "5abd0e1a25c7",
+      "current_local_path": "local_archive/large_model_artifacts/vgod/wikitalk_exact/VGOD_Wiki-Talk_checkpoint_seed1.pt",
+      "sha256": "8F4EBEDF3B42D97146CD2B1C3036F79673753B4596670A1AE60EDF63D927BE89",
+      "size_bytes": 293638,
+      "category": "Model Output (Large)",
+      "proposed_storage": "External research storage (Zenodo/OSF/cloud \u2014 not yet uploaded)",
+      "availability_status": "LOCAL_ONLY_NOT_PUBLISHED"
+    },
+    {
+      "id": "373e613627ad",
+      "current_local_path": "local_archive/large_model_artifacts/vgod/wikitalk_exact/VGOD_Wiki-Talk_scores_seed1.npy",
+      "sha256": "E3400D9732554C10F45418F177FE5CFBE2AA453766329C4DE663674A48C0B9E1",
+      "size_bytes": 9577668,
+      "category": "Model Output (Large)",
+      "proposed_storage": "External research storage (Zenodo/OSF/cloud \u2014 not yet uploaded)",
+      "availability_status": "LOCAL_ONLY_NOT_PUBLISHED"
+    },
+    {
+      "id": "6d8579f3ee2c",
+      "current_local_path": "local_archive/large_model_artifacts/wikitalk_only/checkpoints/GADAM_WT_global_s1.pt",
+      "sha256": "FD720F40033C3CE8DE6FDAE8CFBE61D829B2DCF0B0C5F5F990D0ED6B858D462E",
+      "size_bytes": 5985,
+      "category": "Model Output (Large)",
+      "proposed_storage": "External research storage (Zenodo/OSF/cloud \u2014 not yet uploaded)",
+      "availability_status": "LOCAL_ONLY_NOT_PUBLISHED"
+    },
+    {
+      "id": "f6787367790d",
+      "current_local_path": "local_archive/large_model_artifacts/wikitalk_only/checkpoints/GADAM_WT_local_s1.pt",
+      "sha256": "F82FA1785F64D97262D48324C54EDA415FB9187565E4527CDDADC06CF87EC3D7",
+      "size_bytes": 6042,
+      "category": "Model Output (Large)",
+      "proposed_storage": "External research storage (Zenodo/OSF/cloud \u2014 not yet uploaded)",
+      "availability_status": "LOCAL_ONLY_NOT_PUBLISHED"
+    },
+    {
+      "id": "f3ae738d1c58",
+      "current_local_path": "local_archive/large_model_artifacts/wikitalk_only/checkpoints/GRADATE_WT_s1.pt",
+      "sha256": "95F8E5A7B4847D6619137224E4B758BA27E6C3F0A3BCB6FDF23AD5EC45809875",
+      "size_bytes": 44428,
+      "category": "Model Output (Large)",
+      "proposed_storage": "External research storage (Zenodo/OSF/cloud \u2014 not yet uploaded)",
+      "availability_status": "LOCAL_ONLY_NOT_PUBLISHED"
+    },
+    {
+      "id": "01ce0ecd16ee",
+      "current_local_path": "local_archive/large_model_artifacts/wikitalk_only/checkpoints/NLGAD_WT_s1.pt",
+      "sha256": "8BE31B3661AFE08DD8C3B36CEB476E31196F3C51233C52108F6C95048731D07B",
+      "size_bytes": 44400,
+      "category": "Model Output (Large)",
+      "proposed_storage": "External research storage (Zenodo/OSF/cloud \u2014 not yet uploaded)",
+      "availability_status": "LOCAL_ONLY_NOT_PUBLISHED"
+    },
+    {
+      "id": "76bf769578e6",
+      "current_local_path": "local_archive/large_model_artifacts/wikitalk_only/scores/GADAM_Wiki-Talk_curves_seed1.npz",
+      "sha256": "B5D271008FA7A9827B5200B5BADD996A3FF075C62B272E54FBFBD3C68D894769",
+      "size_bytes": 60059,
+      "category": "Model Output (Large)",
+      "proposed_storage": "External research storage (Zenodo/OSF/cloud \u2014 not yet uploaded)",
+      "availability_status": "LOCAL_ONLY_NOT_PUBLISHED"
+    },
+    {
+      "id": "f6f08559c85a",
+      "current_local_path": "local_archive/large_model_artifacts/wikitalk_only/scores/GADAM_Wiki-Talk_scores_seed1.npy",
+      "sha256": "B97D8A8454BA2F56959BBA3F977A0248B6134B50B1CEB9530A229F51EFB9A5CD",
+      "size_bytes": 9577668,
+      "category": "Model Output (Large)",
+      "proposed_storage": "External research storage (Zenodo/OSF/cloud \u2014 not yet uploaded)",
+      "availability_status": "LOCAL_ONLY_NOT_PUBLISHED"
+    },
+    {
+      "id": "4c810ba4745f",
+      "current_local_path": "local_archive/large_model_artifacts/wikitalk_only/scores/GRADATE_Wiki-Talk_curves_seed1.npz",
+      "sha256": "D53E9F0AF695B2FD988AA7791BAE2E2095864557B288DF980062FF6273EFE264",
+      "size_bytes": 59455,
+      "category": "Model Output (Large)",
+      "proposed_storage": "External research storage (Zenodo/OSF/cloud \u2014 not yet uploaded)",
+      "availability_status": "LOCAL_ONLY_NOT_PUBLISHED"
+    },
+    {
+      "id": "1b2012a1b0ad",
+      "current_local_path": "local_archive/large_model_artifacts/wikitalk_only/scores/GRADATE_Wiki-Talk_scores_seed1.npy",
+      "sha256": "56786581D7B34626E5DCDEBC540BEE8B01F5D3D649FF724126F61BC34BF35C9A",
+      "size_bytes": 9577668,
+      "category": "Model Output (Large)",
+      "proposed_storage": "External research storage (Zenodo/OSF/cloud \u2014 not yet uploaded)",
+      "availability_status": "LOCAL_ONLY_NOT_PUBLISHED"
+    },
+    {
+      "id": "898c8ffb3332",
+      "current_local_path": "local_archive/large_model_artifacts/wikitalk_only/scores/NLGAD_Wiki-Talk_curves_seed1.npz",
+      "sha256": "2A04DDBE0E3272C2FC6012DA0FC1CB964945CB4494329EA147B45021D30867D8",
+      "size_bytes": 59013,
+      "category": "Model Output (Large)",
+      "proposed_storage": "External research storage (Zenodo/OSF/cloud \u2014 not yet uploaded)",
+      "availability_status": "LOCAL_ONLY_NOT_PUBLISHED"
+    },
+    {
+      "id": "704b60669da1",
+      "current_local_path": "local_archive/large_model_artifacts/wikitalk_only/scores/NLGAD_Wiki-Talk_scores_seed1.npy",
+      "sha256": "93C71D7E1285DA583C7D5CC237428E45AA16F2AA70EA197F0AFC33CDD8EB707C",
+      "size_bytes": 9577668,
+      "category": "Model Output (Large)",
+      "proposed_storage": "External research storage (Zenodo/OSF/cloud \u2014 not yet uploaded)",
+      "availability_status": "LOCAL_ONLY_NOT_PUBLISHED"
+    }
+  ]
+}

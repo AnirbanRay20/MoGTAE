@@ -1,0 +1,2 @@
+dataset,model,seed,epochs_completed,final_train_loss,final_struct_loss,final_attr_loss,auroc,auprc,ap,best_f1,best_f1_precision,best_f1_recall,best_f1_threshold,op5_alert_count,op5_precision,op5_recall,op5_f1,recall_at_k,str_auroc,attr_auroc,non_finite_scores,runtime_sec,peak_rss_mb,status
+Wiki-Talk,DOMINANT (Original),1,100,2.034171,1.72501,2.111461,0.93965,0.405448,0.405463,0.465022,0.630751,0.368262,7.088869,119719,0.458073,0.458031,0.458052,0.458031,0.872331,0.984422,0,4927.36,1045.61,COMPLETED

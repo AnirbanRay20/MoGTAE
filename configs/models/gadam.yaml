@@ -1,0 +1,20 @@
+display_name: GADAM
+repo_url: https://github.com/PasaLab/GADAM.git
+local_dir: GADAM
+commit: 5e77705f66a9bcb9aecc7cd60b066b069e722130
+commit_date: '2024-01-17'
+license: MIT
+redistributable: true
+redistributed_in_repo: false
+reason_not_bundled: Avoids nested .git repo and 10.28 MB data.rar; retrieved cleanly
+  via fetch_baselines.py
+paper_title: 'GADAM: Local-to-Global Anomaly Detection on Attributed Graphs'
+authors: PasaLab (JakChen797 et al.)
+venue: See upstream repository README
+runners:
+- baselines/gadam/run_gadam.py
+- baselines/gadam/run_gadam_wikitalk.py
+environment: environments/gadam
+tracks:
+- track1
+- track2

@@ -1,0 +1,56 @@
+# Python caches & build artefacts
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+dist/
+build/
+
+# Virtual environments
+.venv/
+venv/
+*_env/
+conda-meta/
+
+# Secrets & local IDE files
+.env
+.env.*
+!.env.example
+.idea/
+.vscode/
+
+# OS & Windows system files
+.DS_Store
+Thumbs.db
+System Volume Information/
+
+# Temporary, scratch & memory-mapped files
+*.tmp
+*.memmap
+*.mmap
+*.part
+
+# Large raw & processed datasets (retrieve via scripts/data/download_datasets.py)
+datasets/raw/*
+!datasets/raw/.gitkeep
+datasets/processed/*
+!datasets/processed/.gitkeep
+
+# Checkpoints, weights & bulky binary arrays
+checkpoints/
+*.ckpt
+*.pt
+*.pth
+*.safetensors
+*.npy
+*.rar
+
+# Local recovery archive (venvs, upstream clones, quarantined duplicates, large scores)
+local_archive/
+recovery/
+
+# Versioned new run outputs (do not pollute repo by default)
+results/runs/

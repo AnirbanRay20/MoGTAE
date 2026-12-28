@@ -1,0 +1,18 @@
+display_name: DOMINANT
+repo_url: https://github.com/kaize0409/GCN_AnomalyDetection_pytorch.git
+local_dir: GCN_AnomalyDetection_pytorch
+commit: 83fa93931164aee5386fdc74c12a5d5c46a5d62f
+commit_date: '2021-09-12'
+license: UNKNOWN
+redistributable: false
+redistributed_in_repo: false
+reason_not_bundled: No LICENSE file in upstream repository
+paper_title: Deep Anomaly Detection on Attributed Networks
+authors: Kaize Ding, Jundong Li, Rohit Bhanushali, Huan Liu
+venue: SIAM SDM 2019
+runners:
+- baselines/dominant/run_dominant_exact.py
+- baselines/dominant/run_dominant_wikitalk_exact.py
+environment: environments/dominant
+tracks:
+- track1

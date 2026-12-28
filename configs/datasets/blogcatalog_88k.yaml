@@ -1,0 +1,25 @@
+track: track1
+display_name: BlogCatalog (88K)
+provider: ASU Social Computing Data Repository
+source_url: https://socialcomputing.asu.edu/datasets/BlogCatalog
+download_url: https://socialcomputing.asu.edu/uploads/1283153973/BlogCatalog-dataset.zip
+archive: datasets/raw/BlogCatalog-dataset.zip
+archive_bytes: 13430637
+archive_sha256: AF23952E786AA0A1A6955288DC370292C4ED65BE3D5F65C232D4D717DEDD932B
+processed_npz: datasets/processed/track1_adapted/BlogCatalog_injected.npz
+processed_sha256: AA0E3C11495B9E40461AB35E3DB38BFD39C49291E43F780615CD1FC6B933BC2F
+nodes: 88784
+raw_edge_lines: 4186390
+clean_undirected_edges: 2093195
+injected_undirected_edges: 2108732
+self_loops_removed: 0
+features: 14
+anomalies: 4440
+structural_anomalies: 2220
+contextual_anomalies: 2220
+directed: false
+signed: false
+components: 1
+lcc_fraction: 1.0
+label_type: Synthetic injected (seed=42)
+distinct_note: NOT the 5,196-node attributed BlogCatalog_5K dataset.

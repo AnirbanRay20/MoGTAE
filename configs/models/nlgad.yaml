@@ -1,0 +1,19 @@
+display_name: NLGAD
+repo_url: https://github.com/FelixDJC/NLGAD.git
+local_dir: NLGAD
+commit: 1f6152461bbb161f2de4c64d86bc0d1d6bcdfce3
+commit_date: '2023-12-01'
+license: UNKNOWN
+redistributable: false
+redistributed_in_repo: false
+reason_not_bundled: No LICENSE file in upstream repository
+paper_title: Normal-Likelihood Graph Anomaly Detection (NLGAD)
+authors: Jingcan Duan et al.
+venue: See upstream repository README
+runners:
+- baselines/nlgad/run_nlgad.py
+- baselines/nlgad/run_nlgad_wikitalk.py
+environment: environments/nlgad
+tracks:
+- track1
+- track2

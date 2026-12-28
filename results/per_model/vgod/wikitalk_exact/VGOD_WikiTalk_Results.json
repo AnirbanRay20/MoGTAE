@@ -1,0 +1,50 @@
+[
+  {
+    "model": "VGOD",
+    "track": "track1",
+    "dataset": "Wiki-Talk",
+    "seed": 1,
+    "epochs_completed": 100,
+    "str_epochs": 10,
+    "final_loss": 18.654347494244576,
+    "final_recon_loss": 18.654347494244576,
+    "final_var_loss": 0.0,
+    "inference_sec": 23.19,
+    "elapsed_sec": 6210.478,
+    "peak_rss_mb": 7851.74,
+    "peak_vram_mb": null,
+    "hyperparameters": {
+      "emb_dim": 128,
+      "lr": 0.005,
+      "weight_decay": 0.0001,
+      "epochs": 100,
+      "str_epoch": 10,
+      "alpha": 1.0,
+      "context_gnn": "GIN",
+      "self_loops_added": true,
+      "exact_spmm_memmap_engine": true,
+      "col_chunk": 32,
+      "node_chunk": 131072
+    },
+    "metrics": {
+      "n_nodes": 2394385,
+      "n_anomalies": 119730,
+      "anomaly_rate": 0.050004,
+      "non_finite_scores": 0,
+      "auroc": 0.730538239902399,
+      "auprc": 0.15826802815114566,
+      "ap": 0.1582757511699798,
+      "best_f1": 0.31042191740984876,
+      "best_f1_precision": 0.24354269851983534,
+      "best_f1_recall": 0.4279378601854172,
+      "best_f1_threshold": 1.3644453287124634,
+      "op5_alert_count": 119719,
+      "op5_precision": 0.25764498534067276,
+      "op5_recall": 0.25762131462457194,
+      "op5_f1": 0.25763314943892024,
+      "recall_at_k": 0.25762131462457194,
+      "str_auroc": 0.811015544181154,
+      "attr_auroc": 0.6382373729797114
+    }
+  }
+]

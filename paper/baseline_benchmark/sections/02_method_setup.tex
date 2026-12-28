@@ -1,0 +1,28 @@
+\section{Problem Formulation and Benchmark Protocol}
+Let $\mathcal{G} = (\mathcal{V}, \mathcal{E}, \mathbf{X})$ denote an undirected attributed graph with $|\mathcal{V}| = N$ nodes, binary adjacency $\mathbf{A} \in \{0,1\}^{N \times N}$, and feature matrix $\mathbf{X} \in \mathbb{R}^{N \times F}$. An unsupervised detector produces a real-valued score vector $\mathbf{s} \in \mathbb{R}^N$, where larger values indicate greater anomalousness. Ground-truth labels $\mathbf{y} \in \{0,1\}^N$ are strictly withheld from training, checkpoint selection, and threshold calibration.
+
+\subsection{Track 1: Large-Scale Real-World Topologies with Synthetic Anomalies}
+Four raw archives lacking native attributes and anomaly labels were evaluated: BlogCatalog (88,784 nodes, ASU friendship graph~\cite{zafarani2009blogcatalog}; distinct from the 5,196-node attributed benchmark), Email-Enron (36,692 nodes~\cite{leskovec2009community}), Epinions (131,828 nodes, signed trust network~\cite{leskovec2010signed}), and Wiki-Talk (2,394,385 nodes~\cite{leskovec2010signed}). Fourteen clean-graph topological features were computed prior to anomaly injection (plus five signed polarity features for Epinions, $F=19$) and z-score standardised. Canonical synthetic anomalies were injected once with seed 42 following Ding et al.~\cite{ding2019deep}: dense structural cliques ($m=15$) and contextual attribute swaps ($k=50$ candidates), yielding approximately 5\% total anomalies.
+
+\subsection{Track 2: Attributed Benchmarks}
+Four datasets from the GADAM archive (\texttt{data.rar})~\cite{pasalab2024gadam} were evaluated: \texttt{BlogCatalog\_5K} (5,196 nodes, PyGOD synthetic anomalies~\cite{liu2022bond}), \texttt{Books} (1,418 nodes, organic~\cite{muller2013ranking}), \texttt{Disney} (124 nodes, organic~\cite{muller2013ranking}), and \texttt{Reddit} (10,984 nodes, organic~\cite{kumar2018community,liu2022bond}).
+
+\subsection{Exact Scalability Engineering}
+\begin{itemize}
+  \item \textbf{DOMINANT (exact CSR + out-of-core memmap):} Exploiting $\hat{\mathbf{A}} = \mathbf{Z}\mathbf{Z}^{\top}$ and binary symmetric $\mathbf{A}_{\text{label}} = \mathbf{A} + \mathbf{I}$, the per-node squared structural reconstruction error satisfies the exact $O(ND^2)$ identity:
+  \begin{equation}
+    \|\hat{\mathbf{A}}_{i,:} - \mathbf{A}_{\text{label},i,:}\|_2^2 = \mathbf{z}_i^{\top}(\mathbf{Z}^{\top}\mathbf{Z})\mathbf{z}_i - 2\mathbf{z}_i^{\top}(\mathbf{A}_{\text{label}}\mathbf{Z})_i + (\mathrm{deg}_i + 1).
+  \end{equation}
+  Dense memory drops from 45.9\,TB (float32, $\hat{\mathbf{A}}$ and $\mathbf{A}_{\text{label}}$ on Wiki-Talk) to 1,045.6\,MB peak RSS, with max gradient difference $2.98\times 10^{-8}$ against the untouched dense upstream model. Upstream final \texttt{F.relu} in \texttt{Attribute\_Decoder} is preserved faithfully.
+  \item \textbf{VGOD (exact variance identity):} For unit-norm messages, neighbourhood variance satisfies
+  \begin{equation}
+    \mathrm{var}_i = 1 - \|\boldsymbol{\mu}_i\|_2^2,
+  \end{equation}
+  combined with column-sliced sparse matrix multiplication, disk-backed float32 memmaps, and streaming negative-edge accumulation (forward loss equivalence $1.677\times 10^{-7}$ NeiVar, $2.384\times 10^{-7}$ Recon GIN; Wiki-Talk completed in 6,210.5\,s at 7,851.7\,MB peak RSS).
+  \item \textbf{GRADATE and NLGAD:} Pure-CSR RWR subgraph sampling replaced removed DGL~0.4.1 APIs and dense adjacency matrices.
+  \item \textbf{CoLA (RTX 4050 GPU, FP32):} Vectorised CSR RWR sampler, singleton final-batch guard ($2{,}394{,}385 \bmod 128 = 1$), and $O(N)$ streaming float64 score accumulation.
+  \item \textbf{ANIMATE (RTX 4050 GPU, TF32):} Vectorised $[3,3]$ CSR ego-subgraph sampling, exact all-pairs shortest paths (0 difference vs.\ SciPy Floyd--Warshall), missing \texttt{optimizer.zero\_grad()} fix, and self-paced zero-denominator clamping ($\ge 10^{-12}$).
+\end{itemize}
+
+\subsection{Evaluation Metrics}
+We report AUROC, trapezoidal AUPRC, step-wise Average Precision (AP), and Best F1 (oracle post-hoc upper bound over PR-curve thresholds). Operational F1 at a label-free top-5\% alert budget (ascending \texttt{node\_id} tie-break) and structural vs.\ contextual sub-type AUROCs are recorded in the repository master artefacts.

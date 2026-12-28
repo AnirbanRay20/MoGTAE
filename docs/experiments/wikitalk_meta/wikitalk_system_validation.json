@@ -1,0 +1,57 @@
+{
+  "system": {
+    "ram_total_gb": 16.8,
+    "ram_available_gb": 4.84,
+    "ram_used_pct": 71.2,
+    "swap_total_gb": null,
+    "swap_free_gb": null,
+    "disk_d_free_gb": 252.9,
+    "logical_cpus": 16,
+    "cuda_available": false
+  },
+  "npz_validation": {
+    "path": "d:\\JIS Group Note\\7th SEM\\Major Project 1\\my working\\Experimental_Results\\processed_datasets\\track1_adapted\\Wiki-Talk_injected.npz",
+    "file_size_mb": 74.17,
+    "keys": [
+      "num_nodes",
+      "edge_u",
+      "edge_v",
+      "features",
+      "features_clean",
+      "y",
+      "str_y",
+      "attr_y"
+    ],
+    "num_nodes": 2394385,
+    "edge_u_dtype": "int32",
+    "num_unique_undirected_edges": 5078619,
+    "num_directed_bidirectional_edges": 10157238,
+    "min_node_id": 0,
+    "max_node_id": 2394384,
+    "int32_overflow_risk_nodes": false,
+    "int32_overflow_risk_edges": false,
+    "self_loops": 0,
+    "non_canonical_pairs": 0,
+    "features_shape": [
+      2394385,
+      14
+    ],
+    "features_dtype": "float32",
+    "features_all_finite": true,
+    "features_nan_count": 0,
+    "features_inf_count": 0,
+    "y_sum": 119730,
+    "y_rate": 0.050004489670625235,
+    "str_y_sum": 59865,
+    "attr_y_sum": 59865,
+    "str_attr_overlap": 0
+  },
+  "memory_estimates_gb": {
+    "dense_adj_float32_one_view_tb": 22.93,
+    "gadam_feats_mb": 134.1,
+    "gadam_h_64_mb": 613.0,
+    "vgod_h_128_gb": 1.23,
+    "vgod_covconv_msg_tensor_128_gb": 6.43,
+    "gradate_python_adj_dicts_est_gb": 1.43
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "dataset": "Email-Enron",
+  "graph_device": "cpu",
+  "total_vram_mib": 6140.5,
+  "headroom_limit_mib": 5219.43,
+  "candidates": [
+    {
+      "batch_size": 256,
+      "status": "OK",
+      "nodes_per_sec": 9806.6,
+      "est_epoch_sec": 3.7416,
+      "peak_alloc_mib": 21.37,
+      "peak_reserved_mib": 44.0
+    },
+    {
+      "batch_size": 512,
+      "status": "OK",
+      "nodes_per_sec": 17134.1,
+      "est_epoch_sec": 2.1415,
+      "peak_alloc_mib": 26.48,
+      "peak_reserved_mib": 44.0
+    },
+    {
+      "batch_size": 1024,
+      "status": "OK",
+      "nodes_per_sec": 32142.0,
+      "est_epoch_sec": 1.1416,
+      "peak_alloc_mib": 36.56,
+      "peak_reserved_mib": 62.0
+    },
+    {
+      "batch_size": 2048,
+      "status": "OK",
+      "nodes_per_sec": 55309.0,
+      "est_epoch_sec": 0.6634,
+      "peak_alloc_mib": 56.7,
+      "peak_reserved_mib": 78.0
+    }
+  ],
+  "selected_batch_size": 2048,
+  "selected_nodes_per_sec": 55309.0
+}

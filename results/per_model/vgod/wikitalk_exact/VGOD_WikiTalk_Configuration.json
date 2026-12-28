@@ -1,0 +1,31 @@
+{
+  "model": "VGOD (original untouched vgod-github/my_model.py: NeiVar + Recon with 2-layer GIN)",
+  "dataset": "Wiki-Talk (Track 1: Wiki-Talk_injected.npz, N=2,394,385, E_dir_with_selfloops=12,551,623, F=14)",
+  "num_successful_seeds": 1,
+  "seeds": [
+    1
+  ],
+  "hyperparameters": {
+    "emb_dim": 128,
+    "lr": 0.005,
+    "weight_decay": 0.0001,
+    "epochs": 100,
+    "str_epoch": 10,
+    "alpha": 1.0,
+    "context_gnn": "GIN",
+    "self_loops_added": true,
+    "exact_spmm_memmap_engine": true,
+    "col_chunk": 32,
+    "node_chunk": 131072
+  },
+  "equivalence_verification": {
+    "method": "Exact algebraic variance identity + column-sliced torch.sparse.mm + disk-backed memmaps + C++ torch.index_add_",
+    "neivar_loss_diff": "1.203e-08",
+    "recon_loss_diff": "2.384e-07",
+    "max_eval_score_diff": "9.537e-06",
+    "label_leakage": false
+  },
+  "runtime_mean_sec": 6210.48,
+  "peak_rss_max_mb": 7851.74,
+  "peak_vram_mb": null
+}

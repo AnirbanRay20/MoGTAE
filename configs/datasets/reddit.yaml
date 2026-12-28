@@ -1,0 +1,14 @@
+track: track2
+display_name: Reddit
+provider: GADAM official benchmark archive (data.rar)
+source_url: https://github.com/PasaLab/GADAM
+archive: local_archive/upstream_repos/GADAM/data/data.rar
+archive_sha256: 296BBDDA8076DA9AF340DF93F4C4BB0D13880DEC57AC36E177625E13FC352111
+processed_npz: datasets/processed/track2_adapted/reddit.npz
+nodes: 10984
+directed_edges: 168016
+features: 64
+anomalies: 366
+anomaly_rate: 0.033321
+label_type: Organic real-world anomaly
+is_organic_realworld: true

@@ -1,0 +1,180 @@
+schema_version: 1
+project: MoGTAE
+track1_canonical_seed: 42
+track1_injection:
+  protocol: "Structural clique (m=15) + contextual attribute swap (k=50) (Ding et al., SDM 2019)"
+  target_anomaly_fraction: 0.05
+  standardisation: "z-score (zero mean, unit variance; zero-variance columns centred at 0)"
+
+datasets:
+  blogcatalog-88k:
+    track: track1
+    display_name: "BlogCatalog (88K)"
+    provider: "ASU Social Computing Data Repository"
+    source_url: "https://socialcomputing.asu.edu/datasets/BlogCatalog"
+    download_url: "https://socialcomputing.asu.edu/uploads/1283153973/BlogCatalog-dataset.zip"
+    archive: "datasets/raw/BlogCatalog-dataset.zip"
+    archive_bytes: 13430637
+    archive_sha256: "AF23952E786AA0A1A6955288DC370292C4ED65BE3D5F65C232D4D717DEDD932B"
+    processed_npz: "datasets/processed/track1_adapted/BlogCatalog_injected.npz"
+    processed_sha256: "AA0E3C11495B9E40461AB35E3DB38BFD39C49291E43F780615CD1FC6B933BC2F"
+    nodes: 88784
+    raw_edge_lines: 4186390
+    clean_undirected_edges: 2093195
+    injected_undirected_edges: 2108732
+    self_loops_removed: 0
+    features: 14
+    anomalies: 4440
+    structural_anomalies: 2220
+    contextual_anomalies: 2220
+    directed: false
+    signed: false
+    components: 1
+    lcc_fraction: 1.0
+    label_type: "Synthetic injected (seed=42)"
+    distinct_note: "NOT the 5,196-node attributed BlogCatalog_5K dataset."
+
+  email-enron:
+    track: track1
+    display_name: "Email-Enron"
+    provider: "Stanford SNAP"
+    source_url: "https://snap.stanford.edu/data/email-Enron.html"
+    download_url: "https://snap.stanford.edu/data/email-Enron.txt.gz"
+    archive: "datasets/raw/email-Enron.txt.gz"
+    archive_bytes: 1055993
+    archive_sha256: "55CFEAD79B1F0161786179A48796C2A119BD7026A246238B257B6BE9D8B69B68"
+    processed_npz: "datasets/processed/track1_adapted/Email-Enron_injected.npz"
+    processed_sha256: "67903A385513FA7AEC00AC7F162585CDADF74C1F29930371C635EFC7B3C742AA"
+    nodes: 36692
+    raw_edge_lines: 367662
+    clean_undirected_edges: 183831
+    injected_undirected_edges: 190235
+    self_loops_removed: 0
+    features: 14
+    anomalies: 1830
+    structural_anomalies: 915
+    contextual_anomalies: 915
+    directed: false
+    signed: false
+    components: 1065
+    lcc_fraction: 0.918347
+    label_type: "Synthetic injected (seed=42)"
+
+  epinions:
+    track: track1
+    display_name: "Epinions"
+    provider: "Stanford SNAP"
+    source_url: "https://snap.stanford.edu/data/soc-sign-epinions.html"
+    download_url: "https://snap.stanford.edu/data/soc-sign-epinions.txt.gz"
+    archive: "datasets/raw/soc-sign-epinions.txt.gz"
+    archive_bytes: 2972840
+    archive_sha256: "214513A32F1375695CEAB7D7581E463EBE44DAA573492DE699B0C5D1CF3DDE60"
+    processed_npz: "datasets/processed/track1_adapted/Epinions_injected.npz"
+    processed_sha256: "A17822EF0699C6D1E2D5B698BDA30E7ED1F31D0B8301B757B5417A05381F0D04"
+    nodes: 131828
+    raw_edge_lines: 841372
+    clean_undirected_edges: 711210
+    injected_undirected_edges: 734307
+    self_loops_removed: 573
+    features: 19
+    signed_features_added: 5
+    anomalies: 6600
+    structural_anomalies: 3300
+    contextual_anomalies: 3300
+    directed: true
+    signed: true
+    edge_sign_counts: { "+1": 717667, "-1": 123705 }
+    components: 5816
+    lcc_fraction: 0.903678
+    label_type: "Synthetic injected (seed=42)"
+
+  wiki-talk:
+    track: track1
+    display_name: "Wiki-Talk"
+    provider: "Stanford SNAP"
+    source_url: "https://snap.stanford.edu/data/wiki-Talk.html"
+    download_url: "https://snap.stanford.edu/data/wiki-Talk.txt.gz"
+    archive: "datasets/raw/wiki-Talk.txt.gz"
+    archive_bytes: 16947922
+    archive_sha256: "0F3FD7BB8435AD0D46BD3CD06D2FB947C72D298A9310C8CE82B4D29EF973FB9F"
+    processed_npz: "datasets/processed/track1_adapted/Wiki-Talk_injected.npz"
+    processed_sha256: "E924549064F0A505F0F87E64F8DC144A3D3D2471C88076BF3D402624637FDC0D"
+    nodes: 2394385
+    raw_edge_lines: 5021410
+    clean_undirected_edges: 4659565
+    injected_undirected_edges: 5078619
+    self_loops_removed: 0
+    features: 14
+    anomalies: 119730
+    structural_anomalies: 59865
+    contextual_anomalies: 59865
+    directed: true
+    signed: false
+    components: 2555
+    lcc_fraction: 0.997731
+    label_type: "Synthetic injected (seed=42)"
+
+  blogcatalog-5k:
+    track: track2
+    display_name: "BlogCatalog_5K"
+    provider: "GADAM official benchmark archive (data.rar) / PyGOD"
+    source_url: "https://github.com/PasaLab/GADAM"
+    archive: "local_archive/upstream_repos/GADAM/data/data.rar"
+    archive_sha256: "296BBDDA8076DA9AF340DF93F4C4BB0D13880DEC57AC36E177625E13FC352111"
+    processed_npz: "datasets/processed/track2_adapted/BlogCatalog.npz"
+    nodes: 5196
+    directed_edges: 345556
+    features: 8189
+    anomalies: 300
+    anomaly_rate: 0.057737
+    label_type: "PyGOD synthetic injected anomaly"
+    is_organic_realworld: false
+    distinct_note: "Attributed 5,196-node benchmark; distinct from Track 1 BlogCatalog (88K)."
+
+  books:
+    track: track2
+    display_name: "Books"
+    provider: "GADAM official benchmark archive (data.rar)"
+    source_url: "https://github.com/PasaLab/GADAM"
+    archive: "local_archive/upstream_repos/GADAM/data/data.rar"
+    archive_sha256: "296BBDDA8076DA9AF340DF93F4C4BB0D13880DEC57AC36E177625E13FC352111"
+    processed_npz: "datasets/processed/track2_adapted/books.npz"
+    nodes: 1418
+    directed_edges: 3695
+    features: 21
+    anomalies: 28
+    anomaly_rate: 0.019746
+    label_type: "Organic real-world anomaly"
+    is_organic_realworld: true
+
+  disney:
+    track: track2
+    display_name: "Disney"
+    provider: "GADAM official benchmark archive (data.rar)"
+    source_url: "https://github.com/PasaLab/GADAM"
+    archive: "local_archive/upstream_repos/GADAM/data/data.rar"
+    archive_sha256: "296BBDDA8076DA9AF340DF93F4C4BB0D13880DEC57AC36E177625E13FC352111"
+    processed_npz: "datasets/processed/track2_adapted/disney.npz"
+    nodes: 124
+    directed_edges: 335
+    features: 28
+    anomalies: 6
+    anomaly_rate: 0.048387
+    label_type: "Organic real-world anomaly"
+    is_organic_realworld: true
+
+  reddit:
+    track: track2
+    display_name: "Reddit"
+    provider: "GADAM official benchmark archive (data.rar)"
+    source_url: "https://github.com/PasaLab/GADAM"
+    archive: "local_archive/upstream_repos/GADAM/data/data.rar"
+    archive_sha256: "296BBDDA8076DA9AF340DF93F4C4BB0D13880DEC57AC36E177625E13FC352111"
+    processed_npz: "datasets/processed/track2_adapted/reddit.npz"
+    nodes: 10984
+    directed_edges: 168016
+    features: 64
+    anomalies: 366
+    anomaly_rate: 0.033321
+    label_type: "Organic real-world anomaly"
+    is_organic_realworld: true

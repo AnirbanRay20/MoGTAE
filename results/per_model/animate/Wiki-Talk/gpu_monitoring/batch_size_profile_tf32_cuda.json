@@ -1,0 +1,49 @@
+{
+  "dataset": "Wiki-Talk",
+  "precision": "tf32",
+  "graph_device": "cuda:0",
+  "candidates": [
+    {
+      "batch_size": 256,
+      "status": "OK",
+      "nodes_per_sec": 7196.3,
+      "est_epoch_sec": 332.724,
+      "peak_alloc_mib": 442.54,
+      "peak_reserved_mib": 460.0
+    },
+    {
+      "batch_size": 512,
+      "status": "OK",
+      "nodes_per_sec": 14408.5,
+      "est_epoch_sec": 166.179,
+      "peak_alloc_mib": 602.37,
+      "peak_reserved_mib": 648.0
+    },
+    {
+      "batch_size": 1024,
+      "status": "OK",
+      "nodes_per_sec": 15425.8,
+      "est_epoch_sec": 155.22,
+      "peak_alloc_mib": 936.31,
+      "peak_reserved_mib": 1018.0
+    },
+    {
+      "batch_size": 2048,
+      "status": "OK",
+      "nodes_per_sec": 15699.4,
+      "est_epoch_sec": 152.514,
+      "peak_alloc_mib": 1543.0,
+      "peak_reserved_mib": 1610.0
+    },
+    {
+      "batch_size": 4096,
+      "status": "OK",
+      "nodes_per_sec": 16001.4,
+      "est_epoch_sec": 149.636,
+      "peak_alloc_mib": 2804.55,
+      "peak_reserved_mib": 2936.0
+    }
+  ],
+  "selected_batch_size": 4096,
+  "selected_nodes_per_sec": 16001.4
+}

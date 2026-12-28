@@ -1,0 +1,65 @@
+track,dataset_id,dataset_name,model_id,model_name,status,successful_runs,device,training_budget
+Track 1,blogcatalog-88k,BlogCatalog (88K),gadam,GADAM,Completed,5,cpu,dec26_cpu_baseline
+Track 1,blogcatalog-88k,BlogCatalog (88K),gradate,GRADATE,Completed,1,cpu,dec26_cpu_baseline
+Track 1,blogcatalog-88k,BlogCatalog (88K),nlgad,NLGAD,Completed,1,cpu,dec26_cpu_baseline
+Track 1,blogcatalog-88k,BlogCatalog (88K),vgod,VGOD,Completed,1,cpu,dec26_cpu_baseline
+Track 1,blogcatalog-88k,BlogCatalog (88K),dominant,DOMINANT,Completed,5,cpu,upstream_default_ep100_alpha0.8_lowmem
+Track 1,blogcatalog-88k,BlogCatalog (88K),cola,CoLA,Completed,5,cuda:0 (RTX 4050),full_budget
+Track 1,blogcatalog-88k,BlogCatalog (88K),animate,ANIMATE,Completed,5,cuda:0 (RTX 4050),animate_yelp_ep50_infer64
+Track 1,blogcatalog-88k,BlogCatalog (88K),mogtae-v2,MoGTAE-v2,Pending integration,0,,
+Track 1,email-enron,Email-Enron,gadam,GADAM,Completed,15,cpu,dec26_cpu_baseline
+Track 1,email-enron,Email-Enron,gradate,GRADATE,Completed,1,cpu,dec26_cpu_baseline
+Track 1,email-enron,Email-Enron,nlgad,NLGAD,Completed,1,cpu,dec26_cpu_baseline
+Track 1,email-enron,Email-Enron,vgod,VGOD,Completed,5,cpu,dec26_cpu_baseline
+Track 1,email-enron,Email-Enron,dominant,DOMINANT,Completed,15,cpu,upstream_default_ep100_alpha0.8_lowmem
+Track 1,email-enron,Email-Enron,cola,CoLA,Completed,15,cuda:0 (RTX 4050),full_budget
+Track 1,email-enron,Email-Enron,animate,ANIMATE,Completed,15,cuda:0 (RTX 4050),animate_yelp_ep50_infer64
+Track 1,email-enron,Email-Enron,mogtae-v2,MoGTAE-v2,Pending integration,0,,
+Track 1,epinions,Epinions,gadam,GADAM,Completed,5,cpu,dec26_cpu_baseline
+Track 1,epinions,Epinions,gradate,GRADATE,Completed,1,cpu,dec26_cpu_baseline
+Track 1,epinions,Epinions,nlgad,NLGAD,Completed,1,cpu,dec26_cpu_baseline
+Track 1,epinions,Epinions,vgod,VGOD,Completed,3,cpu,dec26_cpu_baseline
+Track 1,epinions,Epinions,dominant,DOMINANT,Completed,5,cpu,upstream_default_ep100_alpha0.8_lowmem
+Track 1,epinions,Epinions,cola,CoLA,Completed,5,cuda:0 (RTX 4050),full_budget
+Track 1,epinions,Epinions,animate,ANIMATE,Completed,5,cuda:0 (RTX 4050),animate_yelp_ep50_infer64
+Track 1,epinions,Epinions,mogtae-v2,MoGTAE-v2,Pending integration,0,,
+Track 1,wiki-talk,Wiki-Talk,gadam,GADAM,Completed,3,cpu,local=100+global=50
+Track 1,wiki-talk,Wiki-Talk,gradate,GRADATE,Completed,1,cpu,reduced_csr_ep3_infer1
+Track 1,wiki-talk,Wiki-Talk,nlgad,NLGAD,Completed,1,cpu,reduced_csr_ep4_infer1
+Track 1,wiki-talk,Wiki-Talk,vgod,VGOD,Completed,1,cpu,exact_memmap_ep100_str10
+Track 1,wiki-talk,Wiki-Talk,dominant,DOMINANT,Completed,1,cpu,upstream_default_ep100_alpha0.8_ooc
+Track 1,wiki-talk,Wiki-Talk,cola,CoLA,Completed,1,cuda:0 (RTX 4050),full_budget
+Track 1,wiki-talk,Wiki-Talk,animate,ANIMATE,Completed,1,cuda:0 (RTX 4050),reduced_budget_ep20_infer16
+Track 1,wiki-talk,Wiki-Talk,mogtae-v2,MoGTAE-v2,Pending integration,0,,
+Track 2,blogcatalog-5k,BlogCatalog_5K,gadam,GADAM,Completed,15,cpu,dec26_cpu_baseline
+Track 2,blogcatalog-5k,BlogCatalog_5K,gradate,GRADATE,Completed,2,cpu,dec26_cpu_baseline
+Track 2,blogcatalog-5k,BlogCatalog_5K,nlgad,NLGAD,Completed,2,cpu,dec26_cpu_baseline
+Track 2,blogcatalog-5k,BlogCatalog_5K,vgod,VGOD,Completed,15,cpu,dec26_cpu_baseline
+Track 2,blogcatalog-5k,BlogCatalog_5K,dominant,DOMINANT,N/E — Not executed,0,,
+Track 2,blogcatalog-5k,BlogCatalog_5K,cola,CoLA,N/E — Not executed,0,,
+Track 2,blogcatalog-5k,BlogCatalog_5K,animate,ANIMATE,N/E — Not executed,0,,
+Track 2,blogcatalog-5k,BlogCatalog_5K,mogtae-v2,MoGTAE-v2,Pending integration,0,,
+Track 2,books,Books,gadam,GADAM,Completed,15,cpu,dec26_cpu_baseline
+Track 2,books,Books,gradate,GRADATE,Completed,5,cpu,dec26_cpu_baseline
+Track 2,books,Books,nlgad,NLGAD,Completed,5,cpu,dec26_cpu_baseline
+Track 2,books,Books,vgod,VGOD,Completed,15,cpu,dec26_cpu_baseline
+Track 2,books,Books,dominant,DOMINANT,N/E — Not executed,0,,
+Track 2,books,Books,cola,CoLA,N/E — Not executed,0,,
+Track 2,books,Books,animate,ANIMATE,N/E — Not executed,0,,
+Track 2,books,Books,mogtae-v2,MoGTAE-v2,Pending integration,0,,
+Track 2,disney,Disney,gadam,GADAM,Completed,15,cpu,dec26_cpu_baseline
+Track 2,disney,Disney,gradate,GRADATE,Completed,15,cpu,dec26_cpu_baseline
+Track 2,disney,Disney,nlgad,NLGAD,Completed,15,cpu,dec26_cpu_baseline
+Track 2,disney,Disney,vgod,VGOD,Completed,15,cpu,dec26_cpu_baseline
+Track 2,disney,Disney,dominant,DOMINANT,N/E — Not executed,0,,
+Track 2,disney,Disney,cola,CoLA,N/E — Not executed,0,,
+Track 2,disney,Disney,animate,ANIMATE,N/E — Not executed,0,,
+Track 2,disney,Disney,mogtae-v2,MoGTAE-v2,Pending integration,0,,
+Track 2,reddit,Reddit,gadam,GADAM,Completed,15,cpu,dec26_cpu_baseline
+Track 2,reddit,Reddit,gradate,GRADATE,Completed,1,cpu,dec26_cpu_baseline
+Track 2,reddit,Reddit,nlgad,NLGAD,Completed,1,cpu,dec26_cpu_baseline
+Track 2,reddit,Reddit,vgod,VGOD,Completed,15,cpu,dec26_cpu_baseline
+Track 2,reddit,Reddit,dominant,DOMINANT,N/E — Not executed,0,,
+Track 2,reddit,Reddit,cola,CoLA,N/E — Not executed,0,,
+Track 2,reddit,Reddit,animate,ANIMATE,N/E — Not executed,0,,
+Track 2,reddit,Reddit,mogtae-v2,MoGTAE-v2,Pending integration,0,,

@@ -1,0 +1,2717 @@
+{
+  ".gitattributes": {
+    "sha256": "1A1DBE176BC233B499D35A57DB7513F2941C99AB9759F177830C9149BE99005B",
+    "size_bytes": 66,
+    "category": "Repository Core"
+  },
+  ".gitignore": {
+    "sha256": "16540A72F757628905514CC2F78C9D1363AF4E9C67EC443A1397F6F73DE5B675",
+    "size_bytes": 874,
+    "category": "Repository Core"
+  },
+  "CHANGELOG.md": {
+    "sha256": "80563D5C85E958F5FD89177A959CC2883BA39500FE1191622BE4BBECFD055CF6",
+    "size_bytes": 2749,
+    "category": "Repository Core"
+  },
+  "CITATION.cff": {
+    "sha256": "3491AA1B03FD52A454D559ECCDF88B20BE929383675283834F7C617D5602384D",
+    "size_bytes": 1497,
+    "category": "Repository Core"
+  },
+  "CONTRIBUTING.md": {
+    "sha256": "0ADB2D0BD8AB0C1B9CF931AA06630A9E70FFC9F7FB072F57A5150807A2785108",
+    "size_bytes": 1420,
+    "category": "Repository Core"
+  },
+  "LICENSE": {
+    "sha256": "A6AC55EA79D86C2B53957DB47F6DF1F4F055FC609DB2F74213DD1C9ED739839C",
+    "size_bytes": 1088,
+    "category": "Repository Core"
+  },
+  "pyproject.toml": {
+    "sha256": "2B3FD71D9B32F7E1F153A41354B54516693DAAE81ACA1D8338D9F928BF08428B",
+    "size_bytes": 994,
+    "category": "Repository Core"
+  },
+  "README.md": {
+    "sha256": "ABBBA0B23326523AB9ED52034CBF194D944D85FA3708BABAD6851DF29AA0E9A7",
+    "size_bytes": 32451,
+    "category": "Repository Core"
+  },
+  "THIRD_PARTY_NOTICES.md": {
+    "sha256": "90B991740DBBDBC1307F68D5CA3B20D0258CAC03438AA2CCE95691F7A2B8B986",
+    "size_bytes": 1735,
+    "category": "Repository Core"
+  },
+  ".github/pull_request_template.md": {
+    "sha256": "63191DBC73F285097B7C084D442BD6CC2784E2034F860C5864C6FD4DF69917D5",
+    "size_bytes": 308,
+    "category": "Repository Core"
+  },
+  ".github/ISSUE_TEMPLATE/bug_report.md": {
+    "sha256": "928E3B360A4E25005494A92692E87C071098C78B403A5FE3F6B9A43D1F86D1CE",
+    "size_bytes": 358,
+    "category": "Repository Core"
+  },
+  ".github/ISSUE_TEMPLATE/model_integration.md": {
+    "sha256": "8CC6A50E33A2F9D58935A42257C94B8281BBB48163C32569EFC825374CC6D2FD",
+    "size_bytes": 377,
+    "category": "Repository Core"
+  },
+  ".github/workflows/ci.yml": {
+    "sha256": "8BD5F2AE3DEEE6ACC63E0A85D47F7215675C42B8F393AF7C7618B16E2388D81A",
+    "size_bytes": 601,
+    "category": "Repository Core"
+  },
+  "baselines/README.md": {
+    "sha256": "319BE975F7A4693193E73D6B6CBC7DD5C5EA50B29B487EC4B779510B954785D0",
+    "size_bytes": 3213,
+    "category": "Baseline Adapter"
+  },
+  "baselines/registry.yaml": {
+    "sha256": "65A034901C257BA15FC1AF9BD0D66C86DDD05AC0EFBED246A33ED19A9D6A70D0",
+    "size_bytes": 5281,
+    "category": "Baseline Adapter"
+  },
+  "baselines/THIRD_PARTY_LICENSES.md": {
+    "sha256": "D7DF8097E0D3D2AB6184E1549FF0EACE02D5FD8B5E1E374E4300029FBE7F88D1",
+    "size_bytes": 1209,
+    "category": "Baseline Adapter"
+  },
+  "baselines/UPSTREAM_PROVENANCE.csv": {
+    "sha256": "622CEF0285879918A91954383671BA0D7BFAA00A8DF00FB9B215EB6A9824A0EA",
+    "size_bytes": 1335,
+    "category": "Baseline Adapter"
+  },
+  "baselines/animate/animate_sampler.py": {
+    "sha256": "7DD11DBDF952EB5BEF99AD4407AD3995E0E8D0EB8249977245B9DD4CE1EA30B7",
+    "size_bytes": 13670,
+    "category": "Baseline Adapter"
+  },
+  "baselines/animate/configuration.yaml": {
+    "sha256": "17BF7AB547C2CCFDEB00C25941A1D8E55518A2BB338D549DDDFE0C2F6A02F349",
+    "size_bytes": 694,
+    "category": "Baseline Adapter"
+  },
+  "baselines/animate/generate_reports.py": {
+    "sha256": "5FAB9CA5A2A192A55AF83D3D5E52B46670897D0B53C045A9C58340FE1D612BE9",
+    "size_bytes": 14758,
+    "category": "Baseline Adapter"
+  },
+  "baselines/animate/hardware_check.py": {
+    "sha256": "E8DEAC2445E48E1F4B9B1B3EE15E296C89C083894C0388B9692C7FCA99B10EA9",
+    "size_bytes": 3907,
+    "category": "Baseline Adapter"
+  },
+  "baselines/animate/README.md": {
+    "sha256": "112F53C8E68ABBDE256192C0062BFFA32B8DAFF6B965E10D1025A71E9DB38D09",
+    "size_bytes": 1299,
+    "category": "Baseline Adapter"
+  },
+  "baselines/animate/run_animate_gpu.py": {
+    "sha256": "59896C395CA02CFF8C9F41E741A0BF0C0B9A3CA6C6FA8C4912B4163800B026CC",
+    "size_bytes": 52969,
+    "category": "Baseline Adapter"
+  },
+  "baselines/cola/cola_sampler.py": {
+    "sha256": "E6989564A772D527B57A8DCB2DC868E1B35EE804CA8A3D86C3EE17CC4CD68C33",
+    "size_bytes": 17778,
+    "category": "Baseline Adapter"
+  },
+  "baselines/cola/configuration.yaml": {
+    "sha256": "4F5F59CD27B1766E9F3A568F50939F0DBD5E7C6C74DB4DB1B2A683BD91655A7D",
+    "size_bytes": 734,
+    "category": "Baseline Adapter"
+  },
+  "baselines/cola/generate_reports.py": {
+    "sha256": "76978EEFE999FA2275CBFF9191CED2D846B6F613BDE6C45D10A65D61122A4374",
+    "size_bytes": 14646,
+    "category": "Baseline Adapter"
+  },
+  "baselines/cola/hardware_and_env_check.py": {
+    "sha256": "BD2A308693D0F8909BB3DB3240454FBCEA0FEE4AB2B0D3B1FC8F2E4D6496808C",
+    "size_bytes": 4149,
+    "category": "Baseline Adapter"
+  },
+  "baselines/cola/README.md": {
+    "sha256": "CF7CF80BE0D7F68D75A813312AF91A865ECEBE8C0D8F18D0F7C1FC4DDF3A5728",
+    "size_bytes": 1101,
+    "category": "Baseline Adapter"
+  },
+  "baselines/cola/run_cola_gpu.py": {
+    "sha256": "E8A8B938A8CC236252544EC14EE8C82F923C9F2AE215C5D6F38FA572F4D91978",
+    "size_bytes": 49765,
+    "category": "Baseline Adapter"
+  },
+  "baselines/dominant/configuration.yaml": {
+    "sha256": "1E705CBFE4E68242F4F02E024873764E66928CA70FC7051F65C5FEA24CE8707A",
+    "size_bytes": 652,
+    "category": "Baseline Adapter"
+  },
+  "baselines/dominant/generate_reports.py": {
+    "sha256": "A6302CD4C20B1B0733380FE2489933790EEEB944D89EBFE5BB85DAE06D2EC5ED",
+    "size_bytes": 25761,
+    "category": "Baseline Adapter"
+  },
+  "baselines/dominant/README.md": {
+    "sha256": "698FC254A9AEA1BF1F1FA2B74D9D8EFF972B57FB91588D28A7290DAE7E2C6302",
+    "size_bytes": 1256,
+    "category": "Baseline Adapter"
+  },
+  "baselines/dominant/run_dominant_exact.py": {
+    "sha256": "AA0FD9A551121E4C9F95FE68230744AFBEFFDFF7DA736F8B92BD7CD5F21FEF19",
+    "size_bytes": 48691,
+    "category": "Baseline Adapter"
+  },
+  "baselines/dominant/run_dominant_wikitalk_exact.py": {
+    "sha256": "BDA5C2F8FDE3B677E3E1E0D8BEE9D01D3722109C85830E9CF09173751C71EE80",
+    "size_bytes": 36423,
+    "category": "Baseline Adapter"
+  },
+  "baselines/dominant/selftest_exact_original_log.txt": {
+    "sha256": "A4B3828FA94C0B06F32A8F73E9B9DDA978BCA37F5CA33AFC366009CA2021C4EB",
+    "size_bytes": 3760,
+    "category": "Baseline Adapter"
+  },
+  "baselines/dominant/selftest_ooc_wikitalk_log.txt": {
+    "sha256": "2DE0913A2B18E99A8716FB4DE3A18BBBEC57822DA740E10C3174C865CB83F6F5",
+    "size_bytes": 2266,
+    "category": "Baseline Adapter"
+  },
+  "baselines/gadam/configuration.yaml": {
+    "sha256": "E040B6E7F74479C99629844987B13C41B33A8822BEF0B8D0659E0C967E241541",
+    "size_bytes": 643,
+    "category": "Baseline Adapter"
+  },
+  "baselines/gadam/README.md": {
+    "sha256": "6946E4016995714516565B92169E02D00D31718FB7B4770D7DA18C9B49C6DA76",
+    "size_bytes": 934,
+    "category": "Baseline Adapter"
+  },
+  "baselines/gadam/run_gadam.py": {
+    "sha256": "7913313013AFFFF1184F36B62BF122D9B2F49B206DEAB0E775FB53A24207674A",
+    "size_bytes": 10184,
+    "category": "Baseline Adapter"
+  },
+  "baselines/gadam/run_gadam_wikitalk.py": {
+    "sha256": "2E743CF4C95361A11ADCD96863191985B02146FC8CC6D30C468A68EB568CFAB6",
+    "size_bytes": 9745,
+    "category": "Baseline Adapter"
+  },
+  "baselines/gradate/configuration.yaml": {
+    "sha256": "62D3985BC407A3DB269E183B4CBB8A1108A941AA54E5EA984AC361225909009C",
+    "size_bytes": 661,
+    "category": "Baseline Adapter"
+  },
+  "baselines/gradate/README.md": {
+    "sha256": "F9723EC56956D27075297C94611A946EEB2523FB6445D76FA7A3B77160D3CEE6",
+    "size_bytes": 879,
+    "category": "Baseline Adapter"
+  },
+  "baselines/gradate/run_gradate.py": {
+    "sha256": "50247BCF1F73BB710FFBD8AB8EA90D9889BB0BAE5233F130EDABD2B65617D2EF",
+    "size_bytes": 20186,
+    "category": "Baseline Adapter"
+  },
+  "baselines/gradate/run_gradate_wikitalk.py": {
+    "sha256": "AF118D33EF5B15395BA1D09989642C33A95D6A3865A7C6B1295100A705256CD2",
+    "size_bytes": 15663,
+    "category": "Baseline Adapter"
+  },
+  "baselines/nlgad/configuration.yaml": {
+    "sha256": "2EC9804CFE4F1452BC1A15B83173F157C11611E317D14E06699964634383F954",
+    "size_bytes": 575,
+    "category": "Baseline Adapter"
+  },
+  "baselines/nlgad/README.md": {
+    "sha256": "A7EC2FC137A6BAF82F98A43D07841381B825DB613DEE2F9873E978A5BFE2D494",
+    "size_bytes": 853,
+    "category": "Baseline Adapter"
+  },
+  "baselines/nlgad/run_nlgad.py": {
+    "sha256": "4C04C8D15AB1EBF191913AE6AA47C6D9FF0B41A493D0C8091307770A4F5D5B79",
+    "size_bytes": 17420,
+    "category": "Baseline Adapter"
+  },
+  "baselines/nlgad/run_nlgad_wikitalk.py": {
+    "sha256": "4670C7B67D2B05E7C2453F3D48FC5D90B547E08F7DFAE5DBAE6B7D04F5015C5A",
+    "size_bytes": 15243,
+    "category": "Baseline Adapter"
+  },
+  "baselines/vgod/configuration.yaml": {
+    "sha256": "D4874C28C7B55A88E838B8E048FF19D9F622111A5F1C4E7795ABB595552CABD0",
+    "size_bytes": 733,
+    "category": "Baseline Adapter"
+  },
+  "baselines/vgod/README.md": {
+    "sha256": "9068B0CB1376DD3C028491F7E2D4FE48B2BF5126D0CCC51677BDDB1036DF5D9C",
+    "size_bytes": 1112,
+    "category": "Baseline Adapter"
+  },
+  "baselines/vgod/run_vgod.py": {
+    "sha256": "69B62CFE86FE11C6AF9E599C2DA9286575396782203C417741D26B475E8F4057",
+    "size_bytes": 8101,
+    "category": "Baseline Adapter"
+  },
+  "baselines/vgod/run_vgod_wikitalk.py": {
+    "sha256": "49D8D2CAF656AFF7C297BEA730AA9D8F2E4359BAC065086995C17AC3EA6BEE61",
+    "size_bytes": 4032,
+    "category": "Baseline Adapter"
+  },
+  "baselines/vgod/run_vgod_wikitalk_exact.py": {
+    "sha256": "ADBEB6C7589602FDF7C69394B08CC7A543FDA4FD90DA0A98DED0CB8D17B486D1",
+    "size_bytes": 27173,
+    "category": "Baseline Adapter"
+  },
+  "baselines/vgod/verify_equivalence.py": {
+    "sha256": "5CDD936E97C9F45008DF561DD38EB3049FB3218C3C06A7011AD90FB7E5B5F50F",
+    "size_bytes": 5488,
+    "category": "Baseline Adapter"
+  },
+  "configs/datasets/blogcatalog_5k.yaml": {
+    "sha256": "70C6C9599787E3C5C6A4492F8748D9DF82A2AD5A9796BFAB46CA7E435452700E",
+    "size_bytes": 622,
+    "category": "Config"
+  },
+  "configs/datasets/blogcatalog_88k.yaml": {
+    "sha256": "F17035F6351C9AE81767514F640D505CEBEC640277AD71E3EA6D09304A8368AA",
+    "size_bytes": 961,
+    "category": "Config"
+  },
+  "configs/datasets/books.yaml": {
+    "sha256": "0E6E306DD418FD4C2C1763F728DD750EB477406F965CDA56DB9B4BCDF81E2812",
+    "size_bytes": 494,
+    "category": "Config"
+  },
+  "configs/datasets/disney.yaml": {
+    "sha256": "EBB47B30E98E1DAD7FBFE7FF9D5E80E54AE2FC0FA525BC363A4C82FFB58F1AA8",
+    "size_bytes": 493,
+    "category": "Config"
+  },
+  "configs/datasets/email_enron.yaml": {
+    "sha256": "74184B085A682712134210C5B379A46E9116022BDDF6AE3BE465860F357801D2",
+    "size_bytes": 829,
+    "category": "Config"
+  },
+  "configs/datasets/epinions.yaml": {
+    "sha256": "FFE719A6366239553949F943492CF2EE1139771E8B759E69003069C656193A11",
+    "size_bytes": 921,
+    "category": "Config"
+  },
+  "configs/datasets/reddit.yaml": {
+    "sha256": "F8AFDF6F19B0A76F9A0586520D43F75D82762D14370371644347FB34A5FAE014",
+    "size_bytes": 500,
+    "category": "Config"
+  },
+  "configs/datasets/wiki_talk.yaml": {
+    "sha256": "763D96A5673003E66F8244329EA77477A1693A63BF5A6ECF22F314E9603AE54A",
+    "size_bytes": 830,
+    "category": "Config"
+  },
+  "configs/models/animate.yaml": {
+    "sha256": "17BF7AB547C2CCFDEB00C25941A1D8E55518A2BB338D549DDDFE0C2F6A02F349",
+    "size_bytes": 694,
+    "category": "Config"
+  },
+  "configs/models/cola.yaml": {
+    "sha256": "4F5F59CD27B1766E9F3A568F50939F0DBD5E7C6C74DB4DB1B2A683BD91655A7D",
+    "size_bytes": 734,
+    "category": "Config"
+  },
+  "configs/models/dominant.yaml": {
+    "sha256": "1E705CBFE4E68242F4F02E024873764E66928CA70FC7051F65C5FEA24CE8707A",
+    "size_bytes": 652,
+    "category": "Config"
+  },
+  "configs/models/gadam.yaml": {
+    "sha256": "E040B6E7F74479C99629844987B13C41B33A8822BEF0B8D0659E0C967E241541",
+    "size_bytes": 643,
+    "category": "Config"
+  },
+  "configs/models/gradate.yaml": {
+    "sha256": "62D3985BC407A3DB269E183B4CBB8A1108A941AA54E5EA984AC361225909009C",
+    "size_bytes": 661,
+    "category": "Config"
+  },
+  "configs/models/MoGTAE_PENDING.md": {
+    "sha256": "74109E716347BC5409AFB2F64D386DD8603988E3F23D966038ED27AAB5A4AFD1",
+    "size_bytes": 1444,
+    "category": "Config"
+  },
+  "configs/models/nlgad.yaml": {
+    "sha256": "2EC9804CFE4F1452BC1A15B83173F157C11611E317D14E06699964634383F954",
+    "size_bytes": 575,
+    "category": "Config"
+  },
+  "configs/models/vgod.yaml": {
+    "sha256": "D4874C28C7B55A88E838B8E048FF19D9F622111A5F1C4E7795ABB595552CABD0",
+    "size_bytes": 733,
+    "category": "Config"
+  },
+  "configs/seeds/canonical_seeds.yaml": {
+    "sha256": "3E50C15D8BBBB90BEBE2D56ED1F142F1F87541AD841F2E771D21C62AA26EEB01",
+    "size_bytes": 4461,
+    "category": "Config"
+  },
+  "configs/track1/animate_blogcatalog.yaml": {
+    "sha256": "5FFC1815CEFC583A3786B9DFFB01CC7F8C519B60AAD08C89D05852FB5BBCC629",
+    "size_bytes": 821,
+    "category": "Config"
+  },
+  "configs/track1/animate_email_enron.yaml": {
+    "sha256": "7D712A37A8228D03AF12F0441C3041C10D0C15EF320B169B025290097858D0E6",
+    "size_bytes": 877,
+    "category": "Config"
+  },
+  "configs/track1/animate_epinions.yaml": {
+    "sha256": "0CF0FF11F1977CE1DFE3829D332B9A44D432F12C4B92B4EBBB871472F7CBC5CE",
+    "size_bytes": 818,
+    "category": "Config"
+  },
+  "configs/track1/animate_wiki_talk.yaml": {
+    "sha256": "DB1392472265492386515092C8C2A590F843A67A249352915BF88BF9EC9A0AAC",
+    "size_bytes": 800,
+    "category": "Config"
+  },
+  "configs/track1/cola_blogcatalog.yaml": {
+    "sha256": "5FA581D3EFDF6A0876F3CAD58603AC1EDFCE6981128DC4FC0A6ED2C1180F1FC4",
+    "size_bytes": 739,
+    "category": "Config"
+  },
+  "configs/track1/cola_email_enron.yaml": {
+    "sha256": "6091D23BA0C8B9A0EA614A8CD61230C536A8C3ED45C3772D66F5032C95C933B9",
+    "size_bytes": 795,
+    "category": "Config"
+  },
+  "configs/track1/cola_epinions.yaml": {
+    "sha256": "6B422D81645EFFE60148402A6A382E4FF2554E80F1ABFC1975BCC67E19676D66",
+    "size_bytes": 736,
+    "category": "Config"
+  },
+  "configs/track1/cola_wiki_talk.yaml": {
+    "sha256": "8FB246A31657B972F29D25DE55661597D6D42C072621AA1BD4AC538B6D081D89",
+    "size_bytes": 718,
+    "category": "Config"
+  },
+  "configs/track1/dominant_blogcatalog.yaml": {
+    "sha256": "0669F489C8B1D61099BE3180C080E3AB3076611ABCBD9F81DAF99F0F959248E0",
+    "size_bytes": 350,
+    "category": "Config"
+  },
+  "configs/track1/dominant_email_enron.yaml": {
+    "sha256": "9655278A0CDAEDB23A62086BBBD4D3233CAFDCA336D2B32D46042052CC7A7F2C",
+    "size_bytes": 406,
+    "category": "Config"
+  },
+  "configs/track1/dominant_epinions.yaml": {
+    "sha256": "41D90B6DEEBC4B8E8DE6AB26573CF20BA60A4239983D1EFFBA8337B4B23487D2",
+    "size_bytes": 347,
+    "category": "Config"
+  },
+  "configs/track1/dominant_wiki_talk.yaml": {
+    "sha256": "4EF14B86E5304F74E746DE82DDC3DA3683050869C825D3625793A9487236FF81",
+    "size_bytes": 338,
+    "category": "Config"
+  },
+  "configs/track2/track2_suite.yaml": {
+    "sha256": "3CC7EC05EAF937E5EA4F92DF38277F097864AFA39A51DF434C75C07E664DBD70",
+    "size_bytes": 367,
+    "category": "Config"
+  },
+  "datasets/checksums.sha256": {
+    "sha256": "4C2BFF722C6B77FC0FEAFCE4BD8153FAE39AE8C5B9571AA123488B4F2A4D6C25",
+    "size_bytes": 1070,
+    "category": "Repository Core"
+  },
+  "datasets/DATASET_CITATIONS.md": {
+    "sha256": "3BC0E8768B26ED51022B1163BE7ED145C75EBF570A610209DF95974C83A72771",
+    "size_bytes": 1971,
+    "category": "Repository Core"
+  },
+  "datasets/DATASET_LICENSES.md": {
+    "sha256": "AC2ED9D65E7B3F5F9EB93281605EA90A80E9EABE9D4D5397E5F37F89100275C4",
+    "size_bytes": 966,
+    "category": "Repository Core"
+  },
+  "datasets/README.md": {
+    "sha256": "9F5C4D7BB3F7E180A639F6DA5E973BCBBEB752D9FFD0E22D91BC28A84AE92BBC",
+    "size_bytes": 2621,
+    "category": "Repository Core"
+  },
+  "datasets/registry.yaml": {
+    "sha256": "3FFF5AF77CA27F1D04A71788A70BB4AC6D66BD7C7F83F32FB63FAE81DF818922",
+    "size_bytes": 6670,
+    "category": "Repository Core"
+  },
+  "datasets/processed/.gitkeep": {
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+    "size_bytes": 0,
+    "category": "Repository Core"
+  },
+  "datasets/raw/.gitkeep": {
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+    "size_bytes": 0,
+    "category": "Repository Core"
+  },
+  "deployment/huggingface/INTEGRATION_CHECKLIST.md": {
+    "sha256": "E8FA7D09971DBB7598BD22243FF2292096F928F28DA8A75118E9F05E36CEC567",
+    "size_bytes": 974,
+    "category": "Deployment Template"
+  },
+  "deployment/huggingface/MODEL_CARD_TEMPLATE.md": {
+    "sha256": "6933819CA9AD36350D2E3DB487E3F10D213721BBE9FC821E68254A604D1C31CC",
+    "size_bytes": 2136,
+    "category": "Deployment Template"
+  },
+  "deployment/huggingface/README.md": {
+    "sha256": "480D9E8EF6403C3418E0D93D8D886541F72523D3F16BD957779A17D1CAA12CAE",
+    "size_bytes": 1123,
+    "category": "Deployment Template"
+  },
+  "docs/ARTIFACT_STORAGE_POLICY.md": {
+    "sha256": "DA1025857CE355DE014CE97EBAF94F78486786DA6858736CC5D66F24646CBD29",
+    "size_bytes": 1239,
+    "category": "Documentation"
+  },
+  "docs/GITHUB_REPOSITORY_CONFIGURATION.md": {
+    "sha256": "E37D3829DF9B68AE6AA157498CCEC2A82F8F28D110A6B87ED67D6E7AEBD9083B",
+    "size_bytes": 1231,
+    "category": "Documentation"
+  },
+  "docs/HARDWARE_AND_ENVIRONMENTS.md": {
+    "sha256": "25DF22DC9F3E7F1CC29BA550E3DFFDA87DC879B63CC4EC18B96E4E65139AB1BE",
+    "size_bytes": 1960,
+    "category": "Documentation"
+  },
+  "docs/KNOWN_LIMITATIONS.md": {
+    "sha256": "E9F6EE649740EBD261180D85D6D84F2D3FB81B2D2BF5216C7590372AD2A4B732",
+    "size_bytes": 2256,
+    "category": "Documentation"
+  },
+  "docs/METHODOLOGY.md": {
+    "sha256": "BA74F92F9F34CC28EC398E7151377A12296D5E5D7C8EB8F5F00FF80FF836DAC9",
+    "size_bytes": 3963,
+    "category": "Documentation"
+  },
+  "docs/PROJECT_OVERVIEW.md": {
+    "sha256": "1335F0521A66F05F7F6538AAB5FD7E25BD033F3110C98E0A460938ABC19C178C",
+    "size_bytes": 2101,
+    "category": "Documentation"
+  },
+  "docs/REPRODUCIBILITY.md": {
+    "sha256": "1BAAAA2752D63FC6327B40C6D493A64582126B6563226E75B51578C7DD90098F",
+    "size_bytes": 2182,
+    "category": "Documentation"
+  },
+  "docs/TEAM_INTEGRATION_GUIDE.md": {
+    "sha256": "88B8F0DB4AEAE8271636A1B27D2443BA6259AF9EA1B892063052AA546350EF36",
+    "size_bytes": 2458,
+    "category": "Documentation"
+  },
+  "docs/WORK_DONE.md": {
+    "sha256": "E203CF3DD28723B32445BF73760840E8A0AEA5F3196220232C1519B280500667",
+    "size_bytes": 3342,
+    "category": "Documentation"
+  },
+  "docs/audit/CLEANUP_MANIFEST.csv": {
+    "sha256": "D34B9187829AC2968ADCE555585099A0F3B8BF8DAC87F90EE9B95A4812179624",
+    "size_bytes": 1665,
+    "category": "Documentation"
+  },
+  "docs/audit/PATH_MIGRATION_MAP.csv": {
+    "sha256": "EB920E6970896B856C5EDF1563309F130FAFD817F32599A569FA7CD67C6FBBDD",
+    "size_bytes": 160089,
+    "category": "Documentation"
+  },
+  "docs/datasets/dataset_inspection.json": {
+    "sha256": "BAACBFA649FDE9566577D295636FFCE2786DB10F18108AF7460168ADD1A095A7",
+    "size_bytes": 6621,
+    "category": "Documentation"
+  },
+  "docs/experiments/FAILED_AND_EXCLUDED_EXPERIMENTS.md": {
+    "sha256": "65FCC121FF7B19A33B4204EB41D091262131772141CCB4F3D241EDD6F1C4D36D",
+    "size_bytes": 2309,
+    "category": "Documentation"
+  },
+  "docs/experiments/logs_historical/debugging/audit_summary.json": {
+    "sha256": "9D8FE6489A23F4FE73B240751DD37D0BA0AF27DD7969992215C1719258EE9FF7",
+    "size_bytes": 2440,
+    "category": "Documentation"
+  },
+  "docs/experiments/logs_historical/failed/legacy_dgl_compat_check.log": {
+    "sha256": "EF031B9A0F113AB847F2317ED352A7DB8D94D356449ECD693FD446AFE109D1FB",
+    "size_bytes": 27198,
+    "category": "Documentation"
+  },
+  "docs/experiments/logs_historical/failed/VGOD_wikitalk_probe.log": {
+    "sha256": "EA3E014CA016EF5F4EF725A276E222918F1E8AB3894B89AD33F46CB4D5DB036A",
+    "size_bytes": 784,
+    "category": "Documentation"
+  },
+  "docs/experiments/logs_historical/successful/regression_suite_gadam_env.log": {
+    "sha256": "B2A4B09D5BB6C594FF5780D4C0ABCC58536AFF37B59C0124F1C720DE8388F107",
+    "size_bytes": 27790,
+    "category": "Documentation"
+  },
+  "docs/experiments/logs_historical/successful/vgod_exact_equivalence_selftest.log": {
+    "sha256": "EBE0CA45A91F710EF05193E9BCF154BFEFB67FE03F572663ED612CF4650A559D",
+    "size_bytes": 3410,
+    "category": "Documentation"
+  },
+  "docs/experiments/logs_historical/successful/VGOD_WikiTalk_Execution_Log.txt": {
+    "sha256": "DD8A032001A3EFB88CC1512542BB38486FACAC296813B6BF5A747AAA0F1BAAAD",
+    "size_bytes": 4690,
+    "category": "Documentation"
+  },
+  "docs/experiments/wikitalk_meta/baseline_checksums_before.txt": {
+    "sha256": "7CBE5494CFCFD1EB1CF6DB4953CA9A5C343E12373B93784A184BD2A0DA953064",
+    "size_bytes": 1213,
+    "category": "Documentation"
+  },
+  "docs/experiments/wikitalk_meta/build_consolidated_report.py": {
+    "sha256": "786433EC2AA108B302AA240325555711AA6609B66B4585C704456435D6B6D7AB",
+    "size_bytes": 29620,
+    "category": "Documentation"
+  },
+  "docs/experiments/wikitalk_meta/checksum_verification_after.json": {
+    "sha256": "2C3EC51FAD694D994CAE814C4D9168B7F7EE3941389DE01A5D0DCF12C6989872",
+    "size_bytes": 2452,
+    "category": "Documentation"
+  },
+  "docs/experiments/wikitalk_meta/diagnose_wikitalk.py": {
+    "sha256": "23C8F71C50567A5125F2D700D78E799CB48F185DBCCBD2FFF56CFA3D930AD056",
+    "size_bytes": 3162,
+    "category": "Documentation"
+  },
+  "docs/experiments/wikitalk_meta/diagnostic_report.md": {
+    "sha256": "94EA1FBDC5844B3C11005EFBE6D4E1B13524C4553AC86CC4252E4238B2328864",
+    "size_bytes": 5882,
+    "category": "Documentation"
+  },
+  "docs/experiments/wikitalk_meta/wikitalk_experiment_config.json": {
+    "sha256": "583F767C330F327EBF9BDE02F57BFCD0BF0AAA365A2AB69D9AAAD71AFAAF11F7",
+    "size_bytes": 2764,
+    "category": "Documentation"
+  },
+  "docs/experiments/wikitalk_meta/wikitalk_results.csv": {
+    "sha256": "6725494B68B9AE62EB102DB5DDF02297F95E72A90602C0663F7653FFB97D549E",
+    "size_bytes": 714,
+    "category": "Documentation"
+  },
+  "docs/experiments/wikitalk_meta/wikitalk_system_validation.json": {
+    "sha256": "F4510F404045451475033CA2E6ECB36163E7C09574D0D4E22113F7D6B802FB62",
+    "size_bytes": 1545,
+    "category": "Documentation"
+  },
+  "environments/README.md": {
+    "sha256": "556FE462C720FDBB67B1580E27FF3BEBCA13D67C50F925F5CFC129E1ED195C88",
+    "size_bytes": 3668,
+    "category": "Environment Spec"
+  },
+  "environments/animate/environment.yml": {
+    "sha256": "7723DDF0AE41E46DFB3F09443802EF3938BEA7A21F53B2BC96318268D813F267",
+    "size_bytes": 428,
+    "category": "Environment Spec"
+  },
+  "environments/animate/requirements-lock.txt": {
+    "sha256": "B6B6FDD8E81A52563E6AB89BA82527033ADCCF1F219CD1B0CA8CEE15812F602A",
+    "size_bytes": 618,
+    "category": "Environment Spec"
+  },
+  "environments/animate/requirements.txt": {
+    "sha256": "3D4DEA548D5861890F3D2A5EDC50E9ED71B4B20DCAE679241A4B95BE32CD0472",
+    "size_bytes": 239,
+    "category": "Environment Spec"
+  },
+  "environments/cola/environment.yml": {
+    "sha256": "F70F9E402667A10F8CA7732474ECB7D0695C0F9DF948554566DA2AAE51B9C815",
+    "size_bytes": 360,
+    "category": "Environment Spec"
+  },
+  "environments/cola/requirements-lock.txt": {
+    "sha256": "71B4CFBCCFD9B8C997D4DD5D4BC86B1BC6F14C161099C113787492401CC183D6",
+    "size_bytes": 457,
+    "category": "Environment Spec"
+  },
+  "environments/cola/requirements.txt": {
+    "sha256": "A3502CB7B4CB68243427B87833DD2D0539D83C006321B8CA872234B8C6332C6B",
+    "size_bytes": 190,
+    "category": "Environment Spec"
+  },
+  "environments/dominant/environment.yml": {
+    "sha256": "DD76700BBD7CDC47049AFD5AD4CF7E9D414C78465F10B5E597369D969197D2A7",
+    "size_bytes": 360,
+    "category": "Environment Spec"
+  },
+  "environments/dominant/requirements-lock.txt": {
+    "sha256": "5A41951DF38B3597AD2B997939018785AF66810163D5E93341B86EEE81AE319E",
+    "size_bytes": 926,
+    "category": "Environment Spec"
+  },
+  "environments/dominant/requirements.txt": {
+    "sha256": "67928F6C2D3C908849A670B704FC613FAF01C120F0D43193D4DD29ABC4CA6542",
+    "size_bytes": 186,
+    "category": "Environment Spec"
+  },
+  "environments/gadam/environment.yml": {
+    "sha256": "98584195D491EB1960DE96DE86E00A6E2ED27323E2F4BC2D0BA00432CA94403F",
+    "size_bytes": 580,
+    "category": "Environment Spec"
+  },
+  "environments/gadam/requirements-lock.txt": {
+    "sha256": "5A41951DF38B3597AD2B997939018785AF66810163D5E93341B86EEE81AE319E",
+    "size_bytes": 926,
+    "category": "Environment Spec"
+  },
+  "environments/gadam/requirements.txt": {
+    "sha256": "85BBC3BD2B23E558E950E9AE47DE4EE51F232475364F4ADA21A9A94532ECB865",
+    "size_bytes": 337,
+    "category": "Environment Spec"
+  },
+  "environments/gradate/environment.yml": {
+    "sha256": "AA4EB009DFF2D2C8E05FD979174616503BD5325664CF7154507CE5372186A323",
+    "size_bytes": 336,
+    "category": "Environment Spec"
+  },
+  "environments/gradate/requirements-lock.txt": {
+    "sha256": "E986D66E21DD7F21E660C041DA559215929F05E86F19D4688434A47CA7487BE6",
+    "size_bytes": 371,
+    "category": "Environment Spec"
+  },
+  "environments/gradate/requirements.txt": {
+    "sha256": "A3964F7A8584E8F2AF119266DD541F14AE0E6DF6C31B34D90A471B012D288173",
+    "size_bytes": 171,
+    "category": "Environment Spec"
+  },
+  "environments/nlgad/environment.yml": {
+    "sha256": "B8C88AFE1FAAA135543961B2A868672306D474F02322C868CE55FE93B84A90B7",
+    "size_bytes": 334,
+    "category": "Environment Spec"
+  },
+  "environments/nlgad/requirements-lock.txt": {
+    "sha256": "E986D66E21DD7F21E660C041DA559215929F05E86F19D4688434A47CA7487BE6",
+    "size_bytes": 371,
+    "category": "Environment Spec"
+  },
+  "environments/nlgad/requirements.txt": {
+    "sha256": "A3964F7A8584E8F2AF119266DD541F14AE0E6DF6C31B34D90A471B012D288173",
+    "size_bytes": 171,
+    "category": "Environment Spec"
+  },
+  "environments/vgod/environment.yml": {
+    "sha256": "D253106F5DF466FDE91412DC4C0DAC9CFB54FB0B6AB669AB434A354FC3C4704E",
+    "size_bytes": 365,
+    "category": "Environment Spec"
+  },
+  "environments/vgod/requirements-lock.txt": {
+    "sha256": "6F2EA48815080E246BC5EBA56D492EC2F2B2D63A1D6A9F59648A9C31A27753E9",
+    "size_bytes": 507,
+    "category": "Environment Spec"
+  },
+  "environments/vgod/requirements.txt": {
+    "sha256": "863F5E190A80E0DD39BE4541FBB250FFABEC30019E8CFEADD3C2BBA4F31D6FEA",
+    "size_bytes": 195,
+    "category": "Environment Spec"
+  },
+  "paper/README.md": {
+    "sha256": "48EA17AD81813901A0DBF4A95A76C8DCCB8C6673122DBB330F3B866DB738DB4D",
+    "size_bytes": 1459,
+    "category": "Manuscript"
+  },
+  "paper/baseline_benchmark/main.tex": {
+    "sha256": "470C7CF8116794D073A1C143CBDD920191B86F05FEE7AF31EF784350CE61C8E4",
+    "size_bytes": 3353,
+    "category": "Manuscript"
+  },
+  "paper/baseline_benchmark/references.bib": {
+    "sha256": "37BD7399D2FAA5885B7B032A12174BDC90B8F5AA86F28FD719FCDB70BB6EFCFA",
+    "size_bytes": 5139,
+    "category": "Manuscript"
+  },
+  "paper/baseline_benchmark/figures/experiment_coverage_heatmap.png": {
+    "sha256": "97D33674D66E0A1A2A0A3379991399B53652712024350BC3F81590D17166F61D",
+    "size_bytes": 226551,
+    "category": "Manuscript"
+  },
+  "paper/baseline_benchmark/figures/gpu_memory_comparison.png": {
+    "sha256": "317C39CC18C0D0B6BCA0EFA184700852AF0BF93CB6E7DA681DCC27C7BD009E1D",
+    "size_bytes": 139474,
+    "category": "Manuscript"
+  },
+  "paper/baseline_benchmark/figures/pipeline_architecture.pdf": {
+    "sha256": "065F2D211839E82CCA6E70238F4A5A3BE7BB9672B9C583942CE44B8FCB4BD5A3",
+    "size_bytes": 52032,
+    "category": "Manuscript"
+  },
+  "paper/baseline_benchmark/figures/runtime_comparison.png": {
+    "sha256": "59F6B5354E60B02144B7FD224578738026B7D4FC9A4DF144E1B08A2EFCADF242",
+    "size_bytes": 178382,
+    "category": "Manuscript"
+  },
+  "paper/baseline_benchmark/figures/structural_vs_contextual_auroc.png": {
+    "sha256": "E05E57D2644BCC49E0CCB21CEE2A592EAD45397A55485DEFDA23ED0B01F5CCFD",
+    "size_bytes": 151796,
+    "category": "Manuscript"
+  },
+  "paper/baseline_benchmark/figures/track1_auroc_comparison.png": {
+    "sha256": "915BC1B21174BAAE1125C4D846F7F0BF68C0D7CEA3D9C00CFB05F65C89D55DB0",
+    "size_bytes": 147917,
+    "category": "Manuscript"
+  },
+  "paper/baseline_benchmark/figures/track1_performance_heatmap.png": {
+    "sha256": "8262A6F8075641BF10B5ECFF08707315C3E42C174BB2E9D64646DC3D5B9C6F7D",
+    "size_bytes": 534750,
+    "category": "Manuscript"
+  },
+  "paper/baseline_benchmark/figures/track2_auroc_comparison.png": {
+    "sha256": "980B2F6B1ED1E72B855BD2F5A58A566830ADA6B1286195E5F0154855173D4094",
+    "size_bytes": 130141,
+    "category": "Manuscript"
+  },
+  "paper/baseline_benchmark/sections/01_intro_related.tex": {
+    "sha256": "BB5635A53082D817834372F35D372C7A5B8226BC1BF563A63BFF6E1B403DB8E6",
+    "size_bytes": 2292,
+    "category": "Manuscript"
+  },
+  "paper/baseline_benchmark/sections/02_method_setup.tex": {
+    "sha256": "12D01F48A5F2C6A7E5FB9BD63F80D204B9857CFDA5E5FD476AD7BEE1F6DD0690",
+    "size_bytes": 4273,
+    "category": "Manuscript"
+  },
+  "paper/baseline_benchmark/sections/03_results_discussion.tex": {
+    "sha256": "1F4E40D559FCDA4A85D678E243C03059FDFB1BF2AED123B05D3DCFFD4D3E2766",
+    "size_bytes": 4143,
+    "category": "Manuscript"
+  },
+  "paper/baseline_benchmark/tables/track1_results.tex": {
+    "sha256": "7EEA284FB10A7340558A6D03B452C67766599F33E4C4EFF6E646E469550403B5",
+    "size_bytes": 3478,
+    "category": "Manuscript"
+  },
+  "paper/baseline_benchmark/tables/track2_results.tex": {
+    "sha256": "A188698B72B1D559C95150A5AC0FF3FD84220639BB0A1BBF7F683AAC9E986C7D",
+    "size_bytes": 2601,
+    "category": "Manuscript"
+  },
+  "paper/mogtae_manuscript/main.tex": {
+    "sha256": "398B8F59D8F24FFF356AE8E3F70E95659D1F49B4ACE0B2415E3B2CD70BA64C3F",
+    "size_bytes": 2013,
+    "category": "Manuscript"
+  },
+  "paper/mogtae_manuscript/references.bib": {
+    "sha256": "37BD7399D2FAA5885B7B032A12174BDC90B8F5AA86F28FD719FCDB70BB6EFCFA",
+    "size_bytes": 5139,
+    "category": "Manuscript"
+  },
+  "paper/mogtae_manuscript/figures/pipeline_architecture.pdf": {
+    "sha256": "065F2D211839E82CCA6E70238F4A5A3BE7BB9672B9C583942CE44B8FCB4BD5A3",
+    "size_bytes": 52032,
+    "category": "Manuscript"
+  },
+  "paper/mogtae_manuscript/sections/01_pending_notice.tex": {
+    "sha256": "C83C421A00513C648AD4BF181B1BBFE1C8DDAF5E3CC947DBBDFA464AA13D5066",
+    "size_bytes": 1770,
+    "category": "Manuscript"
+  },
+  "paper/mogtae_manuscript/tables/track1_results.tex": {
+    "sha256": "7EEA284FB10A7340558A6D03B452C67766599F33E4C4EFF6E646E469550403B5",
+    "size_bytes": 3478,
+    "category": "Manuscript"
+  },
+  "paper/mogtae_manuscript/tables/track2_results.tex": {
+    "sha256": "A188698B72B1D559C95150A5AC0FF3FD84220639BB0A1BBF7F683AAC9E986C7D",
+    "size_bytes": 2601,
+    "category": "Manuscript"
+  },
+  "results/figures/dataset_size_comparison.png": {
+    "sha256": "F04CF3C6FEBEECADEE87808B3A11B88CD06EA081EA3046480D5DDE2C671F0E9A",
+    "size_bytes": 146105,
+    "category": "Publication Figure"
+  },
+  "results/figures/experiment_coverage_heatmap.png": {
+    "sha256": "97D33674D66E0A1A2A0A3379991399B53652712024350BC3F81590D17166F61D",
+    "size_bytes": 226551,
+    "category": "Publication Figure"
+  },
+  "results/figures/gpu_memory_comparison.png": {
+    "sha256": "317C39CC18C0D0B6BCA0EFA184700852AF0BF93CB6E7DA681DCC27C7BD009E1D",
+    "size_bytes": 139474,
+    "category": "Publication Figure"
+  },
+  "results/figures/master_comparison_table.pdf": {
+    "sha256": "8C5E34C819E19A68383884C35516D97B81EFF85F312B7226A32A793D8213833D",
+    "size_bytes": 52475,
+    "category": "Publication Figure"
+  },
+  "results/figures/master_comparison_table.png": {
+    "sha256": "BD914BC32214583B9E128DB1C759EB847BCC023C9DD334323DC95815B3D5F9A0",
+    "size_bytes": 1210067,
+    "category": "Publication Figure"
+  },
+  "results/figures/memory_usage_comparison.png": {
+    "sha256": "DF35F101E8BBCBDD4755C24C5E82D7689978654DE89026042F54D04FB8CCA1C0",
+    "size_bytes": 140818,
+    "category": "Publication Figure"
+  },
+  "results/figures/node_coverage_comparison.png": {
+    "sha256": "559D2486703714DA3D4870F08A1653C923ADDCA2405430123B97EFD3AB89FF98",
+    "size_bytes": 182811,
+    "category": "Publication Figure"
+  },
+  "results/figures/pipeline_architecture.pdf": {
+    "sha256": "065F2D211839E82CCA6E70238F4A5A3BE7BB9672B9C583942CE44B8FCB4BD5A3",
+    "size_bytes": 52032,
+    "category": "Publication Figure"
+  },
+  "results/figures/pipeline_architecture.png": {
+    "sha256": "BE91E99E05541CAD4C0CD7EF7AEE94FB8F1A6ED0AA68D0EEA83C728BA840FD35",
+    "size_bytes": 543883,
+    "category": "Publication Figure"
+  },
+  "results/figures/reproducibility_workflow.pdf": {
+    "sha256": "04A9E211A5E597F8A0005C020CAC244D1DAECF274EB836BF1363DF407040A28F",
+    "size_bytes": 26291,
+    "category": "Publication Figure"
+  },
+  "results/figures/reproducibility_workflow.png": {
+    "sha256": "41385FDAA5A4C5329FC3A90162F0D1293158B807A7A9DF329CCF5DBDD85DCAF7",
+    "size_bytes": 156272,
+    "category": "Publication Figure"
+  },
+  "results/figures/runtime_comparison.png": {
+    "sha256": "59F6B5354E60B02144B7FD224578738026B7D4FC9A4DF144E1B08A2EFCADF242",
+    "size_bytes": 178382,
+    "category": "Publication Figure"
+  },
+  "results/figures/stored_roc_pr_curves.png": {
+    "sha256": "D4E225C54412D3039F8AB4FDC33FA16365DE2012AB93F3F0E53C1F588292D741",
+    "size_bytes": 412147,
+    "category": "Publication Figure"
+  },
+  "results/figures/structural_vs_contextual_auroc.png": {
+    "sha256": "E05E57D2644BCC49E0CCB21CEE2A592EAD45397A55485DEFDA23ED0B01F5CCFD",
+    "size_bytes": 151796,
+    "category": "Publication Figure"
+  },
+  "results/figures/track1_ap_comparison.png": {
+    "sha256": "96D18457BFF1B552205E25CF60BD66A747D01B3DF31868009B56336D4E08B6DF",
+    "size_bytes": 155137,
+    "category": "Publication Figure"
+  },
+  "results/figures/track1_auprc_comparison.png": {
+    "sha256": "FA45EFBDC2F79CCC26C7720305826B3DA609ACDCB78913D279D495EFA3216310",
+    "size_bytes": 145021,
+    "category": "Publication Figure"
+  },
+  "results/figures/track1_auroc_comparison.png": {
+    "sha256": "915BC1B21174BAAE1125C4D846F7F0BF68C0D7CEA3D9C00CFB05F65C89D55DB0",
+    "size_bytes": 147917,
+    "category": "Publication Figure"
+  },
+  "results/figures/track1_best_f1_comparison.png": {
+    "sha256": "6E3C0EA904F1AB9C841672166638B58FA7742D09A8F165DBFE948C633738F6A1",
+    "size_bytes": 162338,
+    "category": "Publication Figure"
+  },
+  "results/figures/track1_comparison_table.png": {
+    "sha256": "733E280EE36261EA866CFF917F1DA3F58CB45F27B4FD0BBC31BD94964830356F",
+    "size_bytes": 782896,
+    "category": "Publication Figure"
+  },
+  "results/figures/track1_performance_heatmap.png": {
+    "sha256": "8262A6F8075641BF10B5ECFF08707315C3E42C174BB2E9D64646DC3D5B9C6F7D",
+    "size_bytes": 534750,
+    "category": "Publication Figure"
+  },
+  "results/figures/track2_ap_comparison.png": {
+    "sha256": "73F81376145447E1BD4888CB27E045345A348489712DF3B6740B9F9BE24C3711",
+    "size_bytes": 137506,
+    "category": "Publication Figure"
+  },
+  "results/figures/track2_auprc_comparison.png": {
+    "sha256": "B2C125A7616D15EDBD1FFA8CC1C12C9B7DA0E07B1CA44B154C52FC8661F02117",
+    "size_bytes": 126949,
+    "category": "Publication Figure"
+  },
+  "results/figures/track2_auroc_comparison.png": {
+    "sha256": "980B2F6B1ED1E72B855BD2F5A58A566830ADA6B1286195E5F0154855173D4094",
+    "size_bytes": 130141,
+    "category": "Publication Figure"
+  },
+  "results/figures/track2_best_f1_comparison.png": {
+    "sha256": "A34693DE8758043F8DE59D732AAAC2672EA04980AD8F89BA93B6831F8A529F49",
+    "size_bytes": 145062,
+    "category": "Publication Figure"
+  },
+  "results/figures/track2_comparison_table.png": {
+    "sha256": "1BA73ADC393B7D51F90F2BD6953603BB7E4170A45704B58A4E48A4C2F59A603F",
+    "size_bytes": 682169,
+    "category": "Publication Figure"
+  },
+  "results/figures/track2_performance_heatmap.png": {
+    "sha256": "0A268D6D9F50F3B454825F3EC182619B6D097F1357176EE4FBA3A2D4152C1700",
+    "size_bytes": 347736,
+    "category": "Publication Figure"
+  },
+  "results/figures/training_budget_comparison.png": {
+    "sha256": "26D4DE374E4BE76855C34E2C62C192FB8A57801A84D49D5DEF60C9A1982D394F",
+    "size_bytes": 134970,
+    "category": "Publication Figure"
+  },
+  "results/master/EXPERIMENT_STATUS.csv": {
+    "sha256": "3735C6B68260D5778C688C2B1C6F6B957D95AEA19B48F1FB9A6D882CDE463BB4",
+    "size_bytes": 5165,
+    "category": "Authoritative Results"
+  },
+  "results/master/MASTER_COMPARISON_TABLE.md": {
+    "sha256": "A2E5B605CFA8E9379FCAB4DBF72554B21F08C0B6831788603CB22F76DE4A7A76",
+    "size_bytes": 8724,
+    "category": "Authoritative Results"
+  },
+  "results/master/MASTER_RESULTS.csv": {
+    "sha256": "872060FAE9F8C54B731C89CF2EF55F58B9D46BC56A365D5A81DAD0331B9EB592",
+    "size_bytes": 31384,
+    "category": "Authoritative Results"
+  },
+  "results/master/MASTER_RESULTS.json": {
+    "sha256": "7D004A1E7F24E5D92A7347DD00C9FB5998A29C4AD10455BDF74FB8C3F871ED9E",
+    "size_bytes": 109552,
+    "category": "Authoritative Results"
+  },
+  "results/master/MASTER_RESULTS.xlsx": {
+    "sha256": "25223C45D655ACD4DD3F593C534CDD35E93E6148FA494554139358AFE57D52D0",
+    "size_bytes": 86343,
+    "category": "Authoritative Results"
+  },
+  "results/master/PER_SEED_RESULTS.csv": {
+    "sha256": "7F711CD9655EF2B7EFD6DC3174769E1EB5463B0E5967C9ACFBBC0001722C37CF",
+    "size_bytes": 98569,
+    "category": "Authoritative Results"
+  },
+  "results/master/RESULTS_DISCREPANCY_REPORT.md": {
+    "sha256": "24D87E31DE44A0813DA6DA5D415E51E075A09EDD25FDD9FAB1C6DAD041458501",
+    "size_bytes": 1322,
+    "category": "Authoritative Results"
+  },
+  "results/master/RESULTS_PROVENANCE.csv": {
+    "sha256": "521A1A909EA496407C99B026161CCB539B8F79784B5218D4EBFB392A1250532D",
+    "size_bytes": 3056,
+    "category": "Authoritative Results"
+  },
+  "results/per_model/animate/consolidated_results.csv": {
+    "sha256": "90CC605C625F7969F96AA41C262EA76E8FC3C939A701BFAF7DDE533F5295EEA7",
+    "size_bytes": 526,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/animate/consolidated_results.json": {
+    "sha256": "665AA8CCD9416895EE8CEB6E29E13C7840298045A9CB334F067756FB4A520C1F",
+    "size_bytes": 23396,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/animate/consolidated_results.md": {
+    "sha256": "FC2DD93D4A6468A774F5693662F4123B3618B1C6E484BB9BBBFE032C6216D781",
+    "size_bytes": 2715,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/animate/diagnostic_metrics.csv": {
+    "sha256": "A1A6ED88FCC44EE8F7799F398AE56F988FCC75289AB300F83E6643E74184C815",
+    "size_bytes": 547,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/animate/environment_report.txt": {
+    "sha256": "D470E12C970A9CD62ADE638825F4339655F1B5AABBE29844E791AC19FB00AFB7",
+    "size_bytes": 2617,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/animate/execution_validation_report.md": {
+    "sha256": "F6F420C8C78D596FCB041D9F8A6B18DBCE194C846CE1EB7D3D2F7C6823312F1C",
+    "size_bytes": 3053,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/animate/experiment_config.json": {
+    "sha256": "D428404992E28401A1EF09C873FB20908DC9C94DD6AFFEEE5499A6DEB54FEEFA",
+    "size_bytes": 5209,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/animate/gpu_performance_report.md": {
+    "sha256": "EA2FF44D8A1C73AE19615ABE19298B8EE1E4756642AB8119D40DA728DACAE10C",
+    "size_bytes": 1008,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/animate/hardware_report.json": {
+    "sha256": "69ADF887A5674404EF4F8D0F1E2E6AB4D627FE0962841464D3BB17F465BC4363",
+    "size_bytes": 977,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/animate/implementation_changes.md": {
+    "sha256": "E388BBF8C6004332E1472F64288D893B7C3A3D4E6432F2187B5A8FF91547692A",
+    "size_bytes": 1424,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/animate/repository_provenance.json": {
+    "sha256": "91B351D5C601DF6ACA1A3996F5D9021B94F8B814E4A9AD975F199CB8A0CBE019",
+    "size_bytes": 3405,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/animate/scalability_report.md": {
+    "sha256": "A96EBF5637B7DFD85D6D61C73968069F2277E9821EB38320E56DE9BB6B290E0E",
+    "size_bytes": 1242,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/animate/BlogCatalog/dataset_validation.json": {
+    "sha256": "A6C46885E81FFE54149548880447B69C6ACA1ED823289160A212CACB1C59011D",
+    "size_bytes": 1383,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/animate/BlogCatalog/per_seed_metrics.csv": {
+    "sha256": "A6BFA573777F434372FC6AFD0B89FA7D1C65D2094F1C55D77B6E8E808E191C88",
+    "size_bytes": 3608,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/animate/BlogCatalog/run_configuration.json": {
+    "sha256": "5E93C774BDEB853B75A6F2530C719D5BDC8C9FC154092C1B762725FAB9EC5250",
+    "size_bytes": 1037,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/animate/BlogCatalog/summary.json": {
+    "sha256": "79365F612F26734E66B590BA6615524CE29EF52CD3C6A8D2BDE7D720234EDB3F",
+    "size_bytes": 4156,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/animate/BlogCatalog/gpu_monitoring/batch_size_profile_tf32_cuda.json": {
+    "sha256": "516506A92126B15F5925EECFF6BA90C8ADC03693F5B87E8D55CED3F3594F5C24",
+    "size_bytes": 1156,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/animate/BlogCatalog/gpu_monitoring/seed_1_gpu.csv": {
+    "sha256": "BB00CEDDCA9609B6A44252DBC335F0965A38DF22E32A48D1423A85E469DBF67D",
+    "size_bytes": 20833,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/animate/BlogCatalog/gpu_monitoring/seed_2_gpu.csv": {
+    "sha256": "732D5ECBC900D4B949992659FCDA5C86788636F98111E91B43C7AA2C7EFC2216",
+    "size_bytes": 20916,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/animate/BlogCatalog/gpu_monitoring/seed_3_gpu.csv": {
+    "sha256": "7E7431083E6325DE2E4B02619880DD38B25F847122D9538E35FB386754FD4F45",
+    "size_bytes": 20740,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/animate/BlogCatalog/gpu_monitoring/seed_4_gpu.csv": {
+    "sha256": "8E537BD0ED15E734489BE5802ADC7A3818BB43D44454A160BA8A85CDCD153B83",
+    "size_bytes": 20921,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/animate/BlogCatalog/gpu_monitoring/seed_5_gpu.csv": {
+    "sha256": "963B3ECFE866EF84582E1D285061BE015FA5CAE1E651095692F194AD912878C3",
+    "size_bytes": 20724,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/animate/BlogCatalog/training_logs/seed_1_done.json": {
+    "sha256": "6DBE6CAD14D00189671DCF4307422BB11E731A03D1F3BCCB9D28AF04F5D94D75",
+    "size_bytes": 1776,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/animate/BlogCatalog/training_logs/seed_1_train.csv": {
+    "sha256": "90FB7B0297F86ABBC503C9A8DEFA0D9F828F4474B61B7CDAFEAC18678204D711",
+    "size_bytes": 3185,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/animate/BlogCatalog/training_logs/seed_2_done.json": {
+    "sha256": "E48E72797461D1BC874DFA2647CEE2CE598733B6A4C9A74AD36EA80F61432DE5",
+    "size_bytes": 1781,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/animate/BlogCatalog/training_logs/seed_2_train.csv": {
+    "sha256": "E0AE22460DB17127BA5F696C232D11E0AF8AEF0715213E48687598D15DBAA53A",
+    "size_bytes": 3139,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/animate/BlogCatalog/training_logs/seed_3_done.json": {
+    "sha256": "02C589C0FF7C6EE70F8994941D61C39C914AA259C96E4B4EDD78A161077D1049",
+    "size_bytes": 1779,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/animate/BlogCatalog/training_logs/seed_3_train.csv": {
+    "sha256": "5FFDEDF839C772C7BD29A738B2B6DF485EA9C405D5FC1753F4F8754156CB7D59",
+    "size_bytes": 3128,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/animate/BlogCatalog/training_logs/seed_4_done.json": {
+    "sha256": "71D0FD90BC483D30C3D762481F76851A093C990A88113F112F779460B6AFD9AF",
+    "size_bytes": 1775,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/animate/BlogCatalog/training_logs/seed_4_train.csv": {
+    "sha256": "E133A2D67F04F0D5C3BEA565F28E893CBDECF733ACB4CF2B38E5F3A660A3C60C",
+    "size_bytes": 3137,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/animate/BlogCatalog/training_logs/seed_5_done.json": {
+    "sha256": "6504177594734F0F6A8595097624416F09A65DF536005EFE953A112FC4FD0F42",
+    "size_bytes": 1778,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/animate/BlogCatalog/training_logs/seed_5_train.csv": {
+    "sha256": "6C56635C8F8AB6BA9144816986D0E10D1E001E0D1CAF140605DBA1BCFEE387CB",
+    "size_bytes": 3136,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/animate/Email-Enron/dataset_validation.json": {
+    "sha256": "7713C2190419ADEDDA3EF1F1A043DFE8CCC2FB7D2C1376A178E743B674F0594E",
+    "size_bytes": 1377,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/animate/Email-Enron/per_seed_metrics.csv": {
+    "sha256": "6A5D067403C907BA4C04F49EFD0BA8987138EA3757BC0BDE8D60AD34570863DD",
+    "size_bytes": 9267,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/animate/Email-Enron/run_configuration.json": {
+    "sha256": "1F8C63F6469DCCDA80CC55B1615F4D362B370DB3E31857E5EC66CD83492BDBD1",
+    "size_bytes": 1123,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/animate/Email-Enron/summary.json": {
+    "sha256": "98EF6A9B6392F72E2B0F5EA7D31BC5B64F6DEF7E56D2EE5528C457936B5DFB05",
+    "size_bytes": 4246,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/animate/Email-Enron/gpu_monitoring/batch_size_profile_tf32_cuda.json": {
+    "sha256": "C3F6606880ABAF7116F449B106993950FD89307C31D7BF95C57BFB6915DFC97D",
+    "size_bytes": 1537,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/animate/Email-Enron/gpu_monitoring/seed_10_gpu.csv": {
+    "sha256": "A51BE4BC5FA8E025030276932778474426DC07ADC3FF736EE3BF082656DA9FAB",
+    "size_bytes": 8939,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/animate/Email-Enron/gpu_monitoring/seed_11_gpu.csv": {
+    "sha256": "89E52AE7CB6A8FCE0831554F512719D911E59CED16D6B5857AE0FB752EA730CB",
+    "size_bytes": 8931,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/animate/Email-Enron/gpu_monitoring/seed_12_gpu.csv": {
+    "sha256": "6052029EEF45F7E659489CACA8D80607701A619219E14BB3A32C1B5BF6745FB8",
+    "size_bytes": 9035,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/animate/Email-Enron/gpu_monitoring/seed_13_gpu.csv": {
+    "sha256": "694E8B6E4EE0C0FFF05AC9BC16443CF87620D3A80619695A56E1061B9526FAEF",
+    "size_bytes": 8943,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/animate/Email-Enron/gpu_monitoring/seed_14_gpu.csv": {
+    "sha256": "EA8BE63BEFDDF7C83210E2B9D8FC9C351854096B416D7BBE00DD84F03B19382D",
+    "size_bytes": 8931,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/animate/Email-Enron/gpu_monitoring/seed_15_gpu.csv": {
+    "sha256": "42AAB15A785E27AEAED7C11ABE37770E754A8BA08C031131A93E7851FE57B477",
+    "size_bytes": 8645,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/animate/Email-Enron/gpu_monitoring/seed_1_gpu.csv": {
+    "sha256": "55F72B670F1670782E113E360AA6D42C8EF75A23C2BAE405A83D14C65A3D2BF0",
+    "size_bytes": 8645,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/animate/Email-Enron/gpu_monitoring/seed_2_gpu.csv": {
+    "sha256": "32564D56F155398B9A2C75BE0A2FA960C54FF3D944CF24756AEB70F29280E2B3",
+    "size_bytes": 8745,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/animate/Email-Enron/gpu_monitoring/seed_3_gpu.csv": {
+    "sha256": "CF1384818BD00ED3FB6C567E66BDBB342C5C4C62283E06FAC70B19C70DB6438F",
+    "size_bytes": 8644,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/animate/Email-Enron/gpu_monitoring/seed_4_gpu.csv": {
+    "sha256": "B166E39B55D7D5FE84C2BE01B2FB3B9DE5DF139C4F60F244C1B1B7FE0A4955FD",
+    "size_bytes": 8737,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/animate/Email-Enron/gpu_monitoring/seed_5_gpu.csv": {
+    "sha256": "F08B1FF40A3679D3BB0E90906DB4BCD1328817FD14107145167C266318BD4968",
+    "size_bytes": 8753,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/animate/Email-Enron/gpu_monitoring/seed_6_gpu.csv": {
+    "sha256": "29E99AD8BEC7A9D53E7DC39379597FC694C1D02539D858F6B306AFDD7AC93FBE",
+    "size_bytes": 9043,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/animate/Email-Enron/gpu_monitoring/seed_7_gpu.csv": {
+    "sha256": "AF22700783F47FA2D4E95D097B987B669B894A16ED71D310CBECEA33CD465818",
+    "size_bytes": 9041,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/animate/Email-Enron/gpu_monitoring/seed_8_gpu.csv": {
+    "sha256": "7F40D56F6D185C17239E4B6E63AFFDF0E5CE0CAD8F46BF715B8F8EF2423B1621",
+    "size_bytes": 9042,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/animate/Email-Enron/gpu_monitoring/seed_9_gpu.csv": {
+    "sha256": "506783AC0E4E8381B3F4E10DD66533AF3BA93CC60800B8FCAEB6AD9BCEC07375",
+    "size_bytes": 8927,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/animate/Email-Enron/training_logs/seed_10_done.json": {
+    "sha256": "2BBA94273715C5CFF2D33FDF52DF36D17EC787A031C29C9A0D760FF0AC52CDC8",
+    "size_bytes": 1778,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/animate/Email-Enron/training_logs/seed_10_train.csv": {
+    "sha256": "9DDE7560191B31193CD6F76AF0BAAFF863E1EFBA2BD6426F003DF3F0E2CCDC53",
+    "size_bytes": 3094,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/animate/Email-Enron/training_logs/seed_11_done.json": {
+    "sha256": "A5E145425690B7CED8FCADFE3E075587A7222CD584F601BB875FA66C6E4B7E15",
+    "size_bytes": 1775,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/animate/Email-Enron/training_logs/seed_11_train.csv": {
+    "sha256": "FA4C50454A89CB53F4E6D3276FEFFE7D084DE7A2CCB5E2424734B28358A4FD9E",
+    "size_bytes": 3092,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/animate/Email-Enron/training_logs/seed_12_done.json": {
+    "sha256": "F8C9B57EC21950FDF55AC22D8B01C6689A98DD2FD4A157DE5575706067FCDCA1",
+    "size_bytes": 1774,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/animate/Email-Enron/training_logs/seed_12_train.csv": {
+    "sha256": "7C2DD8CAA369CF17FA87E05A549E91EBB0156CC35BCD7CC0FE588DEF59E55485",
+    "size_bytes": 3096,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/animate/Email-Enron/training_logs/seed_13_done.json": {
+    "sha256": "9C43D98DE8ED04BD702142C1F588E6BFE360E1ABDC347408652C6D17CB556C91",
+    "size_bytes": 1776,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/animate/Email-Enron/training_logs/seed_13_train.csv": {
+    "sha256": "341683CDB170B1719777E95A241B2DF1E87C851276D195BB2FC5D3D40755C94A",
+    "size_bytes": 3101,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/animate/Email-Enron/training_logs/seed_14_done.json": {
+    "sha256": "2C9DB16C4EA1AC93127904BF0E89B29FA20714D909AB29A0482BE9246D207DD9",
+    "size_bytes": 1778,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/animate/Email-Enron/training_logs/seed_14_train.csv": {
+    "sha256": "6854C32EF485EF0F4CFDA98E910B82177C8AF7201FE082472345F2B4BA9DCD04",
+    "size_bytes": 3095,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/animate/Email-Enron/training_logs/seed_15_done.json": {
+    "sha256": "72C90D822D0680E316D1DCBE51A240E757FB2340526C7092A65239ED3837F0C5",
+    "size_bytes": 1778,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/animate/Email-Enron/training_logs/seed_15_train.csv": {
+    "sha256": "55CE1128040B5A8A20168B315E24B8A7BE9CA0DB5565DAE1D511319DF4D2FFBE",
+    "size_bytes": 3096,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/animate/Email-Enron/training_logs/seed_1_done.json": {
+    "sha256": "63AF69F3F954C6B88BEBABC9850643EF04CF47DF7E6820EACC847CAF5CF74D56",
+    "size_bytes": 1777,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/animate/Email-Enron/training_logs/seed_1_train.csv": {
+    "sha256": "FABB0E96F635118FDD8B5B1ED0980FC10C61924A5CA6A0C1BD8129EF4200BCAC",
+    "size_bytes": 3150,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/animate/Email-Enron/training_logs/seed_2_done.json": {
+    "sha256": "D565991192CD0333533A5B28D7A4787DAB15FC02C7F484FD7C09B79C236466B0",
+    "size_bytes": 1772,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/animate/Email-Enron/training_logs/seed_2_train.csv": {
+    "sha256": "302EBC142063639280230F0E9BEDBAAAAE136D354D62E1156868326CFD2D8A0C",
+    "size_bytes": 3144,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/animate/Email-Enron/training_logs/seed_3_done.json": {
+    "sha256": "6263E0FE84472D08EAE0B66913BCDF8E246B6BCBB0886CBB72CB77AA2D08ECDF",
+    "size_bytes": 1778,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/animate/Email-Enron/training_logs/seed_3_train.csv": {
+    "sha256": "E58FE613A3229F0B37AC93F7A07482F07FEE776A05C08553629D1FE3D465D053",
+    "size_bytes": 3150,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/animate/Email-Enron/training_logs/seed_4_done.json": {
+    "sha256": "17161DDCBB7D35BEAB69485CA39FB53CE441280B8A200F1B11471F9597245AF5",
+    "size_bytes": 1780,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/animate/Email-Enron/training_logs/seed_4_train.csv": {
+    "sha256": "F73D38E603EAC5B226D315171C95C38FC6E87C713D01037D5AA966D7963E76D5",
+    "size_bytes": 3145,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/animate/Email-Enron/training_logs/seed_5_done.json": {
+    "sha256": "8B25A3C07E1522C4AC71838A8A4CD52CBC53FDB1DA215B9B56C92F05194FE5CF",
+    "size_bytes": 1775,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/animate/Email-Enron/training_logs/seed_5_train.csv": {
+    "sha256": "BDCF45D8F0682A49ADA54516DC4922633B6BEB9937E0FCFD699F9B377AC2BCCE",
+    "size_bytes": 3152,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/animate/Email-Enron/training_logs/seed_6_done.json": {
+    "sha256": "78A92B59B67A24DEA472824DB3EF385589822A19CE828D54083E791F1E74A70A",
+    "size_bytes": 1777,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/animate/Email-Enron/training_logs/seed_6_train.csv": {
+    "sha256": "DE7425B47315746E2185DBD040B82E01D8726FBB7D3F17467D5AD8C07A877932",
+    "size_bytes": 3148,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/animate/Email-Enron/training_logs/seed_7_done.json": {
+    "sha256": "23362A1222A4B1C547C85A71202285485DDFB2D6CB34881145BC855A5A043BFC",
+    "size_bytes": 1782,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/animate/Email-Enron/training_logs/seed_7_train.csv": {
+    "sha256": "05534480B9B25BB217F48680540761573EA53C273F4ED3387BCCD04AEB6B5E66",
+    "size_bytes": 3118,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/animate/Email-Enron/training_logs/seed_8_done.json": {
+    "sha256": "AEAE9003BC24AB246079F75DD38E0884ECFFE07F92977BB2BF145E910C034929",
+    "size_bytes": 1778,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/animate/Email-Enron/training_logs/seed_8_train.csv": {
+    "sha256": "FB75463C1F01E8E7CC290EE1FB4BCEE041A2899B34A4C98D9155681CE1068325",
+    "size_bytes": 3100,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/animate/Email-Enron/training_logs/seed_9_done.json": {
+    "sha256": "621AE97430894F0DFECE34968DE7FA6B37C5D87C01D393CCF9E3DCEC6CBDF433",
+    "size_bytes": 1780,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/animate/Email-Enron/training_logs/seed_9_train.csv": {
+    "sha256": "CF305DFA5372823D94D30CA2FB3779FA018C7B1845DE594FA56CEF8FB91DA499",
+    "size_bytes": 3101,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/animate/Epinions/dataset_validation.json": {
+    "sha256": "77D2F298281472271DDBFB0342EBB8F7D3B4A04522A251BB6762FCB9D99CCF84",
+    "size_bytes": 1486,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/animate/Epinions/per_seed_metrics.csv": {
+    "sha256": "EF95F5ABCE2D9BAD7E3921051DE4388CA118AD0BDD4C9A2A45A03EDEA4326174",
+    "size_bytes": 3565,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/animate/Epinions/run_configuration.json": {
+    "sha256": "9F99141C63D6B9A38AB8572CDD9B3D360AD0B37472874E03D18A2F0149ACA266",
+    "size_bytes": 1034,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/animate/Epinions/summary.json": {
+    "sha256": "127BB2B9FFE3525182B4878E6703CF7E9D50FFF14CEAF5A97E37C6FD22E2B3CB",
+    "size_bytes": 4129,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/animate/Epinions/gpu_monitoring/batch_size_profile_tf32_cuda.json": {
+    "sha256": "45ABDBF9E19B9C469FE37F2C8C69E628E1415457DD1A224DB3F97176FA0A353F",
+    "size_bytes": 1155,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/animate/Epinions/gpu_monitoring/seed_1_gpu.csv": {
+    "sha256": "120EAEA94EB550E975EC01759FF7778E2023F0641013A897DBD8FC70972577E1",
+    "size_bytes": 31045,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/animate/Epinions/gpu_monitoring/seed_2_gpu.csv": {
+    "sha256": "A89152FFA9DDF1B526D760E916938AA642035F45D6017C020F4F42EBF32194C7",
+    "size_bytes": 30747,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/animate/Epinions/gpu_monitoring/seed_3_gpu.csv": {
+    "sha256": "91F705592B6B1B5388E3190CF37C5474FE485C8E79DD305B6251DD003F25EF55",
+    "size_bytes": 30644,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/animate/Epinions/gpu_monitoring/seed_4_gpu.csv": {
+    "sha256": "565475037B60195FB62201D7787625C2B7C7913FEBA1FF811071B276E2DA03C6",
+    "size_bytes": 30944,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/animate/Epinions/gpu_monitoring/seed_5_gpu.csv": {
+    "sha256": "E83E9D629862416CD61FC535A819D748B46D3E7E08680664C08097670DF6E84B",
+    "size_bytes": 30841,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/animate/Epinions/training_logs/seed_1_done.json": {
+    "sha256": "7CC977B3C0994F0B14A0F16774CE054D63C6067590DF50F09B11236FBD48F8EC",
+    "size_bytes": 1772,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/animate/Epinions/training_logs/seed_1_train.csv": {
+    "sha256": "9F6DF0150A87D264B54A6423DA064627E582232CDF71CD093CFC9C83B97C64E9",
+    "size_bytes": 3152,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/animate/Epinions/training_logs/seed_2_done.json": {
+    "sha256": "C4837AB7948DC1E4F88AEF016E19D5B2622F5A704C38E967E83CF992E02AFC9E",
+    "size_bytes": 1777,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/animate/Epinions/training_logs/seed_2_train.csv": {
+    "sha256": "5908786A5EF83559FA9FF7E3890B558ECBC2A3856C62CFFCD1C3E59B6F171071",
+    "size_bytes": 3102,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/animate/Epinions/training_logs/seed_3_done.json": {
+    "sha256": "AAD398963E1FF1760FD1DF27448FEEF0CB3F0CE28FB39483151FFB366783EC7D",
+    "size_bytes": 1761,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/animate/Epinions/training_logs/seed_3_train.csv": {
+    "sha256": "E96B179F78054AF3899CB5C44A9E7793A606C0CA8E1BDF66246FA39835BF5719",
+    "size_bytes": 3102,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/animate/Epinions/training_logs/seed_4_done.json": {
+    "sha256": "A703B328860C07D258DBC42F553D9C501D45EAF0F38CB51BA1DD98A338B01C9A",
+    "size_bytes": 1761,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/animate/Epinions/training_logs/seed_4_train.csv": {
+    "sha256": "1B76858AEAF70BE4D62C404021003021112D21746DED3F2F635DD9CE2DBC9AEE",
+    "size_bytes": 3102,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/animate/Epinions/training_logs/seed_5_done.json": {
+    "sha256": "6FA4AEE0E9C1777AA258B8858BF4F4E44D7B843D5FFE204A2DEA4D66DE14FD36",
+    "size_bytes": 1775,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/animate/Epinions/training_logs/seed_5_train.csv": {
+    "sha256": "9FCC2BE0462AA237E977BAFC6C7FDCD86B2CC30897A0919AF27E9DD9356E5294",
+    "size_bytes": 3102,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/animate/logs/precision_validation_Email-Enron.json": {
+    "sha256": "8F1C8C0B8817EA7810FEA256F3EBCC50611D1AF33280963A970169229CAA8E71",
+    "size_bytes": 1575,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/animate/logs/selftest_email_enron_validation.json": {
+    "sha256": "6021C96E10ACF07CEB4D3B2E0F123315725A051BC5CAF1435B70A4C43847D588",
+    "size_bytes": 1377,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/animate/logs/smoke_val.json": {
+    "sha256": "8AB6AAE8654FE43B06D0D00B9B30FDC8FE8B0BB5F87A4BA0F2DFEC16D356D07B",
+    "size_bytes": 1377,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/animate/Wiki-Talk/dataset_validation.json": {
+    "sha256": "140F5D27B523D8C3C2B50F4BBE11E139F790688C038FA21BBAF3C4552035156C",
+    "size_bytes": 1389,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/animate/Wiki-Talk/per_seed_metrics.csv": {
+    "sha256": "58BE51720180FDFFED1F49835225CD472F9FDF4EEB124F2DF31CEFB7EBCC8563",
+    "size_bytes": 1351,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/animate/Wiki-Talk/run_configuration.json": {
+    "sha256": "88239D03EB5510F9700885AC59CDFEA82C63AA5B90AA8585F4A6CA67C6C76ABF",
+    "size_bytes": 1004,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/animate/Wiki-Talk/summary.json": {
+    "sha256": "DDB73D69C92AF436A42F49F8A70E8798069C540AD618D652EBA6BE9C5BDBC824",
+    "size_bytes": 3796,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/animate/Wiki-Talk/gpu_monitoring/batch_size_profile_tf32_cuda.json": {
+    "sha256": "E8A6EC5DF810BA6A8A5F6BDBE615E8322F9950CA82682BB080EF5A8AE976DEA2",
+    "size_bytes": 1167,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/animate/Wiki-Talk/gpu_monitoring/seed_1_gpu.csv": {
+    "sha256": "C8099A1DA87002C164BA08170F885FBC1E1858F4EDF0D51A7EC61B0494711273",
+    "size_bytes": 196963,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/animate/Wiki-Talk/training_logs/seed_1_done.json": {
+    "sha256": "BF2449C95263D42EA83736F6CFC7F108C03D09537F379A9E118224DE68142422",
+    "size_bytes": 1788,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/animate/Wiki-Talk/training_logs/seed_1_train.csv": {
+    "sha256": "E57D41C16CEA987469722788A95CF686409B8BA173FAA8CEAE65E7B13B2F2393",
+    "size_bytes": 1413,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/cola/consolidated_results.csv": {
+    "sha256": "EC05963F4AB3585CF997F46337EFE76FED3E13F010AF7DCF5293FE73C619CC8F",
+    "size_bytes": 554,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/cola/consolidated_results.json": {
+    "sha256": "AF795E2C6722940808DE619977947A2F8425C5BBBE0F082FC050F5B9524BFF32",
+    "size_bytes": 23999,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/cola/consolidated_results.md": {
+    "sha256": "AF9892C2BB8BB55572CA2AF05B85D7E0E66479DE063E1BE0775DEDEC9BEAB21D",
+    "size_bytes": 2930,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/cola/diagnostic_metrics.csv": {
+    "sha256": "78BA8A4661CD415E62F13524C54CAE37704B8FE9C908924D7116CB1A186D6BBC",
+    "size_bytes": 656,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/cola/environment_report.txt": {
+    "sha256": "E1DF46FEC853C8E1F557159258731FE9A9C5B97696463C950B36B901034ED384",
+    "size_bytes": 2496,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/cola/execution_validation_report.md": {
+    "sha256": "877F5DE7F3EE63BE9A2D1C230236B35B0D6628BDFBFEE05F9A0A0D05F161EB77",
+    "size_bytes": 3103,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/cola/experiment_config.json": {
+    "sha256": "D07C91F817DF0E6D55A0C20232BE5EE5A57FEF73C6CD78B4BEAFF999E19404A2",
+    "size_bytes": 4649,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/cola/gpu_performance_report.md": {
+    "sha256": "CDC7424741815FEF769305953193009084E2C63B7DE2CAF5244C5B8CD0CE1691",
+    "size_bytes": 1742,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/cola/hardware_report.json": {
+    "sha256": "A5861C1F252FB4105B840BCC6EDA656DEAAA07A2E5BE32766B6CF56504DA8E97",
+    "size_bytes": 1477,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/cola/BlogCatalog/dataset_validation.json": {
+    "sha256": "646F98EB2FDBB8D2837C9EC3D81FCCA60DDBF49F0211F390F994C291BB779099",
+    "size_bytes": 1606,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/cola/BlogCatalog/per_seed_metrics.csv": {
+    "sha256": "7DAC1622E6126C1B70EA6E6BA2D1A8E58D487630A07BA21FEB53E034AA3D9201",
+    "size_bytes": 3281,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/cola/BlogCatalog/run_configuration.json": {
+    "sha256": "35D813185AEC344D2B77745BBD7BA8A6B6C1EE50B4A208A39F285808BC317228",
+    "size_bytes": 919,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/cola/BlogCatalog/summary.json": {
+    "sha256": "AA80CC069CDF693D2EE0A8711C33FF7BD9ACFAF103F4190BCE6597E573DDC5C9",
+    "size_bytes": 4078,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/cola/BlogCatalog/gpu_monitoring/batch_size_profile_cuda.json": {
+    "sha256": "1A4C065C5FECAE5347DAF4C334761CB3EBE6ACA2DB4635DBF4B3EF6B71F2AFF2",
+    "size_bytes": 2174,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/cola/BlogCatalog/gpu_monitoring/seed_1_gpu.csv": {
+    "sha256": "791D703415E8E6DE29A98745700F6BEC5C9B0D480B6905F575D5F146280680D5",
+    "size_bytes": 12652,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/cola/BlogCatalog/gpu_monitoring/seed_2_gpu.csv": {
+    "sha256": "9A59E6A50A874FB3252D012BCFB93973ACE4C5FEBD8A5E581DFDBE397BA52278",
+    "size_bytes": 12589,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/cola/BlogCatalog/gpu_monitoring/seed_3_gpu.csv": {
+    "sha256": "026DC210B30A04D97D6368C9B21D077CA7A545A0AB4BF26052E13F2486C1C743",
+    "size_bytes": 12694,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/cola/BlogCatalog/gpu_monitoring/seed_4_gpu.csv": {
+    "sha256": "855B0A1F76AC7B84A713ABB9A7B8FEB67C9F3EC5632AE09822AE9FF753059589",
+    "size_bytes": 12767,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/cola/BlogCatalog/gpu_monitoring/seed_5_gpu.csv": {
+    "sha256": "C45FEA2B0925971C468A4689898039721A628290FEC1E47DDE82113A187B0AA0",
+    "size_bytes": 12772,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/cola/BlogCatalog/training_logs/seed_1_done.json": {
+    "sha256": "D87CCE8C461921D33D772301AF49E77E877178DEB861F229AD3BD1124791DACB",
+    "size_bytes": 1613,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/cola/BlogCatalog/training_logs/seed_1_train.csv": {
+    "sha256": "3C4D796B67C6DDFE0869185FBD89414BE6A968746A8DFBABA2EF630A8DD20C10",
+    "size_bytes": 20650,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/cola/BlogCatalog/training_logs/seed_2_done.json": {
+    "sha256": "0C86A23D9CFD7D8290159F5B386080F630B091FB85CFD9E26FFCCE6F21D93B78",
+    "size_bytes": 1609,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/cola/BlogCatalog/training_logs/seed_2_train.csv": {
+    "sha256": "02BA7D93A99B3D378D6F100C0E5727532FB63B1E3324187A75F0720FEFD00887",
+    "size_bytes": 20650,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/cola/BlogCatalog/training_logs/seed_3_done.json": {
+    "sha256": "119EF54E0AAC8DA9CB074D4467F820C3CD5C9F8862E3087D20416AA3B504046E",
+    "size_bytes": 1611,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/cola/BlogCatalog/training_logs/seed_3_train.csv": {
+    "sha256": "8362542F3574F26218CCD6238D6C4F1C8CC3B78898078CB39A1EEC223623F625",
+    "size_bytes": 20650,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/cola/BlogCatalog/training_logs/seed_4_done.json": {
+    "sha256": "BB6A366CDEC8CCB835102FD5C58C5D77ABEE19738EA0694CA25ECE4D1758E4F6",
+    "size_bytes": 1615,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/cola/BlogCatalog/training_logs/seed_4_train.csv": {
+    "sha256": "583BD102DE495305E5544FD2F3FC356E385A78E65B355870998214BB90433F03",
+    "size_bytes": 20650,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/cola/BlogCatalog/training_logs/seed_5_done.json": {
+    "sha256": "66AFC338F67C3BDA12F323CD26E47C46513EECEA82A27E80FA5BC2CF42EC967B",
+    "size_bytes": 1613,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/cola/BlogCatalog/training_logs/seed_5_train.csv": {
+    "sha256": "2209C07D2A26B156228C2688C71CACCCB559BC968EEA097981C95CB5329413EC",
+    "size_bytes": 20518,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/cola/Email-Enron/dataset_validation.json": {
+    "sha256": "B5C482D4EE315BAAC9E2F688950EA6798923ECE6E75B4567A116FE46351B0843",
+    "size_bytes": 1601,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/cola/Email-Enron/per_seed_metrics.csv": {
+    "sha256": "B679806845C05DA071F5E4354960E901EDDB64D85035B62785E118C4834FCE06",
+    "size_bytes": 8408,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/cola/Email-Enron/run_configuration.json": {
+    "sha256": "3C0639F162158306DB0021F6F57370B1AF8AEB51CB3A7D51437E30E19B796A2D",
+    "size_bytes": 1005,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/cola/Email-Enron/summary.json": {
+    "sha256": "457478B93714BB2F504F579FA2C2E949272177C3B90956486691E537E27327C0",
+    "size_bytes": 4171,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/cola/Email-Enron/gpu_monitoring/batch_size_profile_cpu.json": {
+    "sha256": "ED18494CF583FE6B34D099E1595905B739F9A75DC691B440411FD938DED08800",
+    "size_bytes": 991,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/cola/Email-Enron/gpu_monitoring/batch_size_profile_cuda.json": {
+    "sha256": "D49A0D1AC46A740D6E7DDE5FCE79400EFB898F83C2AA97F2006FAEE08157190B",
+    "size_bytes": 2167,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/cola/Email-Enron/gpu_monitoring/seed_10_gpu.csv": {
+    "sha256": "5F301B37F39DDC74519CD0918C8D5C03672AF0B8AEE44030AD43B06A28AAC9E6",
+    "size_bytes": 6113,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/cola/Email-Enron/gpu_monitoring/seed_11_gpu.csv": {
+    "sha256": "2494B1A794A5C017E8D192FD28AE9E64D6243DC96130DA15AC6691AFBECE0BCA",
+    "size_bytes": 6303,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/cola/Email-Enron/gpu_monitoring/seed_12_gpu.csv": {
+    "sha256": "724CF7498487698E9CDF1085441CC64942741D0A513BB67DB2F67828C03009DE",
+    "size_bytes": 6358,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/cola/Email-Enron/gpu_monitoring/seed_13_gpu.csv": {
+    "sha256": "2665D0F9117753D4BBC3945EC77250AB495D875F9D496D4C2108EFC74F60A1BB",
+    "size_bytes": 6224,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/cola/Email-Enron/gpu_monitoring/seed_14_gpu.csv": {
+    "sha256": "FAA190DC1293BF5EEA7814237562B3F42528233F617166D51F8D91B435767D31",
+    "size_bytes": 6229,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/cola/Email-Enron/gpu_monitoring/seed_15_gpu.csv": {
+    "sha256": "C2B5F4C7E5AE362E62D285967B50200DB039B93313D581F95093E7777C0CB380",
+    "size_bytes": 6292,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/cola/Email-Enron/gpu_monitoring/seed_1_gpu.csv": {
+    "sha256": "8D06A933A7D85454A8163B0071977FE69112D377D5E69E65D24AA844294E7FF4",
+    "size_bytes": 6653,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/cola/Email-Enron/gpu_monitoring/seed_2_gpu.csv": {
+    "sha256": "0DE14E1BB6409D742B23848E310A9C8EB1687CDEAEE0ED73F6B35AF527F68BE0",
+    "size_bytes": 6668,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/cola/Email-Enron/gpu_monitoring/seed_3_gpu.csv": {
+    "sha256": "CD628E2547F4D429146A55BE5C580E9B252DDFC47CF2C845052F79E0DDA64399",
+    "size_bytes": 6408,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/cola/Email-Enron/gpu_monitoring/seed_4_gpu.csv": {
+    "sha256": "82EBC03D9F90494EAAE12EE9E474035F26139766B999B9B943320B0B53800DB9",
+    "size_bytes": 6425,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/cola/Email-Enron/gpu_monitoring/seed_5_gpu.csv": {
+    "sha256": "B4B93A80FBFE48D2C3E325922046D3A5C030B67774644D64E44C30A6E91D4F9C",
+    "size_bytes": 6475,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/cola/Email-Enron/gpu_monitoring/seed_6_gpu.csv": {
+    "sha256": "5911106F8B85A8195A0E4FFA40A6079486C485B13AC6F90CDDD4273C4312E2DE",
+    "size_bytes": 6420,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/cola/Email-Enron/gpu_monitoring/seed_7_gpu.csv": {
+    "sha256": "94DC157E32CD98A88948955194F3AE2511633F0118B3E089BEF6C26828410A93",
+    "size_bytes": 6423,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/cola/Email-Enron/gpu_monitoring/seed_8_gpu.csv": {
+    "sha256": "C9E0D8B086404A57786F56A867831A2F6298097E87D4B452559FC258CF902994",
+    "size_bytes": 6545,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/cola/Email-Enron/gpu_monitoring/seed_9_gpu.csv": {
+    "sha256": "21966CCA49CD9D9C303BDAF8A1E08D160F875339C3F1C7E504D81595795860E6",
+    "size_bytes": 6237,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/cola/Email-Enron/training_logs/seed_10_done.json": {
+    "sha256": "85E30C68D3F8B0E3A66E42501C6D6D10B548B5943CAC312F78FF23AAD1A94A21",
+    "size_bytes": 1616,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/cola/Email-Enron/training_logs/seed_10_train.csv": {
+    "sha256": "6DD0A876DD6142B9FCE52294CDFF8030933C9AEDDE147E58BB3EEE57AFA5CF1B",
+    "size_bytes": 20647,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/cola/Email-Enron/training_logs/seed_11_done.json": {
+    "sha256": "81BBF5205BA34357C4B42E30DE83ADA04591426727B42B26FC7ECEB7B0CFEA25",
+    "size_bytes": 1611,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/cola/Email-Enron/training_logs/seed_11_train.csv": {
+    "sha256": "C7119FAF95456153966D74B434C0B87B3757B841217DAF6B3F31C737E0FBFBE6",
+    "size_bytes": 20250,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/cola/Email-Enron/training_logs/seed_12_done.json": {
+    "sha256": "1483501FFCF19F6DF02353C33F9F0EE1148D9D6DA4277BE724C2AD2705CF3E36",
+    "size_bytes": 1614,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/cola/Email-Enron/training_logs/seed_12_train.csv": {
+    "sha256": "0CC30A38C15E08649CF128358F7038A6E057F99ED4A2C25A4DA657B2F899E692",
+    "size_bytes": 20248,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/cola/Email-Enron/training_logs/seed_13_done.json": {
+    "sha256": "655E35FBFEED5523067D310C0C794C64C0233B0F1A506B4F8550F3B890737CF5",
+    "size_bytes": 1611,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/cola/Email-Enron/training_logs/seed_13_train.csv": {
+    "sha256": "83A875F5C010D1078DF7B6C057A812BD9B6D05E6C0B1CA8CDC9D781C0E6BD264",
+    "size_bytes": 20248,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/cola/Email-Enron/training_logs/seed_14_done.json": {
+    "sha256": "3354162F85DDFF254129BF6EEA5A9C85FBDF74829BB3AB9F2876CCBCDAB74265",
+    "size_bytes": 1612,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/cola/Email-Enron/training_logs/seed_14_train.csv": {
+    "sha256": "CA42209EEF99E3B006069091768E138A4FB2DFE8324886E84873F8AD9FCC4D38",
+    "size_bytes": 20240,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/cola/Email-Enron/training_logs/seed_15_done.json": {
+    "sha256": "FAE9EA2C8E6AAEEC7FEC006D15A0FD252C2F3B20434666A1B544BA37249D0180",
+    "size_bytes": 1613,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/cola/Email-Enron/training_logs/seed_15_train.csv": {
+    "sha256": "0E7A59F2EC7866DBB0CBBB7E2C8FFB677CBA73A91D99CD9398701F7C14F63FBF",
+    "size_bytes": 20245,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/cola/Email-Enron/training_logs/seed_1_done.json": {
+    "sha256": "0A01413B729BD7548FDB9792133B79BF37C08FBD229820F02F012A5DDF2A8B99",
+    "size_bytes": 1611,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/cola/Email-Enron/training_logs/seed_1_train.csv": {
+    "sha256": "3B12AEB51DAE9B1EF98A13A0818A963A7CC323122EAB931290C32CEFC3D4E43D",
+    "size_bytes": 20604,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/cola/Email-Enron/training_logs/seed_2_done.json": {
+    "sha256": "D6BCE8D502E10C2661368598985F6BF467A67E56D1806AAAC957AC02BA1A3C0E",
+    "size_bytes": 1611,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/cola/Email-Enron/training_logs/seed_2_train.csv": {
+    "sha256": "02C6381F4E09D964E7648F986D9A808F9CB3C427F38BEAB0D6E3B5D3789E70B1",
+    "size_bytes": 20647,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/cola/Email-Enron/training_logs/seed_3_done.json": {
+    "sha256": "57C0C1DB053540D705C0227589851575466166D791FF18BDC7C95006F871F6E2",
+    "size_bytes": 1611,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/cola/Email-Enron/training_logs/seed_3_train.csv": {
+    "sha256": "231D2B5B93B76FF83058B58F721B6856FB8D67B2DDEB9934B8B8B894FF0FD9AC",
+    "size_bytes": 20648,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/cola/Email-Enron/training_logs/seed_4_done.json": {
+    "sha256": "466BE4696B4F2121ACF2771CD37767679C59E767BDF5CD381AC119EBEE327BC5",
+    "size_bytes": 1611,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/cola/Email-Enron/training_logs/seed_4_train.csv": {
+    "sha256": "3295B4D7DE6DFE5EFA16310F99E644056ECE8CA5A7CF74A7AD8A754A3AF8B636",
+    "size_bytes": 20650,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/cola/Email-Enron/training_logs/seed_5_done.json": {
+    "sha256": "921A8AF146DDD36DE0E04354E8C0C11DA1CA8B8B053378EECE794AAC037D4B3D",
+    "size_bytes": 1610,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/cola/Email-Enron/training_logs/seed_5_train.csv": {
+    "sha256": "A36C39FB0E5219834A56CAC3F6C13DA1ABDC3CDE72D1CAD6F595143CD2C04639",
+    "size_bytes": 20650,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/cola/Email-Enron/training_logs/seed_6_done.json": {
+    "sha256": "86D230D0668C7848617D6A6F2CE68EBB949844AB27FF8D680B3E431B53F3D33A",
+    "size_bytes": 1608,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/cola/Email-Enron/training_logs/seed_6_train.csv": {
+    "sha256": "F9C1CB7136BF1E1BDAB004C3C9C8B0BC1FB7695A76D09520E58546641AA19CDC",
+    "size_bytes": 20645,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/cola/Email-Enron/training_logs/seed_7_done.json": {
+    "sha256": "2A5D6C356F1A158DC15B5C0E34A2471D30149D61C1C7B03B3A84D2400F99C616",
+    "size_bytes": 1611,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/cola/Email-Enron/training_logs/seed_7_train.csv": {
+    "sha256": "CE4895A7B103F3E36CA651879B2EF4E9AE874404CE1ED5752EDC22B212A69138",
+    "size_bytes": 20650,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/cola/Email-Enron/training_logs/seed_8_done.json": {
+    "sha256": "A321B3D67A5500650A0C8B0E24DAE33B2042D67DA2D97E29D327B2C61EE4CDC9",
+    "size_bytes": 1609,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/cola/Email-Enron/training_logs/seed_8_train.csv": {
+    "sha256": "D2CDC59852083D86AE46A97D75128D8526B848DECE352035C101766085AD6C4B",
+    "size_bytes": 20643,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/cola/Email-Enron/training_logs/seed_9_done.json": {
+    "sha256": "51EE8C1E0C2E74607BE5BF57FD3351DAB51CFEAFB943E8195DD9806FA744C51C",
+    "size_bytes": 1609,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/cola/Email-Enron/training_logs/seed_9_train.csv": {
+    "sha256": "B79B5BD421A1F9BF43B8959862AF1A3EE38D79CF33028A1FD669BDE1FC762135",
+    "size_bytes": 20649,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/cola/Epinions/dataset_validation.json": {
+    "sha256": "3D732E1680A61D0AFA5627EF8F2F6CE2B339DD2A49E1E1A0042CA484D3D790B8",
+    "size_bytes": 1710,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/cola/Epinions/per_seed_metrics.csv": {
+    "sha256": "258B9B7C1B1740301F976F598C545A10B89B18A9F0DDB5C94E904942E3A188C9",
+    "size_bytes": 3265,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/cola/Epinions/run_configuration.json": {
+    "sha256": "3A4654B4180C17A6EFCFC832085162E1A369FB902279E0AFCFDC09101DF6529F",
+    "size_bytes": 916,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/cola/Epinions/summary.json": {
+    "sha256": "945EFB564A921334143587594ACE1108B361345D6A5D442BDE8CC25C45F69DA7",
+    "size_bytes": 4028,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/cola/Epinions/gpu_monitoring/batch_size_profile_cuda.json": {
+    "sha256": "9149555A2C023489A61DD8490365F4BDD8B770A99522F93EB757FD01F8756E51",
+    "size_bytes": 2171,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/cola/Epinions/gpu_monitoring/seed_1_gpu.csv": {
+    "sha256": "7C742AD7D4BB610F45EFC4A99AE64FAA1C3BF5FABA85400655093EA4D02E6A29",
+    "size_bytes": 19255,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/cola/Epinions/gpu_monitoring/seed_2_gpu.csv": {
+    "sha256": "F2A510DB4ABF9BA8ED8E70BB297D0C17886BE8C35EED6EB41B97E2038D0739C2",
+    "size_bytes": 19541,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/cola/Epinions/gpu_monitoring/seed_3_gpu.csv": {
+    "sha256": "B840247D8DD821BF482C03B93753EBC464EE041ED725B34912E656FC5182A60C",
+    "size_bytes": 18943,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/cola/Epinions/gpu_monitoring/seed_4_gpu.csv": {
+    "sha256": "184D0A62415DA6F44B678BED21345B3B7407DD6C91C2F6C7616445E8BCD420D1",
+    "size_bytes": 20098,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/cola/Epinions/gpu_monitoring/seed_5_gpu.csv": {
+    "sha256": "70BF80B3B0D29865DA6ADEBF2134BBEED32709C75C7E7D9A3F8EF0F35F6B0E57",
+    "size_bytes": 18811,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/cola/Epinions/training_logs/seed_1_done.json": {
+    "sha256": "F0CA2361CC3FBBED1092ACA44635F2264652DEA6CEA14FB2E8F0DCABB7F835D0",
+    "size_bytes": 1599,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/cola/Epinions/training_logs/seed_1_train.csv": {
+    "sha256": "D608CF3D9400A6F538030C8D95A2B11B34DE834141970E7BCB604B3F4A4B89A7",
+    "size_bytes": 20376,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/cola/Epinions/training_logs/seed_2_done.json": {
+    "sha256": "9FF501D42B7442A308C249053C12A7FA523D665AF20EFDCB8718A4CFFE3C430C",
+    "size_bytes": 1612,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/cola/Epinions/training_logs/seed_2_train.csv": {
+    "sha256": "ACCD8F7FDB119D71E1B9BB6389D412CDD7C709B182D1FA912C5C2C12F4CAE32D",
+    "size_bytes": 20249,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/cola/Epinions/training_logs/seed_3_done.json": {
+    "sha256": "10BDFF7B5EC635A6FB5917657C3A1D570EE2169D802023456CAA13F758300C0A",
+    "size_bytes": 1613,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/cola/Epinions/training_logs/seed_3_train.csv": {
+    "sha256": "6345AA2F6A23C712FB51A955E312A36DF9BBCB75CFD5B7F6A31DC6881DF1E346",
+    "size_bytes": 20248,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/cola/Epinions/training_logs/seed_4_done.json": {
+    "sha256": "CC475355A1300A1653422F02DB090DED9C68C7D0C152E0A6DE42AAB44635B37E",
+    "size_bytes": 1610,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/cola/Epinions/training_logs/seed_4_train.csv": {
+    "sha256": "CAB143E21D1512AD44820A56AE979EEE7BEE124993F419F6F2F6A544E0D0CE5D",
+    "size_bytes": 20247,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/cola/Epinions/training_logs/seed_5_done.json": {
+    "sha256": "C60BD66AD800006946396E51917F7D7106F925E937CFAD149C03AB487D968E77",
+    "size_bytes": 1611,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/cola/Epinions/training_logs/seed_5_train.csv": {
+    "sha256": "8308E3774C21351AE0347B379329DB0D519A4FBA96F972CCB772BA2F627DC2D0",
+    "size_bytes": 20249,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/cola/logs/selftest_email_enron_validation.json": {
+    "sha256": "DAB8E2F19A97F246D68B96D03FE3A529402171D03DE359E1B96CEA0CD47BF7FD",
+    "size_bytes": 1601,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/cola/Wiki-Talk/dataset_validation.json": {
+    "sha256": "E1E2B78F033D1B082118773E1AFBFB8DFB136133FE57C996B6DDF8DDA792F9F2",
+    "size_bytes": 1613,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/cola/Wiki-Talk/per_seed_metrics.csv": {
+    "sha256": "C3E850398BBB967884FE1225A18DB0438B543A8F1EDF8CA19C1C7D8899DBA82C",
+    "size_bytes": 1230,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/cola/Wiki-Talk/run_configuration.json": {
+    "sha256": "751D8B42455BF0E479C32EAC9BECA1FA9F5ABEF5EF20FAEC8B632399273014F1",
+    "size_bytes": 886,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/cola/Wiki-Talk/summary.json": {
+    "sha256": "88B7F6EF387A6E3E45F663F482EAA05A85672446F865786A853189DCAA5C68CB",
+    "size_bytes": 3703,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/cola/Wiki-Talk/gpu_monitoring/batch_size_profile_cuda.json": {
+    "sha256": "E2EC22CC03DAE57C3EC7AE673031DE5753B46A211370CD90BC60B86429411570",
+    "size_bytes": 1367,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/cola/Wiki-Talk/gpu_monitoring/seed_1_gpu.csv": {
+    "sha256": "C1B555ACF063778FC5D8EA6C1A5DC6D4B1B3CF540A61A2C59C087968720F3950",
+    "size_bytes": 113028,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/cola/Wiki-Talk/training_logs/seed_1_done.json": {
+    "sha256": "9069DBC2EBEE174CE8B0CD048A3275D48384B0606CD5BBD5795B89AA372ADB4F",
+    "size_bytes": 1618,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/cola/Wiki-Talk/training_logs/seed_1_train.csv": {
+    "sha256": "B200A5357FD329B50766AE3EFDA1BA01BE9CDD2B72DCE9A0505274621FDDAC41",
+    "size_bytes": 21049,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/dominant/consolidated_results.csv": {
+    "sha256": "39A4F251DE9F5B04CC26EDA9DD3055C6E227A9ED0CD9C96D7FC3848967C1AE18",
+    "size_bytes": 503,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/dominant/consolidated_results.md": {
+    "sha256": "524BEDF2584D0F09941DC9738995CFB037B88DEDB218DED8B0AB355904639D5D",
+    "size_bytes": 1755,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/dominant/DOMINANT_Experimental_Report.md": {
+    "sha256": "19A4E7BB3140F795C484C444641A2A5634803CE9EDD11387C69CD5CE1E431F72",
+    "size_bytes": 16052,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/dominant/BlogCatalog/anomaly_scores.csv": {
+    "sha256": "4E80DE5F4EAF9B48B2D16DB45A0F69DA8CA210AD6C5418AE1749E3A29FBABDB8",
+    "size_bytes": 1676825,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/dominant/BlogCatalog/config.json": {
+    "sha256": "E946DD0953191F7B4038F7159D2DB07B62B27C2CBD7EA389155E152A5BA4FF9B",
+    "size_bytes": 2477,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/dominant/BlogCatalog/curves_seed1.npz": {
+    "sha256": "80AC4AC650F0240A3A8B8C7A2DADAACE10A33C8E021C5E72DD9528CDFCBD894B",
+    "size_bytes": 40278,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/dominant/BlogCatalog/metrics.csv": {
+    "sha256": "4C4F47E5AF296FCDD293B3F21816AF8CE6F3542B29FF114DCA8D19E24138FF18",
+    "size_bytes": 2188,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/dominant/BlogCatalog/seed_results.csv": {
+    "sha256": "6003111548BB6E28425430BEA5B6C63E0C39DCE5A7D6680A556E1C92F03D613E",
+    "size_bytes": 1358,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/dominant/BlogCatalog/seed_results.json": {
+    "sha256": "D92C290E51424D37D7BAE463B50299E229B0AD95BCD5D4B34AFDEE2C2B3F7A5D",
+    "size_bytes": 3724,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/dominant/BlogCatalog/training_log.txt": {
+    "sha256": "966E5DEA0B4BAAF09EF6A2A7D78ACACB41B23246C224AEFDE6C9C69F81C4A61C",
+    "size_bytes": 7949,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/dominant/Email-Enron/anomaly_scores.csv": {
+    "sha256": "8C031E433D0442472E30C7294F7A6679FB61F7AB54BEB8288FC93A8A29BC106F",
+    "size_bytes": 686413,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/dominant/Email-Enron/config.json": {
+    "sha256": "9259EEECBFDE4734BCE7FD735960505A12630410E00863E4DEEC4731F953501C",
+    "size_bytes": 2551,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/dominant/Email-Enron/curves_seed1.npz": {
+    "sha256": "A2587595D49B924ED54FD45FCD2C8337A53AC21F49A0F1AF19FB7FD1033690C0",
+    "size_bytes": 38116,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/dominant/Email-Enron/metrics.csv": {
+    "sha256": "4F897441C54F12CBBDC306C6365380BF01473CFFAC48ED61D6D2C826606030A8",
+    "size_bytes": 2182,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/dominant/Email-Enron/seed_results.csv": {
+    "sha256": "63141A2967469A92AC5F05FF77ADEFC13376851EC88F7CD889B871A3E4E9F857",
+    "size_bytes": 3462,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/dominant/Email-Enron/seed_results.json": {
+    "sha256": "8D83021F7058D09D0F32FC139ED1B57A8C498B47E4FDDA68CD590013C0CDF675",
+    "size_bytes": 11138,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/dominant/Email-Enron/training_log.txt": {
+    "sha256": "D08A7D7F68D7E8F1BE56E1A3BA57C18D4666782E28E01E3049C575F4F6A3D41B",
+    "size_bytes": 16746,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/dominant/Epinions/config.json": {
+    "sha256": "2F8BD9AF426FAF6DFB9BD14419F4E5BF93B4EB95EB3765536DB3D35755CF4AFB",
+    "size_bytes": 2620,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/dominant/Epinions/curves_seed1.npz": {
+    "sha256": "6E7D32F8AC3EEC4B536DA4B4445711EC63935DEC709AF7C63901C5914EDEB4A8",
+    "size_bytes": 41748,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/dominant/Epinions/metrics.csv": {
+    "sha256": "691BA3137E7B1094CB12CDAC28A26B978A8EFFEC7CACC5EB84FF2177F9BE0623",
+    "size_bytes": 2126,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/dominant/Epinions/seed_results.csv": {
+    "sha256": "2CE9004A7ED399F9DEC8BA23F45ED1441329454678D2C2AD71AF41E0499E6B40",
+    "size_bytes": 1330,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/dominant/Epinions/seed_results.json": {
+    "sha256": "4CD10B859229A2FAFBD75270492EF6CB9DF454F4DEE0F081771475590D6B63DE",
+    "size_bytes": 3696,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/dominant/Epinions/training_log.txt": {
+    "sha256": "3D5DCB0402144925C4A4ED7328CC55934BFFC7AFC734E6B3A4ABCBBFDD7C15ED",
+    "size_bytes": 6588,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/dominant/Wiki-Talk/config.json": {
+    "sha256": "E88C0BC82A6D36CD252F612AA1188E30B1127E577F84DB709149BE590312F4F0",
+    "size_bytes": 2430,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/dominant/Wiki-Talk/curves_seed1.npz": {
+    "sha256": "7E11EFDC9340D28F4B4CD02EC99AD1F499B4552ED5D2B1355B0A1BF5467F3E1E",
+    "size_bytes": 49317,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/dominant/Wiki-Talk/metrics.csv": {
+    "sha256": "4C9C2C5640D4ED41D67DF98D7FFBC9121CD3E14A878C1A96B4874BDF22F3A742",
+    "size_bytes": 1961,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/dominant/Wiki-Talk/seed_results.csv": {
+    "sha256": "9E36BCB241E2624C2F21F20614D589679A966CEA16B3BF93CB1A1AACE08E8D11",
+    "size_bytes": 506,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/dominant/Wiki-Talk/seed_results.json": {
+    "sha256": "A674908229E6BDC7C523C27DE985706A7FC598615C82DDA9A824C85DF3FDF125",
+    "size_bytes": 748,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/dominant/Wiki-Talk/training_log.txt": {
+    "sha256": "EC918B7D6B93268D6DAAF3DD72F2850A816F1EC260A1B1E571DCCA833CC7E0C1",
+    "size_bytes": 4922,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/gadam/dec26_outputs/GADAM_track1_BlogCatalog_curves_seed1.npz": {
+    "sha256": "AE166845560649537F6E3F6CBA40ACBEC8BD9AD7689061C508785FB4147020E5",
+    "size_bytes": 42550,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/gadam/dec26_outputs/GADAM_track1_BlogCatalog_results.json": {
+    "sha256": "7A00FEC6551C447E7DFB4AF924F44A388D3D5FBF018B502BEEF0FF1D2CE153E6",
+    "size_bytes": 7000,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/gadam/dec26_outputs/GADAM_track1_Email-Enron_curves_seed1.npz": {
+    "sha256": "77E895AF058CF7262EC71B73615E3B72786B65BB0E5B4F5AD55C85E608217A73",
+    "size_bytes": 40207,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/gadam/dec26_outputs/GADAM_track1_Email-Enron_results.json": {
+    "sha256": "8865793BDD9AAEF41CD76101B1DD36316DB61A5BF9174F515E57FD672B2B5BFD",
+    "size_bytes": 20953,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/gadam/dec26_outputs/GADAM_track1_Epinions_curves_seed1.npz": {
+    "sha256": "E5AAE5AF796EA7327D397FA50C8C8D29AEBE0A4601ED90EFD48994C22CE93B04",
+    "size_bytes": 45462,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/gadam/dec26_outputs/GADAM_track1_Epinions_results.json": {
+    "sha256": "5F734536CBDFD0FF47591FADD576C2A989F197E245552B841463C77CA4E3D9C9",
+    "size_bytes": 6988,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/gadam/dec26_outputs/GADAM_track2_BlogCatalog_5K_curves_seed1.npz": {
+    "sha256": "BC7A61D40850B045B13D0094773AD78EFC7264002EF2A8E3D3AE72FD60B71E90",
+    "size_bytes": 18426,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/gadam/dec26_outputs/GADAM_track2_BlogCatalog_5K_results.json": {
+    "sha256": "4660FB99CB4C36F58504557059CA6307D6DD0F1F69AB16856365A4AD62E188CC",
+    "size_bytes": 20224,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/gadam/dec26_outputs/GADAM_track2_books_curves_seed1.npz": {
+    "sha256": "B9498814D058CD2236F824986EAFD76452AF20264E4BB878B6AB2B397E941D4C",
+    "size_bytes": 2083,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/gadam/dec26_outputs/GADAM_track2_books_results.json": {
+    "sha256": "3C110AD97C2671AD561CE516C6C0F94AFC38D726DF2ABE2C8BED0E17EC51C983",
+    "size_bytes": 19801,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/gadam/dec26_outputs/GADAM_track2_disney_curves_seed1.npz": {
+    "sha256": "C11CD43FC618ACC6BCBD44CE2CE4DF4B4E923EF703441060237505B567C38E67",
+    "size_bytes": 1519,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/gadam/dec26_outputs/GADAM_track2_disney_results.json": {
+    "sha256": "4C7D6325B133755B79430A51696D4A6E18408D3ECA8A2169F9856A5AD7427D5A",
+    "size_bytes": 20151,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/gadam/dec26_outputs/GADAM_track2_reddit_curves_seed1.npz": {
+    "sha256": "EE52B231E3DA173B0DB76031AA62EF58AE74159D95BB66342B775E08BDF4B265",
+    "size_bytes": 23816,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/gadam/dec26_outputs/GADAM_track2_reddit_results.json": {
+    "sha256": "3EED39FA13F75FC1C9AFED6FD137C29DF12B643268A96774F28E3A5404F4E81A",
+    "size_bytes": 20449,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/gadam/wikitalk/GADAM_Wiki-Talk_results.json": {
+    "sha256": "E362615F91541660BABC48E0B3A63753BB0C06BDCC5901A0B710E7123B815D25",
+    "size_bytes": 4324,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/gadam/wikitalk/wikitalk_execution_logs/GADAM_wikitalk.log": {
+    "sha256": "640EEC1AD808089A008B36424C4B29486561B7107D0BD0AAA76554BB63B00A0B",
+    "size_bytes": 5510,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/gradate/dec26_outputs/GRADATE_track1_BlogCatalog_curves_seed1.npz": {
+    "sha256": "FDB6052A864E0E0362BD21054EDC65BD077B4295B2CD608A99BA1EA243236DE2",
+    "size_bytes": 41125,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/gradate/dec26_outputs/GRADATE_track1_BlogCatalog_results.json": {
+    "sha256": "811463CCBB79AEC6AE3A0ACFF41735235B9E6922D67BFD8E0D11A28D126E8E61",
+    "size_bytes": 1475,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/gradate/dec26_outputs/GRADATE_track1_Email-Enron_curves_seed1.npz": {
+    "sha256": "6DA237B1739F16EAA841AC8142D60D14FCD65E3563B67B997B1F774754ADD0CA",
+    "size_bytes": 29828,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/gradate/dec26_outputs/GRADATE_track1_Email-Enron_results.json": {
+    "sha256": "7818174D831A4EC82B7DEDD83F472051B877C87ACE540D56951CEFA8C14C4BB0",
+    "size_bytes": 1469,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/gradate/dec26_outputs/GRADATE_track1_Epinions_curves_seed1.npz": {
+    "sha256": "4FE998E702D2551F133DD6A40D95FAFD0DA7A86A8CD5F8819BB09A2192FC0217",
+    "size_bytes": 42728,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/gradate/dec26_outputs/GRADATE_track1_Epinions_results.json": {
+    "sha256": "404B2E08D2FDF785BA71F08B8A9DC78E9EAF15A7395A1049CAB83A38A38C37FD",
+    "size_bytes": 1467,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/gradate/dec26_outputs/GRADATE_track2_BlogCatalog_5K_curves_seed1.npz": {
+    "sha256": "397D7DD51894F03AF4A33BDADEEB1F44FCB7CF308558B7D362D7304AAF27C2B8",
+    "size_bytes": 18453,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/gradate/dec26_outputs/GRADATE_track2_BlogCatalog_5K_results.json": {
+    "sha256": "9B8A2B546276E2FA065E2673BADC4F3821C85889BE875ECF35B807AD738C7B4B",
+    "size_bytes": 2867,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/gradate/dec26_outputs/GRADATE_track2_books_curves_seed1.npz": {
+    "sha256": "94B5B893E013B0FD633BE97B1600ADDC58ED2CDCCFDE9F2826D217A6105852A1",
+    "size_bytes": 9731,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/gradate/dec26_outputs/GRADATE_track2_books_results.json": {
+    "sha256": "C00243A1F4A0A089FB94ACB7515936B6E099A85C07345C51040D92CD179FF92F",
+    "size_bytes": 6986,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/gradate/dec26_outputs/GRADATE_track2_disney_curves_seed1.npz": {
+    "sha256": "DB9F7505E767B54E6DF0773C6965DE769E3A2C88C282E803B410735631C17B5E",
+    "size_bytes": 1561,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/gradate/dec26_outputs/GRADATE_track2_disney_results.json": {
+    "sha256": "1EEA1E2EE05071387DF79CF537A87E06ACCEFAE354D85C5F6F9AF3363C49705D",
+    "size_bytes": 20569,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/gradate/dec26_outputs/GRADATE_track2_reddit_curves_seed1.npz": {
+    "sha256": "58FEF6B6DA57E95CDD6F1BB092FA8B2F8E021ACC12C1363520C6DA373EBFE7C3",
+    "size_bytes": 20667,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/gradate/dec26_outputs/GRADATE_track2_reddit_results.json": {
+    "sha256": "6A87942002B207B52B9A63851F304C9497141F825EB13D66C161E7E3EB5C9976",
+    "size_bytes": 1444,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/gradate/wikitalk/GRADATE_Wiki-Talk_results.json": {
+    "sha256": "32AE3962D80E1BE9A4CAD25C6F6D65EFA6FC17583A4C6785138177A958E6084D",
+    "size_bytes": 1503,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/gradate/wikitalk/wikitalk_execution_logs/GRADATE_wikitalk.log": {
+    "sha256": "A52651D61533AEF2EA3F5538592CEF1E4979819D51AC19F11C5DA5AE97375B71",
+    "size_bytes": 928,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/nlgad/dec26_outputs/NLGAD_track1_BlogCatalog_curves_seed1.npz": {
+    "sha256": "1770D8B2E7C67849ED9186EB46424C517990A7EFA57E213F9FF354671EAE1358",
+    "size_bytes": 40109,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/nlgad/dec26_outputs/NLGAD_track1_BlogCatalog_results.json": {
+    "sha256": "D791FE7FC0F7C67B3EBC277148C6D47655B7AA56DE6DF1775F07023280E57C79",
+    "size_bytes": 1514,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/nlgad/dec26_outputs/NLGAD_track1_Email-Enron_curves_seed1.npz": {
+    "sha256": "82388008BC1B594D7199E294C1E56111CE8778385FBD1F95D4B234AD76434256",
+    "size_bytes": 30939,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/nlgad/dec26_outputs/NLGAD_track1_Email-Enron_results.json": {
+    "sha256": "A71F53F2A340B2AC7C3FAED3C66970CEADF8BC8C9C64B938FDC3AB237BDC6153",
+    "size_bytes": 1519,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/nlgad/dec26_outputs/NLGAD_track1_Epinions_curves_seed1.npz": {
+    "sha256": "359CBCBE6D69549BF58008A54F40D1D2CCC83CACF6706B2E33225EA9BC96BCE4",
+    "size_bytes": 42349,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/nlgad/dec26_outputs/NLGAD_track1_Epinions_results.json": {
+    "sha256": "FA731539EB02D2654B7C457939F710D91A0D14CF55BC14171C57564FAD5E993E",
+    "size_bytes": 1516,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/nlgad/dec26_outputs/NLGAD_track2_BlogCatalog_5K_curves_seed1.npz": {
+    "sha256": "18A30E64DFD1DA71243F6BE33868B7C9CF7328E0005BC324E1710C9B0B53DB24",
+    "size_bytes": 18460,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/nlgad/dec26_outputs/NLGAD_track2_BlogCatalog_5K_results.json": {
+    "sha256": "C5C1EC025F76A0B9F3DA0F20309B7D733590D0864D7D910B30729FA71BA84FAA",
+    "size_bytes": 2959,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/nlgad/dec26_outputs/NLGAD_track2_books_curves_seed1.npz": {
+    "sha256": "90E74E664046F03BB45171DD468B521804750D139FF3693F4125E40A70150CA1",
+    "size_bytes": 10069,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/nlgad/dec26_outputs/NLGAD_track2_books_results.json": {
+    "sha256": "B296E7DB7CF0DC18D196B0CA5B37296C83BAC4409FC649E0C80B9447AC8489D9",
+    "size_bytes": 7272,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/nlgad/dec26_outputs/NLGAD_track2_disney_curves_seed1.npz": {
+    "sha256": "C008717DE98C08C137D022B4124F6675B98C220B4AA0CD41223AA18F97E22995",
+    "size_bytes": 1478,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/nlgad/dec26_outputs/NLGAD_track2_disney_results.json": {
+    "sha256": "6918FEFB43DA9EEECF474BF33D0E1A79562882C4459F39A1E554B96ED8421AD0",
+    "size_bytes": 21063,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/nlgad/dec26_outputs/NLGAD_track2_reddit_curves_seed1.npz": {
+    "sha256": "3780C932A0C75F6569B3C35D4306B007CD7E38769A3600C91EDD0B852F1F30F4",
+    "size_bytes": 20542,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/nlgad/dec26_outputs/NLGAD_track2_reddit_results.json": {
+    "sha256": "6ADCCA4D97F32A2E524315C83118816BE3AF7FCE7F6FB69FA3C83DB2C3EDCD28",
+    "size_bytes": 1491,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/nlgad/wikitalk/NLGAD_Wiki-Talk_results.json": {
+    "sha256": "63A19F8AF8DC77108D9C768BADC5036D357DC74FAEF0086912BB6E3935D1C18B",
+    "size_bytes": 1540,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/nlgad/wikitalk/wikitalk_execution_logs/NLGAD_wikitalk.log": {
+    "sha256": "9E205295F61475D372EC4CFC132CB28FBFB8D2F8A2572ADC8E5A8F13C8CF7DC4",
+    "size_bytes": 1292,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/vgod/dec26_outputs/VGOD_track1_BlogCatalog_curves_seed1.npz": {
+    "sha256": "DBCFDB4D049067470C611C363CB11D2CD0D6E281200E451EB0923DFACC4DA2D1",
+    "size_bytes": 41519,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/vgod/dec26_outputs/VGOD_track1_BlogCatalog_results.json": {
+    "sha256": "3E2159E59422096A732DF7FD459818453E1B211BDEFF0A3675B128ED7EA871FA",
+    "size_bytes": 1190,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/vgod/dec26_outputs/VGOD_track1_Email-Enron_curves_seed1.npz": {
+    "sha256": "2020B23C931E1AB4A7053963D7F93E2845AE603CA8D82B867D294CB3DC5285C0",
+    "size_bytes": 39995,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/vgod/dec26_outputs/VGOD_track1_Email-Enron_results.json": {
+    "sha256": "97635B9681E5D655B31CCFCDDDD2044FFDDCD47310CBDD0BF631B345C3D25B38",
+    "size_bytes": 5906,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/vgod/dec26_outputs/VGOD_track1_Epinions_curves_seed1.npz": {
+    "sha256": "6C151D9F0B2719A99BF7316BB6F9BA06562007D1A8644A7519CB440ACFF3B2A6",
+    "size_bytes": 44002,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/vgod/dec26_outputs/VGOD_track1_Epinions_results.json": {
+    "sha256": "3F380AEB67ED024A162F110A906621D42D3C4A8E4C22B2FA4B53370F7EEFF327",
+    "size_bytes": 3528,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/vgod/dec26_outputs/VGOD_track2_BlogCatalog_5K_curves_seed1.npz": {
+    "sha256": "44672D4B2F3C566B8B70AA9FEF968FADF357BDAF1E1E1F9A6545FB50A4A17D7A",
+    "size_bytes": 18436,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/vgod/dec26_outputs/VGOD_track2_BlogCatalog_5K_results.json": {
+    "sha256": "302714F623FFC822636C75C06DE38BBEDA2ECC980B85878EEE5A9E962F3FF34A",
+    "size_bytes": 17220,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/vgod/dec26_outputs/VGOD_track2_books_curves_seed1.npz": {
+    "sha256": "31C58B0F2EAC4F1585BEA13B0B2E86010A18EC94BF4174168D1F5E5D04B2A62F",
+    "size_bytes": 3742,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/vgod/dec26_outputs/VGOD_track2_books_results.json": {
+    "sha256": "5460F76E614189550520C1C2A3EA645770B7F716DD747BBB24D9B5237551A778",
+    "size_bytes": 16199,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/vgod/dec26_outputs/VGOD_track2_disney_curves_seed1.npz": {
+    "sha256": "10CA9DFE8CE5F0287537FB018095D0C4F6FBFB1E20C49A162E3AE73E84463FFE",
+    "size_bytes": 1499,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/vgod/dec26_outputs/VGOD_track2_disney_results.json": {
+    "sha256": "43922CB02E7E208E885BBCFAE6CE3BBF6A8BF445BCA07C3237BA2584D8550B0E",
+    "size_bytes": 15834,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/vgod/dec26_outputs/VGOD_track2_reddit_curves_seed1.npz": {
+    "sha256": "532E301C632FD0080E14033633D84FB6837E1599DA04D393264708584B7F0E98",
+    "size_bytes": 24086,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/vgod/dec26_outputs/VGOD_track2_reddit_results.json": {
+    "sha256": "39768649C036B9379EE42562F71F5853508736C2678EE7B8C742DD72214BEFC5",
+    "size_bytes": 17338,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/vgod/wikitalk/VGOD_Wiki-Talk_probe.json": {
+    "sha256": "322C3BDEE132EB8661E9BE8D2C2C49997ADAA7747AB9DFFEC419F4B76D63EAA3",
+    "size_bytes": 513,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/vgod/wikitalk/wikitalk_execution_logs/VGOD_wikitalk_probe.log": {
+    "sha256": "EA3E014CA016EF5F4EF725A276E222918F1E8AB3894B89AD33F46CB4D5DB036A",
+    "size_bytes": 784,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/vgod/wikitalk_exact/post_run_verification.json": {
+    "sha256": "CC5950890A6574CE726016AFD1714491CF71B79B7AE7EA1D7EF9C0B9BB05BCBD",
+    "size_bytes": 768,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/vgod/wikitalk_exact/pre_run_checksums.txt": {
+    "sha256": "B88900F95B20E82A959926F9393EEDD4050D689900C0BC8CB1D0E43E0E7BA628",
+    "size_bytes": 991,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/vgod/wikitalk_exact/update_consolidated_with_vgod.py": {
+    "sha256": "0DD52C3AF7A8BA334B9E295C32B53C2EC83056D0AC4A4CDA427E0E9A440D8909",
+    "size_bytes": 26460,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/vgod/wikitalk_exact/VGOD_Wiki-Talk_curves_seed1.npz": {
+    "sha256": "3D574A7E6663CF9EDB701ED497DE5FA033D6537A422A5138539B415DAE287D53",
+    "size_bytes": 59737,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/vgod/wikitalk_exact/VGOD_WikiTalk_Configuration.json": {
+    "sha256": "AD4A931B3EC4804630A8AE3C5DA33732B8D84720D27F75A1D67065C9AD108553",
+    "size_bytes": 975,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/vgod/wikitalk_exact/VGOD_WikiTalk_Execution_Log.txt": {
+    "sha256": "DD8A032001A3EFB88CC1512542BB38486FACAC296813B6BF5A747AAA0F1BAAAD",
+    "size_bytes": 4690,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/vgod/wikitalk_exact/VGOD_WikiTalk_Results.csv": {
+    "sha256": "62936FABA34337949277FF57A039D8EADAD538B5C82E2E094C3C9CF6C727FAD8",
+    "size_bytes": 290,
+    "category": "Per-Model Metrics"
+  },
+  "results/per_model/vgod/wikitalk_exact/VGOD_WikiTalk_Results.json": {
+    "sha256": "1E3FE95D4C9D402FACA20A77B5BF47A3B006ECF6E2EA724C90A0973676BF6DDA",
+    "size_bytes": 1428,
+    "category": "Per-Model Metrics"
+  },
+  "scripts/data/build_track1_datasets.py": {
+    "sha256": "830B90E513E51B0B62DD880EDFE90328AF695975B879B0BDCD004F6E59125A5D",
+    "size_bytes": 13727,
+    "category": "Script"
+  },
+  "scripts/data/download_datasets.py": {
+    "sha256": "6D1F17DDCFA616AA40D8C55F55D20F13E96EB7D583CFE1242BC07BF5F80EB1E5",
+    "size_bytes": 3911,
+    "category": "Script"
+  },
+  "scripts/data/export_track2_bins.py": {
+    "sha256": "0651C1DACC11E61F7008AB289FAC4EA93657ECDA91CD998A1B7B9864C88B5F0D",
+    "size_bytes": 2439,
+    "category": "Script"
+  },
+  "scripts/data/extract_datasets.py": {
+    "sha256": "E44026C04028887F62F5CB0C70273081379B44688E21468AC21D71B8BCCA5932",
+    "size_bytes": 2262,
+    "category": "Script"
+  },
+  "scripts/data/inspect_datasets.py": {
+    "sha256": "69679EA4B3877CAA7728805E4097AE18DEA8C77D4A5A186AEA962A63EC1D339A",
+    "size_bytes": 13262,
+    "category": "Script"
+  },
+  "scripts/data/prepare_track1.py": {
+    "sha256": "39A9293ECF24644825013B2A516FEA8F9578ED398676708AE5C59F32F6D42E61",
+    "size_bytes": 2163,
+    "category": "Script"
+  },
+  "scripts/data/prepare_track2.py": {
+    "sha256": "E4B73C2AA0C0CBD88CEDCB4C9D77294BA8C9A2FCE9740FB95462FD99D9FFFBB9",
+    "size_bytes": 1713,
+    "category": "Script"
+  },
+  "scripts/data/verify_datasets.py": {
+    "sha256": "CFF75EF68F36207B1A386618CE10F90EDAC681F4D2D93AB18AE88C98D829C6BE",
+    "size_bytes": 1809,
+    "category": "Script"
+  },
+  "scripts/evaluation/evaluate_metrics.py": {
+    "sha256": "DA73DAD2C5C4F9E9D7267CC127B2BDFC05006671FCD1146FC8542C9668E098A1",
+    "size_bytes": 6156,
+    "category": "Script"
+  },
+  "scripts/evaluation/evaluate_saved_scores.py": {
+    "sha256": "BA21EFC4A4500884C56133114B95B465E3523535529992F8174B970582FAA813",
+    "size_bytes": 3908,
+    "category": "Script"
+  },
+  "scripts/reporting/consolidate_results.py": {
+    "sha256": "F9A72C58E03011AB8B4E2DA198B5C57EF78FCA03ABE397C69342F33CEED51FFF",
+    "size_bytes": 38447,
+    "category": "Script"
+  },
+  "scripts/reporting/generate_figures.py": {
+    "sha256": "144CC2C27C00A9BED1B92D23428BA590DF56AF00BD29E63004E536BF43AAD05C",
+    "size_bytes": 30635,
+    "category": "Script"
+  },
+  "scripts/reporting/xlsx_writer.py": {
+    "sha256": "2843F97B2FB5ADBB389BB3682892FB14D10CFDC7448A4A57FC682C2AA3F60DF8",
+    "size_bytes": 9354,
+    "category": "Script"
+  },
+  "scripts/reporting/__pycache__/xlsx_writer.cpython-314.pyc": {
+    "sha256": "90D5E053A97B17FBC275927310DFEBE8AB3DCBC02D12ACD071843A1DE028F92C",
+    "size_bytes": 12571,
+    "category": "Script"
+  },
+  "scripts/setup/fetch_baselines.py": {
+    "sha256": "47F15A9BC96772CC40C7EC493F33313B3ABBC2D89B7A4A6999B12C9560BEE5D3",
+    "size_bytes": 3397,
+    "category": "Script"
+  },
+  "scripts/setup/record_environments.py": {
+    "sha256": "FB4FA515C67C221CD013A9960364AEFDD52C45C52E949AD22543F299B91433F6",
+    "size_bytes": 4510,
+    "category": "Script"
+  },
+  "scripts/training/run_benchmark.py": {
+    "sha256": "65B3FBC3603FD40680EC7A23615BE20947F7C5A222BD74E1FE339CB51C0839E6",
+    "size_bytes": 4297,
+    "category": "Script"
+  },
+  "scripts/verification/verify_repository.py": {
+    "sha256": "5708099B3F11713182BE9159A3770262986BCCBEDF796B750E751DACBA04448D",
+    "size_bytes": 3246,
+    "category": "Script"
+  },
+  "src/README.md": {
+    "sha256": "7EDFFB70A31A28F35F0890A1B4C9AF385DD7C580A946A27AD506DBA470B368D0",
+    "size_bytes": 238,
+    "category": "Repository Core"
+  },
+  "src/mogtae/README.md": {
+    "sha256": "94BE246AFBA6521E16D78933D6BDB4A83297FFF95894BF3004AAFD023B7027E6",
+    "size_bytes": 1230,
+    "category": "Repository Core"
+  }
+}

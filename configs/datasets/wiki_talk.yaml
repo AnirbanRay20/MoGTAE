@@ -1,0 +1,24 @@
+track: track1
+display_name: Wiki-Talk
+provider: Stanford SNAP
+source_url: https://snap.stanford.edu/data/wiki-Talk.html
+download_url: https://snap.stanford.edu/data/wiki-Talk.txt.gz
+archive: datasets/raw/wiki-Talk.txt.gz
+archive_bytes: 16947922
+archive_sha256: 0F3FD7BB8435AD0D46BD3CD06D2FB947C72D298A9310C8CE82B4D29EF973FB9F
+processed_npz: datasets/processed/track1_adapted/Wiki-Talk_injected.npz
+processed_sha256: E924549064F0A505F0F87E64F8DC144A3D3D2471C88076BF3D402624637FDC0D
+nodes: 2394385
+raw_edge_lines: 5021410
+clean_undirected_edges: 4659565
+injected_undirected_edges: 5078619
+self_loops_removed: 0
+features: 14
+anomalies: 119730
+structural_anomalies: 59865
+contextual_anomalies: 59865
+directed: true
+signed: false
+components: 2555
+lcc_fraction: 0.997731
+label_type: Synthetic injected (seed=42)

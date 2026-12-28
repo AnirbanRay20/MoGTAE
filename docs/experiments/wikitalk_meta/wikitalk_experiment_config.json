@@ -1,0 +1,87 @@
+{
+  "dataset": "Wiki-Talk",
+  "source_npz": "d:\\JIS Group Note\\7th SEM\\Major Project 1\\my working\\Experimental_Results\\processed_datasets\\track1_adapted\\Wiki-Talk_injected.npz",
+  "num_nodes": 2394385,
+  "num_unique_undirected_edges_injected": 5078619,
+  "num_directed_bidirectional_edges": 10157238,
+  "num_features": 14,
+  "injection_seed": 42,
+  "total_anomalies": 119730,
+  "anomaly_rate": 0.050004,
+  "protocol": "Track 1 (exact match to BlogCatalog 88K, Email-Enron, Epinions)",
+  "models": {
+    "GADAM": {
+      "status": "Completed",
+      "num_seeds": 3,
+      "hyperparameters": {
+        "out_dim": 64,
+        "local_lr": 0.001,
+        "global_lr": 0.0005,
+        "local_epochs": 100,
+        "global_epochs": 50,
+        "weight_decay": 0.0,
+        "ano_topk": 0.05,
+        "nor_topk": 0.3
+      },
+      "runtime_mean_sec": 718.77,
+      "peak_rss_max_mb": 2626.0
+    },
+    "GRADATE": {
+      "status": "Completed",
+      "num_seeds": 1,
+      "hyperparameters": {
+        "embedding_dim": 64,
+        "lr": 0.001,
+        "weight_decay": 0.0,
+        "num_epoch": 3,
+        "batch_size": 2048,
+        "subgraph_size": 4,
+        "readout": "avg",
+        "auc_test_rounds": 1,
+        "negsamp_ratio_patch": 6,
+        "negsamp_ratio_context": 1,
+        "alpha": 0.1,
+        "beta": 0.1,
+        "edge_aug_ratio": 0.2,
+        "pure_csr_no_dicts": true
+      },
+      "runtime_mean_sec": 1424.36,
+      "peak_rss_max_mb": 710.08
+    },
+    "NLGAD": {
+      "status": "Completed",
+      "num_seeds": 1,
+      "hyperparameters": {
+        "embedding_dim": 64,
+        "lr": 0.001,
+        "weight_decay": 0.0,
+        "num_epoch": 4,
+        "select_epoch": 2,
+        "batch_size": 2048,
+        "subgraph_size": 4,
+        "readout": "avg",
+        "auc_test_rounds": 1,
+        "negsamp_ratio_patch": 6,
+        "negsamp_ratio_context": 1,
+        "alpha": 0.6,
+        "pure_csr_no_dicts": true
+      },
+      "runtime_mean_sec": 728.83,
+      "peak_rss_max_mb": 758.6
+    },
+    "VGOD": {
+      "model": "VGOD",
+      "dataset": "Wiki-Talk",
+      "emb_dim": 128,
+      "status": "OOM / Memory-Infeasible (Original emb_dim=128)",
+      "start_avail_ram_mb": 5912.2,
+      "loaded_rss_mb": 654.3,
+      "loaded_avail_ram_mb": 5497.6,
+      "estimated_single_msg_tensor_mb": 6128.7,
+      "reason": "Pre-flight memory safety abort: available RAM (5497.6 MB) is less than 1.15x a single VGOD CovConv forward message tensor (6128.7 MB; full forward+backward requires >13483 MB). vgod-github/train_sep.py has no mini-batch mode."
+    },
+    "GTAE-Pattern-V2": {
+      "status": "N/A (codebase and checkpoints not present in workspace)"
+    }
+  }
+}

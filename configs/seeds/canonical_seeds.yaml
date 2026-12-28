@@ -1,0 +1,365 @@
+track1_anomaly_injection_seed: 42
+training_seeds:
+  target_per_dataset:
+  - 1
+  - 2
+  - 3
+  - 4
+  - 5
+  - 6
+  - 7
+  - 8
+  - 9
+  - 10
+  - 11
+  - 12
+  - 13
+  - 14
+  - 15
+  track1_completed:
+    gadam:
+      blogcatalog-88k:
+      - 1
+      - 2
+      - 3
+      - 4
+      - 5
+      email-enron:
+      - 1
+      - 2
+      - 3
+      - 4
+      - 5
+      - 6
+      - 7
+      - 8
+      - 9
+      - 10
+      - 11
+      - 12
+      - 13
+      - 14
+      - 15
+      epinions:
+      - 1
+      - 2
+      - 3
+      - 4
+      - 5
+      wiki-talk:
+      - 1
+      - 2
+      - 3
+    gradate:
+      blogcatalog-88k:
+      - 1
+      email-enron:
+      - 1
+      epinions:
+      - 1
+      wiki-talk:
+      - 1
+    nlgad:
+      blogcatalog-88k:
+      - 1
+      email-enron:
+      - 1
+      epinions:
+      - 1
+      wiki-talk:
+      - 1
+    vgod:
+      blogcatalog-88k:
+      - 1
+      email-enron:
+      - 1
+      - 2
+      - 3
+      - 4
+      - 5
+      epinions:
+      - 1
+      - 2
+      - 3
+      wiki-talk:
+      - 1
+    dominant:
+      blogcatalog-88k:
+      - 1
+      - 2
+      - 3
+      - 4
+      - 5
+      email-enron:
+      - 1
+      - 2
+      - 3
+      - 4
+      - 5
+      - 6
+      - 7
+      - 8
+      - 9
+      - 10
+      - 11
+      - 12
+      - 13
+      - 14
+      - 15
+      epinions:
+      - 1
+      - 2
+      - 3
+      - 4
+      - 5
+      wiki-talk:
+      - 1
+    cola:
+      blogcatalog-88k:
+      - 1
+      - 2
+      - 3
+      - 4
+      - 5
+      email-enron:
+      - 1
+      - 2
+      - 3
+      - 4
+      - 5
+      - 6
+      - 7
+      - 8
+      - 9
+      - 10
+      - 11
+      - 12
+      - 13
+      - 14
+      - 15
+      epinions:
+      - 1
+      - 2
+      - 3
+      - 4
+      - 5
+      wiki-talk:
+      - 1
+    animate:
+      blogcatalog-88k:
+      - 1
+      - 2
+      - 3
+      - 4
+      - 5
+      email-enron:
+      - 1
+      - 2
+      - 3
+      - 4
+      - 5
+      - 6
+      - 7
+      - 8
+      - 9
+      - 10
+      - 11
+      - 12
+      - 13
+      - 14
+      - 15
+      epinions:
+      - 1
+      - 2
+      - 3
+      - 4
+      - 5
+      wiki-talk:
+      - 1
+  track2_completed:
+    gadam:
+      blogcatalog-5k:
+      - 1
+      - 2
+      - 3
+      - 4
+      - 5
+      - 6
+      - 7
+      - 8
+      - 9
+      - 10
+      - 11
+      - 12
+      - 13
+      - 14
+      - 15
+      books:
+      - 1
+      - 2
+      - 3
+      - 4
+      - 5
+      - 6
+      - 7
+      - 8
+      - 9
+      - 10
+      - 11
+      - 12
+      - 13
+      - 14
+      - 15
+      disney:
+      - 1
+      - 2
+      - 3
+      - 4
+      - 5
+      - 6
+      - 7
+      - 8
+      - 9
+      - 10
+      - 11
+      - 12
+      - 13
+      - 14
+      - 15
+      reddit:
+      - 1
+      - 2
+      - 3
+      - 4
+      - 5
+      - 6
+      - 7
+      - 8
+      - 9
+      - 10
+      - 11
+      - 12
+      - 13
+      - 14
+      - 15
+    gradate:
+      blogcatalog-5k:
+      - 1
+      - 2
+      books:
+      - 1
+      - 2
+      - 3
+      - 4
+      - 5
+      disney:
+      - 1
+      - 2
+      - 3
+      - 4
+      - 5
+      - 6
+      - 7
+      - 8
+      - 9
+      - 10
+      - 11
+      - 12
+      - 13
+      - 14
+      - 15
+      reddit:
+      - 1
+    nlgad:
+      blogcatalog-5k:
+      - 1
+      - 2
+      books:
+      - 1
+      - 2
+      - 3
+      - 4
+      - 5
+      disney:
+      - 1
+      - 2
+      - 3
+      - 4
+      - 5
+      - 6
+      - 7
+      - 8
+      - 9
+      - 10
+      - 11
+      - 12
+      - 13
+      - 14
+      - 15
+      reddit:
+      - 1
+    vgod:
+      blogcatalog-5k:
+      - 1
+      - 2
+      - 3
+      - 4
+      - 5
+      - 6
+      - 7
+      - 8
+      - 9
+      - 10
+      - 11
+      - 12
+      - 13
+      - 14
+      - 15
+      books:
+      - 1
+      - 2
+      - 3
+      - 4
+      - 5
+      - 6
+      - 7
+      - 8
+      - 9
+      - 10
+      - 11
+      - 12
+      - 13
+      - 14
+      - 15
+      disney:
+      - 1
+      - 2
+      - 3
+      - 4
+      - 5
+      - 6
+      - 7
+      - 8
+      - 9
+      - 10
+      - 11
+      - 12
+      - 13
+      - 14
+      - 15
+      reddit:
+      - 1
+      - 2
+      - 3
+      - 4
+      - 5
+      - 6
+      - 7
+      - 8
+      - 9
+      - 10
+      - 11
+      - 12
+      - 13
+      - 14
+      - 15

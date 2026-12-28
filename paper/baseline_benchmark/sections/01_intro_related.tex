@@ -1,0 +1,11 @@
+\section{Introduction}
+Unsupervised graph anomaly detection (GAD) aims to identify nodes whose structural connectivity or attribute profiles deviate markedly from normal patterns in an attributed graph $\mathcal{G} = (\mathcal{V}, \mathcal{E}, \mathbf{X})$, without relying on ground-truth anomaly labels during training~\cite{ding2019deep,liu2022bond}. Real-world communication, social, and trust networks frequently exceed millions of nodes, exposing severe memory bottlenecks in reference implementations that materialise dense $N \times N$ adjacency matrices or depend on deprecated graph libraries.
+
+This paper presents a fully reproducible empirical evaluation of seven unsupervised GAD baselines—GADAM~\cite{pasalab2024gadam}, GRADATE~\cite{duan2023gradate}, NLGAD~\cite{duan2023nlgad}, VGOD~\cite{goldennormal2025vgod}, DOMINANT~\cite{ding2019deep}, CoLA~\cite{liu2021cola}, and ANIMATE~\cite{hu2024animate}—across two complementary tracks covering eight datasets (44 executed model--dataset combinations, 290 verified per-seed runs) up to the 2.39-million-node Wiki-Talk network~\cite{leskovec2010signed}. All upstream model definitions remain unmodified; scalability is achieved strictly through exact sparse linear algebra, out-of-core memory mapping, and verified bug fixes where documented.
+
+\section{Related Work}
+\textbf{Reconstruction-based autoencoders.} DOMINANT~\cite{ding2019deep} jointly reconstructs node attributes and the adjacency matrix using Graph Convolutional Networks (GCNs), combining attribute and structural errors linearly with weight $\alpha$. ANIMATE~\cite{hu2024animate} extends reconstruction to masked Graph Transformers with self-paced enhancement.
+
+\textbf{Contrastive self-supervised methods.} CoLA~\cite{liu2021cola} contrasts target nodes against random-walk-with-restart (RWR) local subgraphs via bilinear discrimination. GRADATE~\cite{duan2023gradate} introduces multi-scale contrastive views, and NLGAD~\cite{duan2023nlgad} leverages normal-likelihood node selection during training.
+
+\textbf{Local--global and variance-based methods.} GADAM~\cite{pasalab2024gadam} combines local and global optimisation stages, while VGOD~\cite{goldennormal2025vgod} combines neighbourhood variance loss with GIN-based attribute reconstruction.

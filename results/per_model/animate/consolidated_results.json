@@ -1,0 +1,837 @@
+{
+  "generated_at": "2026-12-27T22:18:42.788228",
+  "model": "ANIMATE (Original hujingtao/ANIMATE)",
+  "commit_sha": "7fec407d2773bb4e2eac4dc980ef059a06160dc4",
+  "main_results": [
+    {
+      "Dataset": "Email-Enron",
+      "Nodes": "36,692",
+      "Edges": "367,662",
+      "AUROC": "0.7013 \u00b1 0.0617",
+      "AUPRC": "0.1717 \u00b1 0.0610",
+      "AP": "0.1721 \u00b1 0.0610",
+      "Best F1": "0.2430 \u00b1 0.0801",
+      "Runs": "n=15/15",
+      "Runtime (s)": "185.5 \u00b1 3.4"
+    },
+    {
+      "Dataset": "BlogCatalog",
+      "Nodes": "88,784",
+      "Edges": "4,186,390",
+      "AUROC": "0.6404 \u00b1 0.0962",
+      "AUPRC": "0.1523 \u00b1 0.0410",
+      "AP": "0.1525 \u00b1 0.0410",
+      "Best F1": "0.2089 \u00b1 0.0577",
+      "Runs": "n=5/5",
+      "Runtime (s)": "439.3 \u00b1 2.2"
+    },
+    {
+      "Dataset": "Epinions",
+      "Nodes": "131,828",
+      "Edges": "841,372",
+      "AUROC": "0.8030 \u00b1 0.1157",
+      "AUPRC": "0.3089 \u00b1 0.1524",
+      "AP": "0.3090 \u00b1 0.1524",
+      "Best F1": "0.3789 \u00b1 0.1629",
+      "Runs": "n=5/5",
+      "Runtime (s)": "651.1 \u00b1 3.2"
+    },
+    {
+      "Dataset": "Wiki-Talk",
+      "Nodes": "2,394,385",
+      "Edges": "5,021,410",
+      "AUROC": "0.5380 (n=1)",
+      "AUPRC": "0.1748 (n=1)",
+      "AP": "0.1748 (n=1)",
+      "Best F1": "0.3141 (n=1)",
+      "Runs": "n=1/1",
+      "Runtime (s)": "4146.5 (n=1)"
+    }
+  ],
+  "diagnostic_metrics": [
+    {
+      "Dataset": "Email-Enron",
+      "Op-5% F1": "0.2258 \u00b1 0.0832",
+      "Structural AUROC": "0.5695 \u00b1 0.0831",
+      "Contextual AUROC": "0.8229 \u00b1 0.0796",
+      "Peak RAM": "1230.5 MB",
+      "Peak VRAM": "1056.0 MiB",
+      "Final Loss": "2.2201 \u00b1 0.4295",
+      "Non-Finite Scores": 0,
+      "Score Rows": "36,692"
+    },
+    {
+      "Dataset": "BlogCatalog",
+      "Op-5% F1": "0.1909 \u00b1 0.0583",
+      "Structural AUROC": "0.6025 \u00b1 0.0831",
+      "Contextual AUROC": "0.6711 \u00b1 0.1260",
+      "Peak RAM": "1240.8 MB",
+      "Peak VRAM": "1042.0 MiB",
+      "Final Loss": "4.0697 \u00b1 0.0788",
+      "Non-Finite Scores": 0,
+      "Score Rows": "88,784"
+    },
+    {
+      "Dataset": "Epinions",
+      "Op-5% F1": "0.3670 \u00b1 0.1594",
+      "Structural AUROC": "0.6567 \u00b1 0.1829",
+      "Contextual AUROC": "0.9337 \u00b1 0.0482",
+      "Peak RAM": "1233.1 MB",
+      "Peak VRAM": "1128.0 MiB",
+      "Final Loss": "2.2435 \u00b1 0.0467",
+      "Non-Finite Scores": 0,
+      "Score Rows": "131,828"
+    },
+    {
+      "Dataset": "Wiki-Talk",
+      "Op-5% F1": "0.3037 (n=1)",
+      "Structural AUROC": "0.1481 (n=1)",
+      "Contextual AUROC": "0.9260 (n=1)",
+      "Peak RAM": "1319.0 MB",
+      "Peak VRAM": "1650.0 MiB",
+      "Final Loss": "34.8153 (n=1)",
+      "Non-Finite Scores": 0,
+      "Score Rows": "2,394,385"
+    }
+  ],
+  "gpu_performance": [
+    {
+      "Dataset": "Email-Enron",
+      "Batch Size": 1024,
+      "Precision": "tf32",
+      "Peak VRAM": "1056.0 MiB",
+      "GPU Utilisation": "82.1% mean / 98.0% max",
+      "Training Time": "122.1 \u00b1 3.2s",
+      "Inference Time": "63.4 \u00b1 0.3s",
+      "Node Coverage": "100.00%"
+    },
+    {
+      "Dataset": "BlogCatalog",
+      "Batch Size": 1024,
+      "Precision": "tf32",
+      "Peak VRAM": "1042.0 MiB",
+      "GPU Utilisation": "84.0% mean / 98.0% max",
+      "Training Time": "286.7 \u00b1 2.1s",
+      "Inference Time": "152.5 \u00b1 0.1s",
+      "Node Coverage": "100.00%"
+    },
+    {
+      "Dataset": "Epinions",
+      "Batch Size": 1024,
+      "Precision": "tf32",
+      "Peak VRAM": "1128.0 MiB",
+      "GPU Utilisation": "83.6% mean / 98.0% max",
+      "Training Time": "424.5 \u00b1 3.1s",
+      "Inference Time": "226.5 \u00b1 0.1s",
+      "Node Coverage": "100.00%"
+    },
+    {
+      "Dataset": "Wiki-Talk",
+      "Batch Size": 2048,
+      "Precision": "tf32",
+      "Peak VRAM": "1650.0 MiB",
+      "GPU Utilisation": "90.9% mean / 98.0% max",
+      "Training Time": "3115.9 (n=1)s",
+      "Inference Time": "1030.5 (n=1)s",
+      "Node Coverage": "100.00%"
+    }
+  ],
+  "raw_summaries": {
+    "Email-Enron": {
+      "dataset": "Email-Enron",
+      "num_nodes": 36692,
+      "raw_edge_lines": 367662,
+      "target_runs": 15,
+      "completed_runs": 15,
+      "failed_runs": 0,
+      "non_finite_scores_total": 0,
+      "all_score_rows_match": true,
+      "node_coverage_pct": 100.0,
+      "batch_size": 1024,
+      "val_batch_size": 2048,
+      "precision": "tf32",
+      "epoch": 50,
+      "auc_test_rounds": 64,
+      "budget_classification": "animate_yelp_ep50_infer64",
+      "metrics": {
+        "auroc": {
+          "mean": 0.7013373082042242,
+          "std": 0.06170794103803316,
+          "min": 0.5928360000539206,
+          "max": 0.7914037800250981,
+          "n": 15
+        },
+        "auprc": {
+          "mean": 0.17174946154765863,
+          "std": 0.06098067754231355,
+          "min": 0.09207147435624118,
+          "max": 0.26150658941710836,
+          "n": 15
+        },
+        "ap": {
+          "mean": 0.1721446242376617,
+          "std": 0.06099309506586945,
+          "min": 0.09251623062937973,
+          "max": 0.26192452368165065,
+          "n": 15
+        },
+        "best_f1": {
+          "mean": 0.2430255530163489,
+          "std": 0.08009226049894032,
+          "min": 0.12276785714285715,
+          "max": 0.36122513419640034,
+          "n": 15
+        },
+        "op5_f1": {
+          "mean": 0.22581173260572987,
+          "std": 0.0831655558730206,
+          "min": 0.09386084583901773,
+          "max": 0.34924965893587995,
+          "n": 15
+        },
+        "op5_precision": {
+          "mean": 0.2255040871934605,
+          "std": 0.08305225130098652,
+          "min": 0.09373297002724795,
+          "max": 0.34877384196185285,
+          "n": 15
+        },
+        "op5_recall": {
+          "mean": 0.226120218579235,
+          "std": 0.08327917002038811,
+          "min": 0.09398907103825137,
+          "max": 0.34972677595628415,
+          "n": 15
+        },
+        "recall_at_k": {
+          "mean": 0.22582877959927142,
+          "std": 0.08320031786113234,
+          "min": 0.09398907103825137,
+          "max": 0.34918032786885245,
+          "n": 15
+        },
+        "str_auroc": {
+          "mean": 0.5695096293967902,
+          "std": 0.08310862515701016,
+          "min": 0.4032358609974873,
+          "max": 0.6873412429849686,
+          "n": 15
+        },
+        "attr_auroc": {
+          "mean": 0.8228665473992333,
+          "std": 0.07960497509967565,
+          "min": 0.6602179163552736,
+          "max": 0.9499978234940756,
+          "n": 15
+        },
+        "final_train_loss": {
+          "mean": 2.220064266666667,
+          "std": 0.4295130957658362,
+          "min": 1.764517,
+          "max": 3.250569,
+          "n": 15
+        },
+        "best_train_loss": {
+          "mean": 2.0125758666666664,
+          "std": 0.30942415196639683,
+          "min": 1.743424,
+          "max": 2.771199,
+          "n": 15
+        },
+        "train_runtime_sec": {
+          "mean": 122.08380000000001,
+          "std": 3.2355966374070797,
+          "min": 117.654,
+          "max": 125.989,
+          "n": 15
+        },
+        "inference_runtime_sec": {
+          "mean": 63.354400000000005,
+          "std": 0.27475594365077705,
+          "min": 62.892,
+          "max": 63.752,
+          "n": 15
+        },
+        "total_runtime_sec": {
+          "mean": 185.47106666666664,
+          "std": 3.437535443280483,
+          "min": 180.772,
+          "max": 189.577,
+          "n": 15
+        },
+        "peak_rss_mb": {
+          "mean": 794.3799999999999,
+          "std": 397.93844979917617,
+          "min": 423.66,
+          "max": 1230.51,
+          "n": 15
+        },
+        "peak_vram_alloc_mib": {
+          "mean": 685.6999999999999,
+          "std": 0.5763183643984089,
+          "min": 684.65,
+          "max": 686.65,
+          "n": 15
+        },
+        "peak_vram_reserved_mib": {
+          "mean": 1042.1333333333334,
+          "std": 4.926120853842978,
+          "min": 1030.0,
+          "max": 1056.0,
+          "n": 15
+        },
+        "gpu_util_mean_pct": {
+          "mean": 82.12866666666667,
+          "std": 1.566387411788513,
+          "min": 80.36,
+          "max": 84.72,
+          "n": 15
+        },
+        "gpu_util_max_pct": {
+          "mean": 96.8,
+          "std": 0.560611910581388,
+          "min": 96.0,
+          "max": 98.0,
+          "n": 15
+        },
+        "gpu_temp_max_c": {
+          "mean": 77.38666666666664,
+          "std": 1.0350063261826434,
+          "min": 75.0,
+          "max": 78.8,
+          "n": 15
+        },
+        "gpu_power_mean_w": {
+          "mean": 64.78933333333335,
+          "std": 0.7438074507623088,
+          "min": 63.39,
+          "max": 65.94,
+          "n": 15
+        }
+      },
+      "timestamp": "2026-12-27T19:37:28.077957"
+    },
+    "BlogCatalog": {
+      "dataset": "BlogCatalog",
+      "num_nodes": 88784,
+      "raw_edge_lines": 4186390,
+      "target_runs": 5,
+      "completed_runs": 5,
+      "failed_runs": 0,
+      "non_finite_scores_total": 0,
+      "all_score_rows_match": true,
+      "node_coverage_pct": 100.0,
+      "batch_size": 1024,
+      "val_batch_size": 2048,
+      "precision": "tf32",
+      "epoch": 50,
+      "auc_test_rounds": 64,
+      "budget_classification": "animate_yelp_ep50_infer64",
+      "metrics": {
+        "auroc": {
+          "mean": 0.6404157379303803,
+          "std": 0.09615034605198124,
+          "min": 0.5536115905220406,
+          "max": 0.7587109295224277,
+          "n": 5
+        },
+        "auprc": {
+          "mean": 0.15232808248553495,
+          "std": 0.04103414626595085,
+          "min": 0.10517705099658037,
+          "max": 0.2050931050602617,
+          "n": 5
+        },
+        "ap": {
+          "mean": 0.15252338107142765,
+          "std": 0.04103192724862557,
+          "min": 0.10540248289126541,
+          "max": 0.20526858480183516,
+          "n": 5
+        },
+        "best_f1": {
+          "mean": 0.20892791895020277,
+          "std": 0.057739493927206995,
+          "min": 0.15212199154877826,
+          "max": 0.28894586035288794,
+          "n": 5
+        },
+        "op5_f1": {
+          "mean": 0.19092240117130305,
+          "std": 0.05826823987586369,
+          "min": 0.13492510417839848,
+          "max": 0.26084018470548487,
+          "n": 5
+        },
+        "op5_precision": {
+          "mean": 0.19094390628519936,
+          "std": 0.05827480309279045,
+          "min": 0.1349403018697905,
+          "max": 0.2608695652173913,
+          "n": 5
+        },
+        "op5_recall": {
+          "mean": 0.1909009009009009,
+          "std": 0.058261678137138916,
+          "min": 0.13490990990990992,
+          "max": 0.2608108108108108,
+          "n": 5
+        },
+        "recall_at_k": {
+          "mean": 0.1909009009009009,
+          "std": 0.058261678137138916,
+          "min": 0.13490990990990992,
+          "max": 0.2608108108108108,
+          "n": 5
+        },
+        "str_auroc": {
+          "mean": 0.6025285296386447,
+          "std": 0.08305569622568347,
+          "min": 0.5010784605130985,
+          "max": 0.6927365931617121,
+          "n": 5
+        },
+        "attr_auroc": {
+          "mean": 0.6711008081923242,
+          "std": 0.1259830158482551,
+          "min": 0.5011216769886655,
+          "max": 0.8289293012803941,
+          "n": 5
+        },
+        "final_train_loss": {
+          "mean": 4.069707000000001,
+          "std": 0.07877484548699555,
+          "min": 3.987273,
+          "max": 4.199881,
+          "n": 5
+        },
+        "best_train_loss": {
+          "mean": 3.8108134,
+          "std": 0.051707128423458246,
+          "min": 3.744696,
+          "max": 3.877898,
+          "n": 5
+        },
+        "train_runtime_sec": {
+          "mean": 286.71959999999996,
+          "std": 2.1380054490108304,
+          "min": 283.993,
+          "max": 289.09,
+          "n": 5
+        },
+        "inference_runtime_sec": {
+          "mean": 152.5108,
+          "std": 0.14309682036998625,
+          "min": 152.293,
+          "max": 152.68,
+          "n": 5
+        },
+        "total_runtime_sec": {
+          "mean": 439.2626,
+          "std": 2.2185726943239956,
+          "min": 436.518,
+          "max": 441.618,
+          "n": 5
+        },
+        "peak_rss_mb": {
+          "mean": 757.796,
+          "std": 402.16187291935074,
+          "min": 455.66,
+          "max": 1240.8,
+          "n": 5
+        },
+        "peak_vram_alloc_mib": {
+          "mean": 705.8399999999999,
+          "std": 1.7169158395215671,
+          "min": 703.62,
+          "max": 707.08,
+          "n": 5
+        },
+        "peak_vram_reserved_mib": {
+          "mean": 1039.6,
+          "std": 3.286335345030997,
+          "min": 1036.0,
+          "max": 1042.0,
+          "n": 5
+        },
+        "gpu_util_mean_pct": {
+          "mean": 83.98999999999998,
+          "std": 0.39490505187955904,
+          "min": 83.48,
+          "max": 84.33,
+          "n": 5
+        },
+        "gpu_util_max_pct": {
+          "mean": 97.2,
+          "std": 0.4472135954999579,
+          "min": 97.0,
+          "max": 98.0,
+          "n": 5
+        },
+        "gpu_temp_max_c": {
+          "mean": 77.64,
+          "std": 0.49799598391955036,
+          "min": 77.1,
+          "max": 78.3,
+          "n": 5
+        },
+        "gpu_power_mean_w": {
+          "mean": 66.112,
+          "std": 0.2801249721106629,
+          "min": 65.77,
+          "max": 66.46,
+          "n": 5
+        }
+      },
+      "timestamp": "2026-12-27T20:14:23.508434"
+    },
+    "Epinions": {
+      "dataset": "Epinions",
+      "num_nodes": 131828,
+      "raw_edge_lines": 841372,
+      "target_runs": 5,
+      "completed_runs": 5,
+      "failed_runs": 0,
+      "non_finite_scores_total": 0,
+      "all_score_rows_match": true,
+      "node_coverage_pct": 100.0,
+      "batch_size": 1024,
+      "val_batch_size": 2048,
+      "precision": "tf32",
+      "epoch": 50,
+      "auc_test_rounds": 64,
+      "budget_classification": "animate_yelp_ep50_infer64",
+      "metrics": {
+        "auroc": {
+          "mean": 0.802980554498897,
+          "std": 0.11566587520775516,
+          "min": 0.6597018613805994,
+          "max": 0.9344581652762332,
+          "n": 5
+        },
+        "auprc": {
+          "mean": 0.3088964045023189,
+          "std": 0.15241057351229267,
+          "min": 0.1247298173557888,
+          "max": 0.49815318140958686,
+          "n": 5
+        },
+        "ap": {
+          "mean": 0.30903604029986365,
+          "std": 0.1524341885716759,
+          "min": 0.1248513408967973,
+          "max": 0.49834131357909417,
+          "n": 5
+        },
+        "best_f1": {
+          "mean": 0.378870977658484,
+          "std": 0.16293111499631535,
+          "min": 0.18531105446993298,
+          "max": 0.5622591269007078,
+          "n": 5
+        },
+        "op5_f1": {
+          "mean": 0.36697748464862406,
+          "std": 0.15939238375570497,
+          "min": 0.17511939959062994,
+          "max": 0.5544689561064362,
+          "n": 5
+        },
+        "op5_precision": {
+          "mean": 0.3672280382339554,
+          "std": 0.15950120877875165,
+          "min": 0.17523896222121074,
+          "max": 0.5548475193445608,
+          "n": 5
+        },
+        "op5_recall": {
+          "mean": 0.3667272727272727,
+          "std": 0.15928370713041698,
+          "min": 0.175,
+          "max": 0.5540909090909091,
+          "n": 5
+        },
+        "recall_at_k": {
+          "mean": 0.36690909090909096,
+          "std": 0.15931270974334333,
+          "min": 0.17515151515151514,
+          "max": 0.5542424242424242,
+          "n": 5
+        },
+        "str_auroc": {
+          "mean": 0.6566683283727353,
+          "std": 0.1829195688439512,
+          "min": 0.4419606999913237,
+          "max": 0.8835591112796081,
+          "n": 5
+        },
+        "attr_auroc": {
+          "mean": 0.9337345235939628,
+          "std": 0.048249275455437675,
+          "min": 0.8692422238380317,
+          "max": 0.9772784753422437,
+          "n": 5
+        },
+        "final_train_loss": {
+          "mean": 2.2434624,
+          "std": 0.04666482900750836,
+          "min": 2.19166,
+          "max": 2.304347,
+          "n": 5
+        },
+        "best_train_loss": {
+          "mean": 2.178795,
+          "std": 0.011079660802569693,
+          "min": 2.161087,
+          "max": 2.19166,
+          "n": 5
+        },
+        "train_runtime_sec": {
+          "mean": 424.4974,
+          "std": 3.1276547603596043,
+          "min": 421.131,
+          "max": 428.68,
+          "n": 5
+        },
+        "inference_runtime_sec": {
+          "mean": 226.54379999999998,
+          "std": 0.12362726236554451,
+          "min": 226.351,
+          "max": 226.658,
+          "n": 5
+        },
+        "total_runtime_sec": {
+          "mean": 651.0704,
+          "std": 3.2127494922573727,
+          "min": 647.722,
+          "max": 655.346,
+          "n": 5
+        },
+        "peak_rss_mb": {
+          "mean": 656.8619999999999,
+          "std": 322.51600746319554,
+          "min": 485.28,
+          "max": 1233.09,
+          "n": 5
+        },
+        "peak_vram_alloc_mib": {
+          "mean": 702.0699999999999,
+          "std": 0.8967719888578121,
+          "min": 700.53,
+          "max": 702.89,
+          "n": 5
+        },
+        "peak_vram_reserved_mib": {
+          "mean": 1070.0,
+          "std": 32.43454948045371,
+          "min": 1054.0,
+          "max": 1128.0,
+          "n": 5
+        },
+        "gpu_util_mean_pct": {
+          "mean": 83.59599999999999,
+          "std": 0.4486423965699232,
+          "min": 83.21,
+          "max": 84.15,
+          "n": 5
+        },
+        "gpu_util_max_pct": {
+          "mean": 97.4,
+          "std": 0.5477225575051661,
+          "min": 97.0,
+          "max": 98.0,
+          "n": 5
+        },
+        "gpu_temp_max_c": {
+          "mean": 78.22,
+          "std": 0.21679483388678877,
+          "min": 77.9,
+          "max": 78.4,
+          "n": 5
+        },
+        "gpu_power_mean_w": {
+          "mean": 65.25,
+          "std": 0.3788799282094529,
+          "min": 64.59,
+          "max": 65.54,
+          "n": 5
+        }
+      },
+      "timestamp": "2026-12-27T21:08:55.833021"
+    },
+    "Wiki-Talk": {
+      "dataset": "Wiki-Talk",
+      "num_nodes": 2394385,
+      "raw_edge_lines": 5021410,
+      "target_runs": 1,
+      "completed_runs": 1,
+      "failed_runs": 0,
+      "non_finite_scores_total": 0,
+      "all_score_rows_match": true,
+      "node_coverage_pct": 100.0,
+      "batch_size": 2048,
+      "val_batch_size": 2048,
+      "precision": "tf32",
+      "epoch": 20,
+      "auc_test_rounds": 16,
+      "budget_classification": "reduced_budget_ep20_infer16",
+      "metrics": {
+        "auroc": {
+          "mean": 0.5380176977589269,
+          "std": null,
+          "min": 0.5380176977589269,
+          "max": 0.5380176977589269,
+          "n": 1
+        },
+        "auprc": {
+          "mean": 0.17476587563286927,
+          "std": null,
+          "min": 0.17476587563286927,
+          "max": 0.17476587563286927,
+          "n": 1
+        },
+        "ap": {
+          "mean": 0.1747738801320788,
+          "std": null,
+          "min": 0.1747738801320788,
+          "max": 0.1747738801320788,
+          "n": 1
+        },
+        "best_f1": {
+          "mean": 0.3141201117988005,
+          "std": null,
+          "min": 0.3141201117988005,
+          "max": 0.3141201117988005,
+          "n": 1
+        },
+        "op5_f1": {
+          "mean": 0.3037306482800095,
+          "std": null,
+          "min": 0.3037306482800095,
+          "max": 0.3037306482800095,
+          "n": 1
+        },
+        "op5_precision": {
+          "mean": 0.30374460194288294,
+          "std": null,
+          "min": 0.30374460194288294,
+          "max": 0.30374460194288294,
+          "n": 1
+        },
+        "op5_recall": {
+          "mean": 0.3037166958991063,
+          "std": null,
+          "min": 0.3037166958991063,
+          "max": 0.3037166958991063,
+          "n": 1
+        },
+        "recall_at_k": {
+          "mean": 0.3037166958991063,
+          "std": null,
+          "min": 0.3037166958991063,
+          "max": 0.3037166958991063,
+          "n": 1
+        },
+        "str_auroc": {
+          "mean": 0.14813545574936932,
+          "std": null,
+          "min": 0.14813545574936932,
+          "max": 0.14813545574936932,
+          "n": 1
+        },
+        "attr_auroc": {
+          "mean": 0.925950134689635,
+          "std": null,
+          "min": 0.925950134689635,
+          "max": 0.925950134689635,
+          "n": 1
+        },
+        "final_train_loss": {
+          "mean": 34.815258,
+          "std": null,
+          "min": 34.815258,
+          "max": 34.815258,
+          "n": 1
+        },
+        "best_train_loss": {
+          "mean": 34.815258,
+          "std": null,
+          "min": 34.815258,
+          "max": 34.815258,
+          "n": 1
+        },
+        "train_runtime_sec": {
+          "mean": 3115.909,
+          "std": null,
+          "min": 3115.909,
+          "max": 3115.909,
+          "n": 1
+        },
+        "inference_runtime_sec": {
+          "mean": 1030.514,
+          "std": null,
+          "min": 1030.514,
+          "max": 1030.514,
+          "n": 1
+        },
+        "total_runtime_sec": {
+          "mean": 4146.464,
+          "std": null,
+          "min": 4146.464,
+          "max": 4146.464,
+          "n": 1
+        },
+        "peak_rss_mb": {
+          "mean": 1319.0,
+          "std": null,
+          "min": 1319.0,
+          "max": 1319.0,
+          "n": 1
+        },
+        "peak_vram_alloc_mib": {
+          "mean": 1563.35,
+          "std": null,
+          "min": 1563.35,
+          "max": 1563.35,
+          "n": 1
+        },
+        "peak_vram_reserved_mib": {
+          "mean": 1650.0,
+          "std": null,
+          "min": 1650.0,
+          "max": 1650.0,
+          "n": 1
+        },
+        "gpu_util_mean_pct": {
+          "mean": 90.88,
+          "std": null,
+          "min": 90.88,
+          "max": 90.88,
+          "n": 1
+        },
+        "gpu_util_max_pct": {
+          "mean": 98.0,
+          "std": null,
+          "min": 98.0,
+          "max": 98.0,
+          "n": 1
+        },
+        "gpu_temp_max_c": {
+          "mean": 79.7,
+          "std": null,
+          "min": 79.7,
+          "max": 79.7,
+          "n": 1
+        },
+        "gpu_power_mean_w": {
+          "mean": 67.92,
+          "std": null,
+          "min": 67.92,
+          "max": 67.92,
+          "n": 1
+        }
+      },
+      "timestamp": "2026-12-27T22:18:28.854652"
+    }
+  }
+}

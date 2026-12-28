@@ -1,0 +1,49 @@
+{
+  "dataset": "Epinions",
+  "precision": "tf32",
+  "graph_device": "cuda:0",
+  "candidates": [
+    {
+      "batch_size": 128,
+      "status": "OK",
+      "nodes_per_sec": 3620.4,
+      "est_epoch_sec": 36.413,
+      "peak_alloc_mib": 140.22,
+      "peak_reserved_mib": 156.0
+    },
+    {
+      "batch_size": 256,
+      "status": "OK",
+      "nodes_per_sec": 6767.1,
+      "est_epoch_sec": 19.481,
+      "peak_alloc_mib": 222.16,
+      "peak_reserved_mib": 258.0
+    },
+    {
+      "batch_size": 512,
+      "status": "OK",
+      "nodes_per_sec": 14028.5,
+      "est_epoch_sec": 9.397,
+      "peak_alloc_mib": 384.17,
+      "peak_reserved_mib": 420.0
+    },
+    {
+      "batch_size": 1024,
+      "status": "OK",
+      "nodes_per_sec": 16497.7,
+      "est_epoch_sec": 7.991,
+      "peak_alloc_mib": 718.03,
+      "peak_reserved_mib": 798.0
+    },
+    {
+      "batch_size": 2048,
+      "status": "OK",
+      "nodes_per_sec": 16232.3,
+      "est_epoch_sec": 8.121,
+      "peak_alloc_mib": 1324.42,
+      "peak_reserved_mib": 1384.0
+    }
+  ],
+  "selected_batch_size": 1024,
+  "selected_nodes_per_sec": 16497.7
+}
