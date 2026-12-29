@@ -1,65 +1,89 @@
-track,dataset_id,dataset_name,model_id,model_name,status,successful_runs,device,training_budget
-Track 1,blogcatalog-88k,BlogCatalog (88K),gadam,GADAM,Completed,5,cpu,dec26_cpu_baseline
-Track 1,blogcatalog-88k,BlogCatalog (88K),gradate,GRADATE,Completed,1,cpu,dec26_cpu_baseline
-Track 1,blogcatalog-88k,BlogCatalog (88K),nlgad,NLGAD,Completed,1,cpu,dec26_cpu_baseline
-Track 1,blogcatalog-88k,BlogCatalog (88K),vgod,VGOD,Completed,1,cpu,dec26_cpu_baseline
-Track 1,blogcatalog-88k,BlogCatalog (88K),dominant,DOMINANT,Completed,5,cpu,upstream_default_ep100_alpha0.8_lowmem
-Track 1,blogcatalog-88k,BlogCatalog (88K),cola,CoLA,Completed,5,cuda:0 (RTX 4050),full_budget
-Track 1,blogcatalog-88k,BlogCatalog (88K),animate,ANIMATE,Completed,5,cuda:0 (RTX 4050),animate_yelp_ep50_infer64
-Track 1,blogcatalog-88k,BlogCatalog (88K),mogtae-v2,MoGTAE-v2,Pending integration,0,,
-Track 1,email-enron,Email-Enron,gadam,GADAM,Completed,15,cpu,dec26_cpu_baseline
-Track 1,email-enron,Email-Enron,gradate,GRADATE,Completed,1,cpu,dec26_cpu_baseline
-Track 1,email-enron,Email-Enron,nlgad,NLGAD,Completed,1,cpu,dec26_cpu_baseline
-Track 1,email-enron,Email-Enron,vgod,VGOD,Completed,5,cpu,dec26_cpu_baseline
-Track 1,email-enron,Email-Enron,dominant,DOMINANT,Completed,15,cpu,upstream_default_ep100_alpha0.8_lowmem
-Track 1,email-enron,Email-Enron,cola,CoLA,Completed,15,cuda:0 (RTX 4050),full_budget
-Track 1,email-enron,Email-Enron,animate,ANIMATE,Completed,15,cuda:0 (RTX 4050),animate_yelp_ep50_infer64
-Track 1,email-enron,Email-Enron,mogtae-v2,MoGTAE-v2,Pending integration,0,,
-Track 1,epinions,Epinions,gadam,GADAM,Completed,5,cpu,dec26_cpu_baseline
-Track 1,epinions,Epinions,gradate,GRADATE,Completed,1,cpu,dec26_cpu_baseline
-Track 1,epinions,Epinions,nlgad,NLGAD,Completed,1,cpu,dec26_cpu_baseline
-Track 1,epinions,Epinions,vgod,VGOD,Completed,3,cpu,dec26_cpu_baseline
-Track 1,epinions,Epinions,dominant,DOMINANT,Completed,5,cpu,upstream_default_ep100_alpha0.8_lowmem
-Track 1,epinions,Epinions,cola,CoLA,Completed,5,cuda:0 (RTX 4050),full_budget
-Track 1,epinions,Epinions,animate,ANIMATE,Completed,5,cuda:0 (RTX 4050),animate_yelp_ep50_infer64
-Track 1,epinions,Epinions,mogtae-v2,MoGTAE-v2,Pending integration,0,,
-Track 1,wiki-talk,Wiki-Talk,gadam,GADAM,Completed,3,cpu,local=100+global=50
-Track 1,wiki-talk,Wiki-Talk,gradate,GRADATE,Completed,1,cpu,reduced_csr_ep3_infer1
-Track 1,wiki-talk,Wiki-Talk,nlgad,NLGAD,Completed,1,cpu,reduced_csr_ep4_infer1
-Track 1,wiki-talk,Wiki-Talk,vgod,VGOD,Completed,1,cpu,exact_memmap_ep100_str10
-Track 1,wiki-talk,Wiki-Talk,dominant,DOMINANT,Completed,1,cpu,upstream_default_ep100_alpha0.8_ooc
-Track 1,wiki-talk,Wiki-Talk,cola,CoLA,Completed,1,cuda:0 (RTX 4050),full_budget
-Track 1,wiki-talk,Wiki-Talk,animate,ANIMATE,Completed,1,cuda:0 (RTX 4050),reduced_budget_ep20_infer16
-Track 1,wiki-talk,Wiki-Talk,mogtae-v2,MoGTAE-v2,Pending integration,0,,
-Track 2,blogcatalog-5k,BlogCatalog_5K,gadam,GADAM,Completed,15,cpu,dec26_cpu_baseline
-Track 2,blogcatalog-5k,BlogCatalog_5K,gradate,GRADATE,Completed,2,cpu,dec26_cpu_baseline
-Track 2,blogcatalog-5k,BlogCatalog_5K,nlgad,NLGAD,Completed,2,cpu,dec26_cpu_baseline
-Track 2,blogcatalog-5k,BlogCatalog_5K,vgod,VGOD,Completed,15,cpu,dec26_cpu_baseline
-Track 2,blogcatalog-5k,BlogCatalog_5K,dominant,DOMINANT,N/E — Not executed,0,,
-Track 2,blogcatalog-5k,BlogCatalog_5K,cola,CoLA,N/E — Not executed,0,,
-Track 2,blogcatalog-5k,BlogCatalog_5K,animate,ANIMATE,N/E — Not executed,0,,
-Track 2,blogcatalog-5k,BlogCatalog_5K,mogtae-v2,MoGTAE-v2,Pending integration,0,,
-Track 2,books,Books,gadam,GADAM,Completed,15,cpu,dec26_cpu_baseline
-Track 2,books,Books,gradate,GRADATE,Completed,5,cpu,dec26_cpu_baseline
-Track 2,books,Books,nlgad,NLGAD,Completed,5,cpu,dec26_cpu_baseline
-Track 2,books,Books,vgod,VGOD,Completed,15,cpu,dec26_cpu_baseline
-Track 2,books,Books,dominant,DOMINANT,N/E — Not executed,0,,
-Track 2,books,Books,cola,CoLA,N/E — Not executed,0,,
-Track 2,books,Books,animate,ANIMATE,N/E — Not executed,0,,
-Track 2,books,Books,mogtae-v2,MoGTAE-v2,Pending integration,0,,
-Track 2,disney,Disney,gadam,GADAM,Completed,15,cpu,dec26_cpu_baseline
-Track 2,disney,Disney,gradate,GRADATE,Completed,15,cpu,dec26_cpu_baseline
-Track 2,disney,Disney,nlgad,NLGAD,Completed,15,cpu,dec26_cpu_baseline
-Track 2,disney,Disney,vgod,VGOD,Completed,15,cpu,dec26_cpu_baseline
-Track 2,disney,Disney,dominant,DOMINANT,N/E — Not executed,0,,
-Track 2,disney,Disney,cola,CoLA,N/E — Not executed,0,,
-Track 2,disney,Disney,animate,ANIMATE,N/E — Not executed,0,,
-Track 2,disney,Disney,mogtae-v2,MoGTAE-v2,Pending integration,0,,
-Track 2,reddit,Reddit,gadam,GADAM,Completed,15,cpu,dec26_cpu_baseline
-Track 2,reddit,Reddit,gradate,GRADATE,Completed,1,cpu,dec26_cpu_baseline
-Track 2,reddit,Reddit,nlgad,NLGAD,Completed,1,cpu,dec26_cpu_baseline
-Track 2,reddit,Reddit,vgod,VGOD,Completed,15,cpu,dec26_cpu_baseline
-Track 2,reddit,Reddit,dominant,DOMINANT,N/E — Not executed,0,,
-Track 2,reddit,Reddit,cola,CoLA,N/E — Not executed,0,,
-Track 2,reddit,Reddit,animate,ANIMATE,N/E — Not executed,0,,
-Track 2,reddit,Reddit,mogtae-v2,MoGTAE-v2,Pending integration,0,,
+track,dataset_id,model_id,status,successful_runs
+Track 1,blogcatalog-88k,gadam,Completed,5
+Track 1,blogcatalog-88k,gradate,Completed,1
+Track 1,blogcatalog-88k,nlgad,Completed,1
+Track 1,blogcatalog-88k,vgod,Completed,1
+Track 1,blogcatalog-88k,dominant,Completed,5
+Track 1,blogcatalog-88k,cola,Completed,5
+Track 1,blogcatalog-88k,animate,Completed,5
+Track 1,blogcatalog-88k,anemone,Completed,5
+Track 1,blogcatalog-88k,done,Completed,5
+Track 1,blogcatalog-88k,prem,Completed,5
+Track 1,blogcatalog-88k,mogtae-v2,Pending integration,0
+Track 1,email-enron,gadam,Completed,15
+Track 1,email-enron,gradate,Completed,1
+Track 1,email-enron,nlgad,Completed,1
+Track 1,email-enron,vgod,Completed,5
+Track 1,email-enron,dominant,Completed,15
+Track 1,email-enron,cola,Completed,15
+Track 1,email-enron,animate,Completed,15
+Track 1,email-enron,anemone,Completed,15
+Track 1,email-enron,done,Completed,15
+Track 1,email-enron,prem,Completed,15
+Track 1,email-enron,mogtae-v2,Pending integration,0
+Track 1,epinions,gadam,Completed,5
+Track 1,epinions,gradate,Completed,1
+Track 1,epinions,nlgad,Completed,1
+Track 1,epinions,vgod,Completed,3
+Track 1,epinions,dominant,Completed,5
+Track 1,epinions,cola,Completed,5
+Track 1,epinions,animate,Completed,5
+Track 1,epinions,anemone,Completed,5
+Track 1,epinions,done,Completed,5
+Track 1,epinions,prem,Completed,5
+Track 1,epinions,mogtae-v2,Pending integration,0
+Track 1,wiki-talk,gadam,Completed,3
+Track 1,wiki-talk,gradate,Completed,1
+Track 1,wiki-talk,nlgad,Completed,1
+Track 1,wiki-talk,vgod,Completed,1
+Track 1,wiki-talk,dominant,Completed,1
+Track 1,wiki-talk,cola,Completed,1
+Track 1,wiki-talk,animate,Completed,1
+Track 1,wiki-talk,anemone,Completed,1
+Track 1,wiki-talk,done,Completed,1
+Track 1,wiki-talk,prem,Completed,1
+Track 1,wiki-talk,mogtae-v2,Pending integration,0
+Track 2,blogcatalog-5k,gadam,Completed,15
+Track 2,blogcatalog-5k,gradate,Completed,2
+Track 2,blogcatalog-5k,nlgad,Completed,2
+Track 2,blogcatalog-5k,vgod,Completed,15
+Track 2,blogcatalog-5k,dominant,Completed,3
+Track 2,blogcatalog-5k,cola,Completed,3
+Track 2,blogcatalog-5k,animate,Completed,1
+Track 2,blogcatalog-5k,anemone,Completed,3
+Track 2,blogcatalog-5k,done,Completed,3
+Track 2,blogcatalog-5k,prem,Completed,3
+Track 2,blogcatalog-5k,mogtae-v2,Pending integration,0
+Track 2,books,gadam,Completed,15
+Track 2,books,gradate,Completed,5
+Track 2,books,nlgad,Completed,5
+Track 2,books,vgod,Completed,15
+Track 2,books,dominant,Completed,15
+Track 2,books,cola,Completed,15
+Track 2,books,animate,Completed,3
+Track 2,books,anemone,Completed,15
+Track 2,books,done,Completed,15
+Track 2,books,prem,Completed,15
+Track 2,books,mogtae-v2,Pending integration,0
+Track 2,disney,gadam,Completed,15
+Track 2,disney,gradate,Completed,15
+Track 2,disney,nlgad,Completed,15
+Track 2,disney,vgod,Completed,15
+Track 2,disney,dominant,Completed,15
+Track 2,disney,cola,Completed,15
+Track 2,disney,animate,Completed,5
+Track 2,disney,anemone,Completed,15
+Track 2,disney,done,Completed,15
+Track 2,disney,prem,Completed,15
+Track 2,disney,mogtae-v2,Pending integration,0
+Track 2,reddit,gadam,Completed,15
+Track 2,reddit,gradate,Completed,1
+Track 2,reddit,nlgad,Completed,1
+Track 2,reddit,vgod,Completed,15
+Track 2,reddit,dominant,Completed,15
+Track 2,reddit,cola,Completed,3
+Track 2,reddit,animate,Completed,1
+Track 2,reddit,anemone,Completed,15
+Track 2,reddit,done,Completed,15
+Track 2,reddit,prem,Completed,15
+Track 2,reddit,mogtae-v2,Pending integration,0

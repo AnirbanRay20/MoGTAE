@@ -1,20 +1,23 @@
-# `src/mogtae/` — Proposed MoGTAE Python Package (Pending Integration)
+# `src/mogtae/` — Proposed MoGTAE-v2 Package (Pending Integration)
 
-This directory is reserved for the **MoGTAE-v2** (*Motif-Guided Graph Transformer Autoencoder*; historical identifier `GTAE-Pattern-V2`) Python package (`mogtae`).
+This directory is strictly reserved for the research team's **actual proposed `MoGTAE-v2` model** (*Motif-Guided Graph Transformer Autoencoder*; historical identifier `GTAE-Pattern-V2`).
 
-> **Status:** No model implementation exists in this workspace yet. Fake or stub functional modules have **intentionally not been created** to avoid misrepresenting implementation status.
+> **Integrity Notice:** No fake or simplified placeholder implementation has been created here.
 
-When the research team integrates MoGTAE-v2, please follow the interface contract in [`../../docs/TEAM_INTEGRATION_GUIDE.md`](../../docs/TEAM_INTEGRATION_GUIDE.md):
+## Expected Architecture Components (To Be Verified Upon Integration)
 
-```text
-src/mogtae/
-├── __init__.py
-├── config.py          # Hyperparameter & reproducibility config dataclasses
-├── data.py            # Canonical .npz graph & feature loader
-├── motifs.py          # Structural motif mining (if part of final implementation)
-├── encodings.py       # Positional / structural encodings
-├── model.py           # MoGTAE-v2 PyTorch module
-├── train.py           # Unsupervised training loop (labels strictly withheld)
-├── inference.py       # Streaming full-node anomaly scoring
-└── export_hf.py       # SafeTensors + config export for Hugging Face
-```
+- Structural motif mining & Motif Feature Encodings (MFE)
+- Random Walk Structural Encodings (RWSE)
+- Laplacian Positional Encodings (LapPE)
+- Graph Transformer Autoencoder (GTAE)
+- Masked reconstruction objective
+- Self-paced learning curriculum
+- Multi-channel anomaly scoring
+
+## Required Integration Contract
+
+1. Implement a `BaseGADAdapter` subclass (see `src/benchmark/adapters/registry.py`): `load_dataset()`, `prepare_model_inputs()`, `build_model()`, `fit()`, `score_nodes()`, `save_checkpoint()`, `evaluate()`.
+2. Reuse canonical `datasets/processed/track{1,2}_adapted/*.npz` with **zero** label leakage.
+3. Output finite `float64` anomaly scores covering **100%** of canonical nodes (`2,394,385` for Wiki-Talk).
+4. Evaluate via `scripts/evaluation/evaluate_metrics.py` and register results into `results/master/` via `python main.py report --format all`.
+5. Prepare trained weights as `model.safetensors` for future Hugging Face deployment (`deployment/huggingface/INTEGRATION_CHECKLIST.md`) **only after explicit team approval**.

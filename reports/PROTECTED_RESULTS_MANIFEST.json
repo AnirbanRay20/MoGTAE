@@ -1,0 +1,264 @@
+{
+  "generated_at": "2026-12-29T00:08:48",
+  "git_branch": "main",
+  "git_head": "b3066637410c55344f9b38b799ba9071f971283f",
+  "file_count": 64,
+  "files": {
+    "datasets/raw/BlogCatalog-dataset.zip": {
+      "sha256": "AF23952E786AA0A1A6955288DC370292C4ED65BE3D5F65C232D4D717DEDD932B",
+      "size_bytes": 13430637
+    },
+    "datasets/raw/email-Enron.txt.gz": {
+      "sha256": "55CFEAD79B1F0161786179A48796C2A119BD7026A246238B257B6BE9D8B69B68",
+      "size_bytes": 1055993
+    },
+    "datasets/raw/soc-sign-epinions.txt.gz": {
+      "sha256": "214513A32F1375695CEAB7D7581E463EBE44DAA573492DE699B0C5D1CF3DDE60",
+      "size_bytes": 2972840
+    },
+    "datasets/raw/wiki-Talk.txt.gz": {
+      "sha256": "0F3FD7BB8435AD0D46BD3CD06D2FB947C72D298A9310C8CE82B4D29EF973FB9F",
+      "size_bytes": 16947922
+    },
+    "datasets/processed/track1_adapted/BlogCatalog_injected.npz": {
+      "sha256": "AA0E3C11495B9E40461AB35E3DB38BFD39C49291E43F780615CD1FC6B933BC2F",
+      "size_bytes": 8059776
+    },
+    "datasets/processed/track1_adapted/Email-Enron_injected.npz": {
+      "sha256": "67903A385513FA7AEC00AC7F162585CDADF74C1F29930371C635EFC7B3C742AA",
+      "size_bytes": 1427099
+    },
+    "datasets/processed/track1_adapted/Epinions_injected.npz": {
+      "sha256": "A17822EF0699C6D1E2D5B698BDA30E7ED1F31D0B8301B757B5417A05381F0D04",
+      "size_bytes": 7298695
+    },
+    "datasets/processed/track1_adapted/Wiki-Talk_injected.npz": {
+      "sha256": "E924549064F0A505F0F87E64F8DC144A3D3D2471C88076BF3D402624637FDC0D",
+      "size_bytes": 74174580
+    },
+    "datasets/processed/track1_adapted/BlogCatalog_meta.json": {
+      "sha256": "2D2D91AF7E0F58D453317B2A0328BDD91A274F43C682559369A9E7AF79DC1A99",
+      "size_bytes": 2110
+    },
+    "datasets/processed/track1_adapted/Email-Enron_meta.json": {
+      "sha256": "0F87495E372689ED67BA121F4C1DD964D017671EED54C172917BA374BA278A9C",
+      "size_bytes": 2113
+    },
+    "datasets/processed/track1_adapted/Epinions_meta.json": {
+      "sha256": "21A6AE0AB6B7409ED81D6C98F3A0002735989815231A9D39A941967BA841AC08",
+      "size_bytes": 2525
+    },
+    "datasets/processed/track1_adapted/Wiki-Talk_meta.json": {
+      "sha256": "074A8FA1C6569AB7279A1207F073237C913B01B9E9E54DBA6670495ADAD640FE",
+      "size_bytes": 2175
+    },
+    "datasets/processed/track2_adapted/ACM.npz": {
+      "sha256": "669FD12E065E11C3DCE1B1C8A491535C74E873B1A7A4EC22F5FB85D4C857A238",
+      "size_bytes": 3919415
+    },
+    "datasets/processed/track2_adapted/BlogCatalog.npz": {
+      "sha256": "24A3FA4750CD39462A6B8FD6213DF6C3621E069B83C50161F85AA8E67C3A9F7E",
+      "size_bytes": 1804468
+    },
+    "datasets/processed/track2_adapted/books.npz": {
+      "sha256": "30F8AE6F8825C970EC954D81328A6BCF401CE3CE92C53F4C9E1F0C0E3F437744",
+      "size_bytes": 63763
+    },
+    "datasets/processed/track2_adapted/Citeseer.npz": {
+      "sha256": "5B16496B51EE43AA1CDA5F09EF6C626BAD446E6F200A3F55CC7258816CE547FA",
+      "size_bytes": 357267
+    },
+    "datasets/processed/track2_adapted/Cora.npz": {
+      "sha256": "F8F8815D760521A436F06037F84A52F912F7F024644C4983C70257E7F5810C12",
+      "size_bytes": 171862
+    },
+    "datasets/processed/track2_adapted/disney.npz": {
+      "sha256": "B51B74A6BD6F0E799A0041EDDFFE822EB02E630A575D6679F3971309D2CA26F9",
+      "size_bytes": 9525
+    },
+    "datasets/processed/track2_adapted/Pubmed.npz": {
+      "sha256": "1F9E2716A68E328F3CDA20B010A5C4545824F8482D464D505888A9F91729526B",
+      "size_bytes": 5457213
+    },
+    "datasets/processed/track2_adapted/reddit.npz": {
+      "sha256": "34013461DFB89B8A848B762F8FEB2043D21E73B1826F441498D00CCB6CA1428E",
+      "size_bytes": 2302461
+    },
+    "datasets/processed/track2_adapted/track2_summary.json": {
+      "sha256": "62F80B907D477C8F16E54790813D2231DBAD20C9063F8F06B370407A8E439811",
+      "size_bytes": 4521
+    },
+    "results/master/EXPERIMENT_STATUS.csv": {
+      "sha256": "3735C6B68260D5778C688C2B1C6F6B957D95AEA19B48F1FB9A6D882CDE463BB4",
+      "size_bytes": 5165
+    },
+    "results/master/MASTER_COMPARISON_TABLE.md": {
+      "sha256": "B75CCF29CE5287D0AAD80D0B04681219F3BB2BF25AC82C4CB3423622CE20BD7B",
+      "size_bytes": 8724
+    },
+    "results/master/MASTER_RESULTS.csv": {
+      "sha256": "B23D35E634060D5D7B054BEDB20E96FCBA3B15AE4B2B61F4906DB595893F46DA",
+      "size_bytes": 30656
+    },
+    "results/master/MASTER_RESULTS.json": {
+      "sha256": "439761F27BB60D96BAEDA23920F81F9AE4DFC161316B0FC875B71C2FCE97E63B",
+      "size_bytes": 108824
+    },
+    "results/master/MASTER_RESULTS.xlsx": {
+      "sha256": "FB511138A79E1C887C3CD74529B44CC14267D7D4E915F89FE667C56A7FA9E33C",
+      "size_bytes": 86132
+    },
+    "results/master/PER_SEED_RESULTS.csv": {
+      "sha256": "947DBE9A87F4E2C199690A4F94B46298ADF4FDEA816CF945952B513FE7FECE9A",
+      "size_bytes": 93213
+    },
+    "results/master/RESULTS_DISCREPANCY_REPORT.md": {
+      "sha256": "05391E0C080B5EB97D6CBFC946E3CA6EE3DD5FA59950621F702F47F89FD5C19C",
+      "size_bytes": 1322
+    },
+    "results/master/RESULTS_PROVENANCE.csv": {
+      "sha256": "FFED20A02C56C2C2EDBF88175EA680BA137370EA969C306DFC6E2C599C98F60A",
+      "size_bytes": 3030
+    },
+    "contributions/anemone_done_prem/results/anemone_4_datasets_results.csv": {
+      "sha256": "E47016CE2F882057E99769D5F24EACC1A95CB9644E8EDF0B2B0BE5455AF31D83",
+      "size_bytes": 292
+    },
+    "contributions/anemone_done_prem/results/done_3_datasets_results.csv": {
+      "sha256": "C8AEAB8186F1AE0134D628FC0DF6B97173FF15A2C8FCBF9A59FEF53F76B47E39",
+      "size_bytes": 175
+    },
+    "contributions/anemone_done_prem/results/done_4_datasets_results.csv": {
+      "sha256": "23E701EFB2AB19DECF5B4899EFEB09F95BB12E59BC8502B2798FB50B4FE196D8",
+      "size_bytes": 240
+    },
+    "contributions/anemone_done_prem/results/exact_anemone_results.csv": {
+      "sha256": "DB1F922B8785B013BF05E8FAF968EA100CE3391AF83932F93692D38C4B1357FC",
+      "size_bytes": 184
+    },
+    "contributions/anemone_done_prem/results/prem_3_datasets_results.csv": {
+      "sha256": "36C3A6C84DC27376C12B61B3F204DD62811250BFF910D29C473251CDC022F1D3",
+      "size_bytes": 175
+    },
+    "contributions/anemone_done_prem/results/prem_4_datasets_results.csv": {
+      "sha256": "FA6A7E0977C217DD40ED922B210FE0A39BEB93F336EEBDFAB816EF6AA1FF0F61",
+      "size_bytes": 279
+    },
+    "contributions/anemone_done_prem/scripts/raw_data_utils.py": {
+      "sha256": "35C94C655AF21FE788779D490282DA905969CE1FEEE163BB67D2F0E4E20827BB",
+      "size_bytes": 2325
+    },
+    "contributions/anemone_done_prem/scripts/run_anemone_4_datasets.py": {
+      "sha256": "1E54630051164FFBC05047A5495CE81BBBDC26E8312B348D995CD6CB9A3A610B",
+      "size_bytes": 14878
+    },
+    "contributions/anemone_done_prem/scripts/run_done_3_datasets.py": {
+      "sha256": "E237BD619777F560B6348C4DC1AA3ACE9C2218A5F2F84A883A2309705099CB79",
+      "size_bytes": 4793
+    },
+    "contributions/anemone_done_prem/scripts/run_done_4_datasets.py": {
+      "sha256": "78C880286631E44646A83B32F97D9585813ED4D42C3947F6EBAC4FDF8D76032F",
+      "size_bytes": 9969
+    },
+    "contributions/anemone_done_prem/scripts/run_prem_3_datasets.py": {
+      "sha256": "1E0A0A6E748E048D984DA92942FF850C1308D39EEB161C790DA809D5ABD1C779",
+      "size_bytes": 4470
+    },
+    "contributions/anemone_done_prem/scripts/run_prem_4_datasets.py": {
+      "sha256": "93258B4CB22C245811D052C6ED6F2EE4EE9557048CFFE63DE430E48C584AE6B2",
+      "size_bytes": 12469
+    },
+    "contributions/anemone_done_prem/scripts/anemone_upstream_adapters/exact_anemone_fast.py": {
+      "sha256": "593BBF92FA08A320BD999D0AAA1F635EB8CAF4FB82F18148983E8EB72A653F42",
+      "size_bytes": 6284
+    },
+    "contributions/anemone_done_prem/scripts/anemone_upstream_adapters/run_3_datasets.py": {
+      "sha256": "E320B3BCADA916F5B3DC1AECB7CE5CA5D7058EA656CD1361BA570DF4BD3A7980",
+      "size_bytes": 7176
+    },
+    "baselines/animate/animate_sampler.py": {
+      "sha256": "7DD11DBDF952EB5BEF99AD4407AD3995E0E8D0EB8249977245B9DD4CE1EA30B7",
+      "size_bytes": 13670
+    },
+    "baselines/animate/generate_reports.py": {
+      "sha256": "5FAB9CA5A2A192A55AF83D3D5E52B46670897D0B53C045A9C58340FE1D612BE9",
+      "size_bytes": 14758
+    },
+    "baselines/animate/hardware_check.py": {
+      "sha256": "E8DEAC2445E48E1F4B9B1B3EE15E296C89C083894C0388B9692C7FCA99B10EA9",
+      "size_bytes": 3907
+    },
+    "baselines/animate/run_animate_gpu.py": {
+      "sha256": "59896C395CA02CFF8C9F41E741A0BF0C0B9A3CA6C6FA8C4912B4163800B026CC",
+      "size_bytes": 52969
+    },
+    "baselines/cola/cola_sampler.py": {
+      "sha256": "E6989564A772D527B57A8DCB2DC868E1B35EE804CA8A3D86C3EE17CC4CD68C33",
+      "size_bytes": 17778
+    },
+    "baselines/cola/generate_reports.py": {
+      "sha256": "76978EEFE999FA2275CBFF9191CED2D846B6F613BDE6C45D10A65D61122A4374",
+      "size_bytes": 14646
+    },
+    "baselines/cola/hardware_and_env_check.py": {
+      "sha256": "BD2A308693D0F8909BB3DB3240454FBCEA0FEE4AB2B0D3B1FC8F2E4D6496808C",
+      "size_bytes": 4149
+    },
+    "baselines/cola/run_cola_gpu.py": {
+      "sha256": "E8A8B938A8CC236252544EC14EE8C82F923C9F2AE215C5D6F38FA572F4D91978",
+      "size_bytes": 49765
+    },
+    "baselines/dominant/generate_reports.py": {
+      "sha256": "A6302CD4C20B1B0733380FE2489933790EEEB944D89EBFE5BB85DAE06D2EC5ED",
+      "size_bytes": 25761
+    },
+    "baselines/dominant/run_dominant_exact.py": {
+      "sha256": "AA0FD9A551121E4C9F95FE68230744AFBEFFDFF7DA736F8B92BD7CD5F21FEF19",
+      "size_bytes": 48691
+    },
+    "baselines/dominant/run_dominant_wikitalk_exact.py": {
+      "sha256": "BDA5C2F8FDE3B677E3E1E0D8BEE9D01D3722109C85830E9CF09173751C71EE80",
+      "size_bytes": 36423
+    },
+    "baselines/gadam/run_gadam.py": {
+      "sha256": "7913313013AFFFF1184F36B62BF122D9B2F49B206DEAB0E775FB53A24207674A",
+      "size_bytes": 10184
+    },
+    "baselines/gadam/run_gadam_wikitalk.py": {
+      "sha256": "2E743CF4C95361A11ADCD96863191985B02146FC8CC6D30C468A68EB568CFAB6",
+      "size_bytes": 9745
+    },
+    "baselines/gradate/run_gradate.py": {
+      "sha256": "50247BCF1F73BB710FFBD8AB8EA90D9889BB0BAE5233F130EDABD2B65617D2EF",
+      "size_bytes": 20186
+    },
+    "baselines/gradate/run_gradate_wikitalk.py": {
+      "sha256": "AF118D33EF5B15395BA1D09989642C33A95D6A3865A7C6B1295100A705256CD2",
+      "size_bytes": 15663
+    },
+    "baselines/nlgad/run_nlgad.py": {
+      "sha256": "4C04C8D15AB1EBF191913AE6AA47C6D9FF0B41A493D0C8091307770A4F5D5B79",
+      "size_bytes": 17420
+    },
+    "baselines/nlgad/run_nlgad_wikitalk.py": {
+      "sha256": "4670C7B67D2B05E7C2453F3D48FC5D90B547E08F7DFAE5DBAE6B7D04F5015C5A",
+      "size_bytes": 15243
+    },
+    "baselines/vgod/run_vgod.py": {
+      "sha256": "69B62CFE86FE11C6AF9E599C2DA9286575396782203C417741D26B475E8F4057",
+      "size_bytes": 8101
+    },
+    "baselines/vgod/run_vgod_wikitalk.py": {
+      "sha256": "49D8D2CAF656AFF7C297BEA730AA9D8F2E4359BAC065086995C17AC3EA6BEE61",
+      "size_bytes": 4032
+    },
+    "baselines/vgod/run_vgod_wikitalk_exact.py": {
+      "sha256": "ADBEB6C7589602FDF7C69394B08CC7A543FDA4FD90DA0A98DED0CB8D17B486D1",
+      "size_bytes": 27173
+    },
+    "baselines/vgod/verify_equivalence.py": {
+      "sha256": "5CDD936E97C9F45008DF561DD38EB3049FB3218C3C06A7011AD90FB7E5B5F50F",
+      "size_bytes": 5488
+    }
+  }
+}

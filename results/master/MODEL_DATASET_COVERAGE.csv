@@ -1,0 +1,9 @@
+Track,Dataset,Nodes,GADAM,GRADATE,NLGAD,VGOD,DOMINANT,CoLA,ANIMATE,ANEMONE,DONE,PREM,MoGTAE-v2
+Track 1,BlogCatalog (88K),88784,n=5,n=1,n=1,n=1,n=5,n=5,n=5,n=5,n=5,n=5,Pending
+Track 1,Email-Enron,36692,n=15,n=1,n=1,n=5,n=15,n=15,n=15,n=15,n=15,n=15,Pending
+Track 1,Epinions,131828,n=5,n=1,n=1,n=3,n=5,n=5,n=5,n=5,n=5,n=5,Pending
+Track 1,Wiki-Talk,2394385,n=3,n=1,n=1,n=1,n=1,n=1,n=1†,n=1,n=1,n=1,Pending
+Track 2,BlogCatalog_5K,5196,n=15,n=2,n=2,n=15,n=3,n=3,n=1,n=3,n=3,n=3,Pending
+Track 2,Books,1418,n=15,n=5,n=5,n=15,n=15,n=15,n=3,n=15,n=15,n=15,Pending
+Track 2,Disney,124,n=15,n=15,n=15,n=15,n=15,n=15,n=5,n=15,n=15,n=15,Pending
+Track 2,Reddit,10984,n=15,n=1,n=1,n=15,n=15,n=3,n=1,n=15,n=15,n=15,Pending

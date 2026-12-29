@@ -1,0 +1,8 @@
+track: Track 2
+description: "Attributed graph anomaly detection benchmarks extracted from GADAM/data/data.rar."
+source_archive: local_archive/upstream_repos/GADAM/data/data.rar
+datasets:
+  - blogcatalog-5k   # PyGOD synthetic injected
+  - books            # Organic real-world
+  - disney           # Organic real-world
+  - reddit           # Organic real-world

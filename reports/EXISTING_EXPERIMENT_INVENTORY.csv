@@ -1,0 +1,110 @@
+source_suite,track,dataset_id,model_family,model_variant,status,successful_runs,auroc_mean,protocol_compatible,action
+official_benchmark,Track 1,blogcatalog-88k,gadam,upstream,Completed,5,0.5242983253159732,YES,PRESERVE_SKIP
+official_benchmark,Track 1,blogcatalog-88k,gradate,upstream+csr,Completed,1,0.8507917850685267,YES,PRESERVE_SKIP
+official_benchmark,Track 1,blogcatalog-88k,nlgad,upstream+csr,Completed,1,0.8982971441279086,YES,PRESERVE_SKIP
+official_benchmark,Track 1,blogcatalog-88k,vgod,upstream+exact-memmap,Completed,1,0.5845953305339865,YES,PRESERVE_SKIP
+official_benchmark,Track 1,blogcatalog-88k,dominant,upstream+exact-csr-ooc,Completed,5,0.8406318,YES,PRESERVE_SKIP
+official_benchmark,Track 1,blogcatalog-88k,cola,upstream+gpu-csr-rwr,Completed,5,0.9492220431685596,YES,PRESERVE_SKIP
+official_benchmark,Track 1,blogcatalog-88k,animate,upstream+gpu-csr-apsp,Completed,5,0.6404157379303803,YES,PRESERVE_SKIP
+official_planned,Track 1,blogcatalog-88k,mogtae-v2,pending,Pending integration,0,,N/A,PENDING_MOGTAE
+official_benchmark,Track 1,email-enron,gadam,upstream,Completed,15,0.8043713704798487,YES,PRESERVE_SKIP
+official_benchmark,Track 1,email-enron,gradate,upstream+csr,Completed,1,0.9494783726499456,YES,PRESERVE_SKIP
+official_benchmark,Track 1,email-enron,nlgad,upstream+csr,Completed,1,0.9437630040443616,YES,PRESERVE_SKIP
+official_benchmark,Track 1,email-enron,vgod,upstream+exact-memmap,Completed,5,0.7216956458768108,YES,PRESERVE_SKIP
+official_benchmark,Track 1,email-enron,dominant,upstream+exact-csr-ooc,Completed,15,0.8714514,YES,PRESERVE_SKIP
+official_benchmark,Track 1,email-enron,cola,upstream+gpu-csr-rwr,Completed,15,0.9831238829884452,YES,PRESERVE_SKIP
+official_benchmark,Track 1,email-enron,animate,upstream+gpu-csr-apsp,Completed,15,0.7013373082042242,YES,PRESERVE_SKIP
+official_planned,Track 1,email-enron,mogtae-v2,pending,Pending integration,0,,N/A,PENDING_MOGTAE
+official_benchmark,Track 1,epinions,gadam,upstream,Completed,5,0.6765006633960262,YES,PRESERVE_SKIP
+official_benchmark,Track 1,epinions,gradate,upstream+csr,Completed,1,0.9150010677493948,YES,PRESERVE_SKIP
+official_benchmark,Track 1,epinions,nlgad,upstream+csr,Completed,1,0.9246622294268588,YES,PRESERVE_SKIP
+official_benchmark,Track 1,epinions,vgod,upstream+exact-memmap,Completed,3,0.7397900790574155,YES,PRESERVE_SKIP
+official_benchmark,Track 1,epinions,dominant,upstream+exact-csr-ooc,Completed,5,0.8557472,YES,PRESERVE_SKIP
+official_benchmark,Track 1,epinions,cola,upstream+gpu-csr-rwr,Completed,5,0.9654406069994996,YES,PRESERVE_SKIP
+official_benchmark,Track 1,epinions,animate,upstream+gpu-csr-apsp,Completed,5,0.802980554498897,YES,PRESERVE_SKIP
+official_planned,Track 1,epinions,mogtae-v2,pending,Pending integration,0,,N/A,PENDING_MOGTAE
+official_benchmark,Track 1,wiki-talk,gadam,upstream,Completed,3,0.6152638540240397,YES,PRESERVE_SKIP
+official_benchmark,Track 1,wiki-talk,gradate,upstream+csr,Completed,1,0.8810671585075809,YES,PRESERVE_SKIP
+official_benchmark,Track 1,wiki-talk,nlgad,upstream+csr,Completed,1,0.8730513082546809,YES,PRESERVE_SKIP
+official_benchmark,Track 1,wiki-talk,vgod,upstream+exact-memmap,Completed,1,0.730538239902399,YES,PRESERVE_SKIP
+official_benchmark,Track 1,wiki-talk,dominant,upstream+exact-csr-ooc,Completed,1,0.93965,YES,PRESERVE_SKIP
+official_benchmark,Track 1,wiki-talk,cola,upstream+gpu-csr-rwr,Completed,1,0.995510385323608,YES,PRESERVE_SKIP
+official_benchmark,Track 1,wiki-talk,animate,upstream+gpu-csr-apsp,Completed,1,0.5380176977589269,YES,PRESERVE_SKIP
+official_planned,Track 1,wiki-talk,mogtae-v2,pending,Pending integration,0,,N/A,PENDING_MOGTAE
+official_benchmark,Track 2,blogcatalog-5k,gadam,upstream,Completed,15,0.7552281908133623,YES,PRESERVE_SKIP
+official_benchmark,Track 2,blogcatalog-5k,gradate,upstream+csr,Completed,2,0.619802559912854,YES,PRESERVE_SKIP
+official_benchmark,Track 2,blogcatalog-5k,nlgad,upstream+csr,Completed,2,0.651833809912854,YES,PRESERVE_SKIP
+official_benchmark,Track 2,blogcatalog-5k,vgod,upstream+exact-memmap,Completed,15,0.6274216594045025,YES,PRESERVE_SKIP
+official_planned,Track 2,blogcatalog-5k,dominant,upstream+exact-csr-ooc,N/E — Not executed,0,,N/A,EXECUTE_CANONICAL
+official_planned,Track 2,blogcatalog-5k,cola,upstream+gpu-csr-rwr,N/E — Not executed,0,,N/A,EXECUTE_CANONICAL
+official_planned,Track 2,blogcatalog-5k,animate,upstream+gpu-csr-apsp,N/E — Not executed,0,,N/A,EXECUTE_CANONICAL
+official_planned,Track 2,blogcatalog-5k,mogtae-v2,pending,Pending integration,0,,N/A,PENDING_MOGTAE
+official_benchmark,Track 2,books,gadam,upstream,Completed,15,0.5984352517985612,YES,PRESERVE_SKIP
+official_benchmark,Track 2,books,gradate,upstream+csr,Completed,5,0.5107348406988695,YES,PRESERVE_SKIP
+official_benchmark,Track 2,books,nlgad,upstream+csr,Completed,5,0.4710688591983555,YES,PRESERVE_SKIP
+official_benchmark,Track 2,books,vgod,upstream+exact-memmap,Completed,15,0.3561133949982871,YES,PRESERVE_SKIP
+official_planned,Track 2,books,dominant,upstream+exact-csr-ooc,N/E — Not executed,0,,N/A,EXECUTE_CANONICAL
+official_planned,Track 2,books,cola,upstream+gpu-csr-rwr,N/E — Not executed,0,,N/A,EXECUTE_CANONICAL
+official_planned,Track 2,books,animate,upstream+gpu-csr-apsp,N/E — Not executed,0,,N/A,EXECUTE_CANONICAL
+official_planned,Track 2,books,mogtae-v2,pending,Pending integration,0,,N/A,PENDING_MOGTAE
+official_benchmark,Track 2,disney,gadam,upstream,Completed,15,0.7660075329566854,YES,PRESERVE_SKIP
+official_benchmark,Track 2,disney,gradate,upstream+csr,Completed,15,0.4983992467043315,YES,PRESERVE_SKIP
+official_benchmark,Track 2,disney,nlgad,upstream+csr,Completed,15,0.4407721280602636,YES,PRESERVE_SKIP
+official_benchmark,Track 2,disney,vgod,upstream+exact-memmap,Completed,15,0.3060263653483991,YES,PRESERVE_SKIP
+official_planned,Track 2,disney,dominant,upstream+exact-csr-ooc,N/E — Not executed,0,,N/A,EXECUTE_CANONICAL
+official_planned,Track 2,disney,cola,upstream+gpu-csr-rwr,N/E — Not executed,0,,N/A,EXECUTE_CANONICAL
+official_planned,Track 2,disney,animate,upstream+gpu-csr-apsp,N/E — Not executed,0,,N/A,EXECUTE_CANONICAL
+official_planned,Track 2,disney,mogtae-v2,pending,Pending integration,0,,N/A,PENDING_MOGTAE
+official_benchmark,Track 2,reddit,gadam,upstream,Completed,15,0.5800830702649143,YES,PRESERVE_SKIP
+official_benchmark,Track 2,reddit,gradate,upstream+csr,Completed,1,0.5584233186865896,YES,PRESERVE_SKIP
+official_benchmark,Track 2,reddit,nlgad,upstream+csr,Completed,1,0.5367614742261568,YES,PRESERVE_SKIP
+official_benchmark,Track 2,reddit,vgod,upstream+exact-memmap,Completed,15,0.5513029563503704,YES,PRESERVE_SKIP
+official_planned,Track 2,reddit,dominant,upstream+exact-csr-ooc,N/E — Not executed,0,,N/A,EXECUTE_CANONICAL
+official_planned,Track 2,reddit,cola,upstream+gpu-csr-rwr,N/E — Not executed,0,,N/A,EXECUTE_CANONICAL
+official_planned,Track 2,reddit,animate,upstream+gpu-csr-apsp,N/E — Not executed,0,,N/A,EXECUTE_CANONICAL
+official_planned,Track 2,reddit,mogtae-v2,pending,Pending integration,0,,N/A,PENDING_MOGTAE
+independent_4g_custom_inj,Track 1 (custom),BlogCatalog,anemone,ANEMONE-Enhanced,Completed (Historical Independent),1,81.73%,NO,ARCHIVE_HISTORICAL_AND_RERUN_CANONICAL
+independent_4g_custom_inj,Track 1 (custom),Epinions,anemone,ANEMONE-Enhanced,Completed (Historical Independent),1,83.67%,NO,ARCHIVE_HISTORICAL_AND_RERUN_CANONICAL
+independent_4g_custom_inj,Track 1 (custom),WikiTalk,anemone,ANEMONE-Enhanced,Completed (Historical Independent),1,88.22%,NO,ARCHIVE_HISTORICAL_AND_RERUN_CANONICAL
+independent_4g_custom_inj,Track 1 (custom),Email,anemone,ANEMONE-Enhanced,Completed (Historical Independent),1,86.29%,NO,ARCHIVE_HISTORICAL_AND_RERUN_CANONICAL
+independent_4g_custom_inj,Track 1 (custom),BlogCatalog,done,DONE,Completed (Historical Independent),1,82.24%,NO,ARCHIVE_HISTORICAL_AND_RERUN_CANONICAL
+independent_4g_custom_inj,Track 1 (custom),Epinions,done,DONE,Completed (Historical Independent),1,82.11%,NO,ARCHIVE_HISTORICAL_AND_RERUN_CANONICAL
+independent_4g_custom_inj,Track 1 (custom),WikiTalk,done,DONE,Completed (Historical Independent),1,97.78%,NO,ARCHIVE_HISTORICAL_AND_RERUN_CANONICAL
+independent_4g_custom_inj,Track 1 (custom),Email,done,DONE,Completed (Historical Independent),1,74.53%,NO,ARCHIVE_HISTORICAL_AND_RERUN_CANONICAL
+independent_4g_custom_inj,Track 1 (custom),BlogCatalog,prem,PREM-Enhanced,Completed (Historical Independent),1,82.64%,NO,ARCHIVE_HISTORICAL_AND_RERUN_CANONICAL
+independent_4g_custom_inj,Track 1 (custom),Epinions,prem,PREM-Enhanced,Completed (Historical Independent),1,87.83%,NO,ARCHIVE_HISTORICAL_AND_RERUN_CANONICAL
+independent_4g_custom_inj,Track 1 (custom),WikiTalk,prem,PREM-Enhanced,Completed (Historical Independent),1,91.19%,NO,ARCHIVE_HISTORICAL_AND_RERUN_CANONICAL
+independent_4g_custom_inj,Track 1 (custom),Email,prem,PREM-Enhanced,Completed (Historical Independent),1,80.42%,NO,ARCHIVE_HISTORICAL_AND_RERUN_CANONICAL
+independent_3g_pt,Track 2 (.pt),Disney,anemone,ANEMONE,Completed (Historical Independent),1,43.93%,NO,ARCHIVE_HISTORICAL_AND_RERUN_CANONICAL
+independent_3g_pt,Track 2 (.pt),Books,anemone,ANEMONE,Completed (Historical Independent),1,53.67%,NO,ARCHIVE_HISTORICAL_AND_RERUN_CANONICAL
+independent_3g_pt,Track 2 (.pt),Reddit,anemone,ANEMONE,Completed (Historical Independent),1,49.63%,NO,ARCHIVE_HISTORICAL_AND_RERUN_CANONICAL
+independent_3g_pt,Track 2 (.pt),Disney,done,DONE,Completed (Historical Independent),1,58.33%,NO,ARCHIVE_HISTORICAL_AND_RERUN_CANONICAL
+independent_3g_pt,Track 2 (.pt),Books,done,DONE,Completed (Historical Independent),1,53.72%,NO,ARCHIVE_HISTORICAL_AND_RERUN_CANONICAL
+independent_3g_pt,Track 2 (.pt),Reddit,done,DONE,Completed (Historical Independent),1,54.59%,NO,ARCHIVE_HISTORICAL_AND_RERUN_CANONICAL
+independent_3g_pt,Track 2 (.pt),Disney,prem,PREM,Completed (Historical Independent),1,56.92%,NO,ARCHIVE_HISTORICAL_AND_RERUN_CANONICAL
+independent_3g_pt,Track 2 (.pt),Books,prem,PREM,Completed (Historical Independent),1,56.57%,NO,ARCHIVE_HISTORICAL_AND_RERUN_CANONICAL
+independent_3g_pt,Track 2 (.pt),Reddit,prem,PREM,Completed (Historical Independent),1,57.50%,NO,ARCHIVE_HISTORICAL_AND_RERUN_CANONICAL
+planned_canonical_integration,Track 1,blogcatalog-88k,anemone,ANEMONE-Enhanced,Missing (Canonical),0,,TARGET,EXECUTE_CANONICAL
+planned_canonical_integration,Track 1,blogcatalog-88k,done,DONE (ExactDONENet),Missing (Canonical),0,,TARGET,EXECUTE_CANONICAL
+planned_canonical_integration,Track 1,blogcatalog-88k,prem,PREM-Enhanced,Missing (Canonical),0,,TARGET,EXECUTE_CANONICAL
+planned_canonical_integration,Track 1,email-enron,anemone,ANEMONE-Enhanced,Missing (Canonical),0,,TARGET,EXECUTE_CANONICAL
+planned_canonical_integration,Track 1,email-enron,done,DONE (ExactDONENet),Missing (Canonical),0,,TARGET,EXECUTE_CANONICAL
+planned_canonical_integration,Track 1,email-enron,prem,PREM-Enhanced,Missing (Canonical),0,,TARGET,EXECUTE_CANONICAL
+planned_canonical_integration,Track 1,epinions,anemone,ANEMONE-Enhanced,Missing (Canonical),0,,TARGET,EXECUTE_CANONICAL
+planned_canonical_integration,Track 1,epinions,done,DONE (ExactDONENet),Missing (Canonical),0,,TARGET,EXECUTE_CANONICAL
+planned_canonical_integration,Track 1,epinions,prem,PREM-Enhanced,Missing (Canonical),0,,TARGET,EXECUTE_CANONICAL
+planned_canonical_integration,Track 1,wiki-talk,anemone,ANEMONE-Enhanced,Missing (Canonical),0,,TARGET,EXECUTE_CANONICAL
+planned_canonical_integration,Track 1,wiki-talk,done,DONE (ExactDONENet),Missing (Canonical),0,,TARGET,EXECUTE_CANONICAL
+planned_canonical_integration,Track 1,wiki-talk,prem,PREM-Enhanced,Missing (Canonical),0,,TARGET,EXECUTE_CANONICAL
+planned_canonical_integration,Track 2,blogcatalog-5k,anemone,ANEMONE-Approx (ExactANEMONE),Missing (Canonical),0,,TARGET,EXECUTE_CANONICAL
+planned_canonical_integration,Track 2,blogcatalog-5k,done,DONE (ExactDONENet),Missing (Canonical),0,,TARGET,EXECUTE_CANONICAL
+planned_canonical_integration,Track 2,blogcatalog-5k,prem,PREM (ExactPREMNet),Missing (Canonical),0,,TARGET,EXECUTE_CANONICAL
+planned_canonical_integration,Track 2,books,anemone,ANEMONE-Approx (ExactANEMONE),Missing (Canonical),0,,TARGET,EXECUTE_CANONICAL
+planned_canonical_integration,Track 2,books,done,DONE (ExactDONENet),Missing (Canonical),0,,TARGET,EXECUTE_CANONICAL
+planned_canonical_integration,Track 2,books,prem,PREM (ExactPREMNet),Missing (Canonical),0,,TARGET,EXECUTE_CANONICAL
+planned_canonical_integration,Track 2,disney,anemone,ANEMONE-Approx (ExactANEMONE),Missing (Canonical),0,,TARGET,EXECUTE_CANONICAL
+planned_canonical_integration,Track 2,disney,done,DONE (ExactDONENet),Missing (Canonical),0,,TARGET,EXECUTE_CANONICAL
+planned_canonical_integration,Track 2,disney,prem,PREM (ExactPREMNet),Missing (Canonical),0,,TARGET,EXECUTE_CANONICAL
+planned_canonical_integration,Track 2,reddit,anemone,ANEMONE-Approx (ExactANEMONE),Missing (Canonical),0,,TARGET,EXECUTE_CANONICAL
+planned_canonical_integration,Track 2,reddit,done,DONE (ExactDONENet),Missing (Canonical),0,,TARGET,EXECUTE_CANONICAL
+planned_canonical_integration,Track 2,reddit,prem,PREM (ExactPREMNet),Missing (Canonical),0,,TARGET,EXECUTE_CANONICAL

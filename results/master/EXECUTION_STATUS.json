@@ -1,0 +1,629 @@
+{
+  "generated_at": "2026-12-29T02:03:39",
+  "summary": {
+    "baseline_model_families": 10,
+    "executed_model_dataset_cells": 80,
+    "target_baseline_cells": 80,
+    "total_per_seed_runs": 606,
+    "datasets_count": 8,
+    "duplicate_runs_removed": 0
+  },
+  "cells": [
+    {
+      "track": "Track 1",
+      "dataset_id": "blogcatalog-88k",
+      "model_id": "gadam",
+      "status": "Completed",
+      "successful_runs": 5
+    },
+    {
+      "track": "Track 1",
+      "dataset_id": "blogcatalog-88k",
+      "model_id": "gradate",
+      "status": "Completed",
+      "successful_runs": 1
+    },
+    {
+      "track": "Track 1",
+      "dataset_id": "blogcatalog-88k",
+      "model_id": "nlgad",
+      "status": "Completed",
+      "successful_runs": 1
+    },
+    {
+      "track": "Track 1",
+      "dataset_id": "blogcatalog-88k",
+      "model_id": "vgod",
+      "status": "Completed",
+      "successful_runs": 1
+    },
+    {
+      "track": "Track 1",
+      "dataset_id": "blogcatalog-88k",
+      "model_id": "dominant",
+      "status": "Completed",
+      "successful_runs": 5
+    },
+    {
+      "track": "Track 1",
+      "dataset_id": "blogcatalog-88k",
+      "model_id": "cola",
+      "status": "Completed",
+      "successful_runs": 5
+    },
+    {
+      "track": "Track 1",
+      "dataset_id": "blogcatalog-88k",
+      "model_id": "animate",
+      "status": "Completed",
+      "successful_runs": 5
+    },
+    {
+      "track": "Track 1",
+      "dataset_id": "blogcatalog-88k",
+      "model_id": "anemone",
+      "status": "Completed",
+      "successful_runs": 5
+    },
+    {
+      "track": "Track 1",
+      "dataset_id": "blogcatalog-88k",
+      "model_id": "done",
+      "status": "Completed",
+      "successful_runs": 5
+    },
+    {
+      "track": "Track 1",
+      "dataset_id": "blogcatalog-88k",
+      "model_id": "prem",
+      "status": "Completed",
+      "successful_runs": 5
+    },
+    {
+      "track": "Track 1",
+      "dataset_id": "blogcatalog-88k",
+      "model_id": "mogtae-v2",
+      "status": "Pending integration",
+      "successful_runs": 0
+    },
+    {
+      "track": "Track 1",
+      "dataset_id": "email-enron",
+      "model_id": "gadam",
+      "status": "Completed",
+      "successful_runs": 15
+    },
+    {
+      "track": "Track 1",
+      "dataset_id": "email-enron",
+      "model_id": "gradate",
+      "status": "Completed",
+      "successful_runs": 1
+    },
+    {
+      "track": "Track 1",
+      "dataset_id": "email-enron",
+      "model_id": "nlgad",
+      "status": "Completed",
+      "successful_runs": 1
+    },
+    {
+      "track": "Track 1",
+      "dataset_id": "email-enron",
+      "model_id": "vgod",
+      "status": "Completed",
+      "successful_runs": 5
+    },
+    {
+      "track": "Track 1",
+      "dataset_id": "email-enron",
+      "model_id": "dominant",
+      "status": "Completed",
+      "successful_runs": 15
+    },
+    {
+      "track": "Track 1",
+      "dataset_id": "email-enron",
+      "model_id": "cola",
+      "status": "Completed",
+      "successful_runs": 15
+    },
+    {
+      "track": "Track 1",
+      "dataset_id": "email-enron",
+      "model_id": "animate",
+      "status": "Completed",
+      "successful_runs": 15
+    },
+    {
+      "track": "Track 1",
+      "dataset_id": "email-enron",
+      "model_id": "anemone",
+      "status": "Completed",
+      "successful_runs": 15
+    },
+    {
+      "track": "Track 1",
+      "dataset_id": "email-enron",
+      "model_id": "done",
+      "status": "Completed",
+      "successful_runs": 15
+    },
+    {
+      "track": "Track 1",
+      "dataset_id": "email-enron",
+      "model_id": "prem",
+      "status": "Completed",
+      "successful_runs": 15
+    },
+    {
+      "track": "Track 1",
+      "dataset_id": "email-enron",
+      "model_id": "mogtae-v2",
+      "status": "Pending integration",
+      "successful_runs": 0
+    },
+    {
+      "track": "Track 1",
+      "dataset_id": "epinions",
+      "model_id": "gadam",
+      "status": "Completed",
+      "successful_runs": 5
+    },
+    {
+      "track": "Track 1",
+      "dataset_id": "epinions",
+      "model_id": "gradate",
+      "status": "Completed",
+      "successful_runs": 1
+    },
+    {
+      "track": "Track 1",
+      "dataset_id": "epinions",
+      "model_id": "nlgad",
+      "status": "Completed",
+      "successful_runs": 1
+    },
+    {
+      "track": "Track 1",
+      "dataset_id": "epinions",
+      "model_id": "vgod",
+      "status": "Completed",
+      "successful_runs": 3
+    },
+    {
+      "track": "Track 1",
+      "dataset_id": "epinions",
+      "model_id": "dominant",
+      "status": "Completed",
+      "successful_runs": 5
+    },
+    {
+      "track": "Track 1",
+      "dataset_id": "epinions",
+      "model_id": "cola",
+      "status": "Completed",
+      "successful_runs": 5
+    },
+    {
+      "track": "Track 1",
+      "dataset_id": "epinions",
+      "model_id": "animate",
+      "status": "Completed",
+      "successful_runs": 5
+    },
+    {
+      "track": "Track 1",
+      "dataset_id": "epinions",
+      "model_id": "anemone",
+      "status": "Completed",
+      "successful_runs": 5
+    },
+    {
+      "track": "Track 1",
+      "dataset_id": "epinions",
+      "model_id": "done",
+      "status": "Completed",
+      "successful_runs": 5
+    },
+    {
+      "track": "Track 1",
+      "dataset_id": "epinions",
+      "model_id": "prem",
+      "status": "Completed",
+      "successful_runs": 5
+    },
+    {
+      "track": "Track 1",
+      "dataset_id": "epinions",
+      "model_id": "mogtae-v2",
+      "status": "Pending integration",
+      "successful_runs": 0
+    },
+    {
+      "track": "Track 1",
+      "dataset_id": "wiki-talk",
+      "model_id": "gadam",
+      "status": "Completed",
+      "successful_runs": 3
+    },
+    {
+      "track": "Track 1",
+      "dataset_id": "wiki-talk",
+      "model_id": "gradate",
+      "status": "Completed",
+      "successful_runs": 1
+    },
+    {
+      "track": "Track 1",
+      "dataset_id": "wiki-talk",
+      "model_id": "nlgad",
+      "status": "Completed",
+      "successful_runs": 1
+    },
+    {
+      "track": "Track 1",
+      "dataset_id": "wiki-talk",
+      "model_id": "vgod",
+      "status": "Completed",
+      "successful_runs": 1
+    },
+    {
+      "track": "Track 1",
+      "dataset_id": "wiki-talk",
+      "model_id": "dominant",
+      "status": "Completed",
+      "successful_runs": 1
+    },
+    {
+      "track": "Track 1",
+      "dataset_id": "wiki-talk",
+      "model_id": "cola",
+      "status": "Completed",
+      "successful_runs": 1
+    },
+    {
+      "track": "Track 1",
+      "dataset_id": "wiki-talk",
+      "model_id": "animate",
+      "status": "Completed",
+      "successful_runs": 1
+    },
+    {
+      "track": "Track 1",
+      "dataset_id": "wiki-talk",
+      "model_id": "anemone",
+      "status": "Completed",
+      "successful_runs": 1
+    },
+    {
+      "track": "Track 1",
+      "dataset_id": "wiki-talk",
+      "model_id": "done",
+      "status": "Completed",
+      "successful_runs": 1
+    },
+    {
+      "track": "Track 1",
+      "dataset_id": "wiki-talk",
+      "model_id": "prem",
+      "status": "Completed",
+      "successful_runs": 1
+    },
+    {
+      "track": "Track 1",
+      "dataset_id": "wiki-talk",
+      "model_id": "mogtae-v2",
+      "status": "Pending integration",
+      "successful_runs": 0
+    },
+    {
+      "track": "Track 2",
+      "dataset_id": "blogcatalog-5k",
+      "model_id": "gadam",
+      "status": "Completed",
+      "successful_runs": 15
+    },
+    {
+      "track": "Track 2",
+      "dataset_id": "blogcatalog-5k",
+      "model_id": "gradate",
+      "status": "Completed",
+      "successful_runs": 2
+    },
+    {
+      "track": "Track 2",
+      "dataset_id": "blogcatalog-5k",
+      "model_id": "nlgad",
+      "status": "Completed",
+      "successful_runs": 2
+    },
+    {
+      "track": "Track 2",
+      "dataset_id": "blogcatalog-5k",
+      "model_id": "vgod",
+      "status": "Completed",
+      "successful_runs": 15
+    },
+    {
+      "track": "Track 2",
+      "dataset_id": "blogcatalog-5k",
+      "model_id": "dominant",
+      "status": "Completed",
+      "successful_runs": 3
+    },
+    {
+      "track": "Track 2",
+      "dataset_id": "blogcatalog-5k",
+      "model_id": "cola",
+      "status": "Completed",
+      "successful_runs": 3
+    },
+    {
+      "track": "Track 2",
+      "dataset_id": "blogcatalog-5k",
+      "model_id": "animate",
+      "status": "Completed",
+      "successful_runs": 1
+    },
+    {
+      "track": "Track 2",
+      "dataset_id": "blogcatalog-5k",
+      "model_id": "anemone",
+      "status": "Completed",
+      "successful_runs": 3
+    },
+    {
+      "track": "Track 2",
+      "dataset_id": "blogcatalog-5k",
+      "model_id": "done",
+      "status": "Completed",
+      "successful_runs": 3
+    },
+    {
+      "track": "Track 2",
+      "dataset_id": "blogcatalog-5k",
+      "model_id": "prem",
+      "status": "Completed",
+      "successful_runs": 3
+    },
+    {
+      "track": "Track 2",
+      "dataset_id": "blogcatalog-5k",
+      "model_id": "mogtae-v2",
+      "status": "Pending integration",
+      "successful_runs": 0
+    },
+    {
+      "track": "Track 2",
+      "dataset_id": "books",
+      "model_id": "gadam",
+      "status": "Completed",
+      "successful_runs": 15
+    },
+    {
+      "track": "Track 2",
+      "dataset_id": "books",
+      "model_id": "gradate",
+      "status": "Completed",
+      "successful_runs": 5
+    },
+    {
+      "track": "Track 2",
+      "dataset_id": "books",
+      "model_id": "nlgad",
+      "status": "Completed",
+      "successful_runs": 5
+    },
+    {
+      "track": "Track 2",
+      "dataset_id": "books",
+      "model_id": "vgod",
+      "status": "Completed",
+      "successful_runs": 15
+    },
+    {
+      "track": "Track 2",
+      "dataset_id": "books",
+      "model_id": "dominant",
+      "status": "Completed",
+      "successful_runs": 15
+    },
+    {
+      "track": "Track 2",
+      "dataset_id": "books",
+      "model_id": "cola",
+      "status": "Completed",
+      "successful_runs": 15
+    },
+    {
+      "track": "Track 2",
+      "dataset_id": "books",
+      "model_id": "animate",
+      "status": "Completed",
+      "successful_runs": 3
+    },
+    {
+      "track": "Track 2",
+      "dataset_id": "books",
+      "model_id": "anemone",
+      "status": "Completed",
+      "successful_runs": 15
+    },
+    {
+      "track": "Track 2",
+      "dataset_id": "books",
+      "model_id": "done",
+      "status": "Completed",
+      "successful_runs": 15
+    },
+    {
+      "track": "Track 2",
+      "dataset_id": "books",
+      "model_id": "prem",
+      "status": "Completed",
+      "successful_runs": 15
+    },
+    {
+      "track": "Track 2",
+      "dataset_id": "books",
+      "model_id": "mogtae-v2",
+      "status": "Pending integration",
+      "successful_runs": 0
+    },
+    {
+      "track": "Track 2",
+      "dataset_id": "disney",
+      "model_id": "gadam",
+      "status": "Completed",
+      "successful_runs": 15
+    },
+    {
+      "track": "Track 2",
+      "dataset_id": "disney",
+      "model_id": "gradate",
+      "status": "Completed",
+      "successful_runs": 15
+    },
+    {
+      "track": "Track 2",
+      "dataset_id": "disney",
+      "model_id": "nlgad",
+      "status": "Completed",
+      "successful_runs": 15
+    },
+    {
+      "track": "Track 2",
+      "dataset_id": "disney",
+      "model_id": "vgod",
+      "status": "Completed",
+      "successful_runs": 15
+    },
+    {
+      "track": "Track 2",
+      "dataset_id": "disney",
+      "model_id": "dominant",
+      "status": "Completed",
+      "successful_runs": 15
+    },
+    {
+      "track": "Track 2",
+      "dataset_id": "disney",
+      "model_id": "cola",
+      "status": "Completed",
+      "successful_runs": 15
+    },
+    {
+      "track": "Track 2",
+      "dataset_id": "disney",
+      "model_id": "animate",
+      "status": "Completed",
+      "successful_runs": 5
+    },
+    {
+      "track": "Track 2",
+      "dataset_id": "disney",
+      "model_id": "anemone",
+      "status": "Completed",
+      "successful_runs": 15
+    },
+    {
+      "track": "Track 2",
+      "dataset_id": "disney",
+      "model_id": "done",
+      "status": "Completed",
+      "successful_runs": 15
+    },
+    {
+      "track": "Track 2",
+      "dataset_id": "disney",
+      "model_id": "prem",
+      "status": "Completed",
+      "successful_runs": 15
+    },
+    {
+      "track": "Track 2",
+      "dataset_id": "disney",
+      "model_id": "mogtae-v2",
+      "status": "Pending integration",
+      "successful_runs": 0
+    },
+    {
+      "track": "Track 2",
+      "dataset_id": "reddit",
+      "model_id": "gadam",
+      "status": "Completed",
+      "successful_runs": 15
+    },
+    {
+      "track": "Track 2",
+      "dataset_id": "reddit",
+      "model_id": "gradate",
+      "status": "Completed",
+      "successful_runs": 1
+    },
+    {
+      "track": "Track 2",
+      "dataset_id": "reddit",
+      "model_id": "nlgad",
+      "status": "Completed",
+      "successful_runs": 1
+    },
+    {
+      "track": "Track 2",
+      "dataset_id": "reddit",
+      "model_id": "vgod",
+      "status": "Completed",
+      "successful_runs": 15
+    },
+    {
+      "track": "Track 2",
+      "dataset_id": "reddit",
+      "model_id": "dominant",
+      "status": "Completed",
+      "successful_runs": 15
+    },
+    {
+      "track": "Track 2",
+      "dataset_id": "reddit",
+      "model_id": "cola",
+      "status": "Completed",
+      "successful_runs": 3
+    },
+    {
+      "track": "Track 2",
+      "dataset_id": "reddit",
+      "model_id": "animate",
+      "status": "Completed",
+      "successful_runs": 1
+    },
+    {
+      "track": "Track 2",
+      "dataset_id": "reddit",
+      "model_id": "anemone",
+      "status": "Completed",
+      "successful_runs": 15
+    },
+    {
+      "track": "Track 2",
+      "dataset_id": "reddit",
+      "model_id": "done",
+      "status": "Completed",
+      "successful_runs": 15
+    },
+    {
+      "track": "Track 2",
+      "dataset_id": "reddit",
+      "model_id": "prem",
+      "status": "Completed",
+      "successful_runs": 15
+    },
+    {
+      "track": "Track 2",
+      "dataset_id": "reddit",
+      "model_id": "mogtae-v2",
+      "status": "Pending integration",
+      "successful_runs": 0
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+model_family: anemone
+display_name: ANEMONE
+variant_t1: ANEMONE-Enhanced (EnhancedANEMONENet)
+variant_t2: ANEMONE-Approx (ExactANEMONE)
+upstream_reference: https://github.com/GRAND-Lab/ANEMONE
+upstream_commit_note: f5558a424ead7a5d7d283433123845821eb93ff5
+origin: contributions/anemone_done_prem/
+distinct_from: ANIMATE (GraphMAE masked Graph Transformer)
+t1_hid_dim: 128
+t1_dropout: 0.15
+t1_alpha: 0.5
+t1_gamma: 0.4
+t1_recon_weight: 0.6
+t1_lr: 0.002
+t1_wd: 0.0001
+t1_wt_epochs: 18
+t1_eval_rounds: 5
+t2_hid_dim: 64
+t2_alpha: 0.8
+t2_lr: 0.001
+t2_wd: 0.0001
+t2_epochs_small: 120
+t2_epochs_large: 80
+t2_eval_rounds: 50

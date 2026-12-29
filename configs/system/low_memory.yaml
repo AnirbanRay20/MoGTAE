@@ -1,0 +1,5 @@
+mode: low_memory
+prefer_gpu: false
+sequential_jobs: true
+streaming_scores: true
+chunk_size: 65536

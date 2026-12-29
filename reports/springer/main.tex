@@ -1,0 +1,27 @@
+%% Springer-compatible LaTeX draft (venue not yet finalised) — Unified 10-Model Benchmark
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=2.0cm]{geometry}
+\usepackage{amsmath,amssymb,graphicx,booktabs,hyperref,cite}
+\title{A Unified Reproducible Benchmark of Ten Unsupervised Graph Anomaly Detection Families on Attributed Networks}
+\author{Anirban Ray$^{1}$ \and Anusmita Ray Chaudhuri$^{1}$ \and Ankan Ghosh$^{1}$ \and Abir Pramanick$^{1}$ \and Dr.~Amrita Namtirtha$^{1,*}$ \\[4pt]
+\small $^{1}$Department of Computer Science and Engineering, JIS College of Engineering, Kalyani, West Bengal, India \\
+\small $^{*}$Corresponding author: \texttt{amrita.namtirth@jiscollege.ac.in}}
+\date{December 2026 --- Draft (Proposed MoGTAE-v2 Pending Integration)}
+\begin{document}
+\maketitle
+\begin{abstract}
+We present a unified, reproducible benchmarking framework covering ten unsupervised graph anomaly detection families---GADAM, GRADATE, NLGAD, VGOD, DOMINANT, CoLA, ANIMATE, ANEMONE (Enhanced/Approx variants), DONE, and PREM (Enhanced/Exact variants)---across two canonical tracks comprising eight datasets (80/80 completed model--dataset cells, 606 verified per-seed runs, up to 2.39 million nodes). Historical independent collaborator experiments are preserved separately without protocol mixing, and the proposed MoGTAE-v2 architecture remains pending integration under \texttt{src/mogtae/}.
+\end{abstract}
+\noindent\textbf{Keywords:} Graph anomaly detection $\cdot$ Reproducibility $\cdot$ Benchmark $\cdot$ Unsupervised learning $\cdot$ Scalability
+\section{Unified Benchmark Results}
+\input{tables/track1_results.tex}
+\input{tables/track2_results.tex}
+\begin{figure*}[t]\centering
+\includegraphics[width=0.95\textwidth]{figures/pipeline_architecture.pdf}
+\caption{Unified ten-baseline benchmarking architecture and reserved MoGTAE-v2 integration lane.}
+\end{figure*}
+\section{Limitations and Pending Work}
+Training budgets, seed counts, and execution hardware (CPU vs.\ RTX 4050 GPU) vary across model--dataset cells; raw runtime ratios are not controlled speed benchmarks, and formal statistical significance tests are withheld. Proposed MoGTAE-v2 results, motif-mining ablations, and Hugging Face deployment remain pending integration.
+\bibliographystyle{unsrt}
+\bibliography{references}
+\end{document}

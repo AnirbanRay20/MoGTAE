@@ -1,0 +1,16 @@
+model_family: prem
+display_name: PREM
+variant_t1: PREM-Enhanced (EnhancedPREMNet)
+variant_t2: PREM (ExactPREMNet)
+origin: contributions/anemone_done_prem/
+t1_hid_dim: 128
+t1_dropout: 0.15
+t1_gamma: 0.4
+t1_recon_weight: 0.6
+t1_lr: 0.002
+t1_wd: 0.0001
+t1_wt_epochs: 18
+t2_hid_dim: 64
+t2_gamma: 0.5
+t2_lr: 0.001
+t2_wd: 0.0001

@@ -1,0 +1,3 @@
+mode: cpu
+prefer_gpu: false
+sequential_jobs: true

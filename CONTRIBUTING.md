@@ -1,21 +1,18 @@
 # Contributing to MoGTAE
 
-Thank you for contributing to **MoGTAE** (*Motif-Guided Graph Transformer Autoencoder*).
+Thank you for contributing to **MoGTAE** (*Motif-Guided Graph Transformer Autoencoder*). See [`CONTRIBUTORS.md`](CONTRIBUTORS.md) for the research team and CRediT table.
 
-## Core Principles
+## Core Rules
 
-1. **Scientific Integrity:** Never fabricate metrics, extrapolate single-run standard deviations, conceal failed runs, or leak ground-truth anomaly labels into training, checkpoint selection, or threshold calibration.
-2. **Canonical Data Preservation:** Never silently overwrite `datasets/raw/` or `datasets/processed/track1_adapted/`. Any new preprocessing protocol must write to a separate versioned directory.
-3. **Single Source of Truth:** All reported metrics, README tables, figures, and manuscript tables must derive strictly from `results/master/MASTER_RESULTS.csv` and `results/master/PER_SEED_RESULTS.csv`.
-4. **No Large Binaries or Environments in Git:** Keep virtual environments, checkpoints, raw datasets, and large score archives outside the tracked Git tree (see `.gitignore` and `docs/ARTIFACT_STORAGE_POLICY.md`).
-
-## Branch & PR Workflow
-
-1. Create a feature branch from `main` (e.g. `feat/mogtae-v2-integration` or `fix/readme-typo`).
-2. Follow British/Indian English spelling in original documentation.
-3. Run verification checks before opening a pull request:
+1. **Create a separate development branch** before making changes — never commit directly to `main`.
+2. **Never modify canonical datasets** (`datasets/raw/`, `datasets/processed/`) or overwrite verified results (`results/master/`, `results/per_model/`).
+3. **Integrate new models using adapters** implementing `BaseGADAdapter` (`src/benchmark/adapters/registry.py`).
+4. **Use external YAML configs** under `configs/models/` and `configs/experiments/` (do not hardcode hyperparameters inside core loops).
+5. **Preserve upstream licences** and document every architectural modification or variant name.
+6. **Add tests** under `tests/` and verify before opening a pull request:
    ```powershell
-   pytest tests/
-   python scripts/verification/verify_repository.py
+   python main.py verify --track all
+   python -m pytest tests/
    ```
-4. For integrating **MoGTAE-v2**, follow [`docs/TEAM_INTEGRATION_GUIDE.md`](docs/TEAM_INTEGRATION_GUIDE.md).
+7. **Keep large binaries, venvs, and secrets out of Git** (see `.gitignore`).
+8. **Future `MoGTAE-v2` integration:** Follow [`src/mogtae/README.md`](src/mogtae/README.md) and [`docs/TEAM_INTEGRATION_GUIDE.md`](docs/TEAM_INTEGRATION_GUIDE.md).

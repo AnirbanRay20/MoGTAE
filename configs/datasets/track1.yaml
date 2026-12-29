@@ -1,0 +1,11 @@
+track: Track 1
+description: "Real-world graph topologies with canonical seed=42 Ding et al. (2019) synthetic anomalies."
+injection_seed: 42
+clique_size_m: 15
+contextual_candidates_k: 50
+target_anomaly_rate: 0.05
+datasets:
+  - blogcatalog-88k
+  - email-enron
+  - epinions
+  - wiki-talk

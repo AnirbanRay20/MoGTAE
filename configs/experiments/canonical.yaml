@@ -1,0 +1,18 @@
+schema_version: 1
+name: canonical_mogtae_benchmark
+track1_datasets: [blogcatalog-88k, email-enron, epinions, wiki-talk]
+track2_datasets: [blogcatalog-5k, books, disney, reddit]
+baseline_models: [gadam, gradate, nlgad, vgod, dominant, cola, animate, anemone, done, prem]
+proposed_model: mogtae-v2 (pending integration)
+evaluation_metric_source: scripts/evaluation/evaluate_metrics.py
+label_isolation: strict_post_hoc
+skip_existing_default: true
+default_seeds:
+  blogcatalog-5k: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]
+  books: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]
+  disney: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]
+  reddit: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]
+  email-enron: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]
+  blogcatalog-88k: [1, 2, 3, 4, 5]
+  epinions: [1, 2, 3, 4, 5]
+  wiki-talk: [1]

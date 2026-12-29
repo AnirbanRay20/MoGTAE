@@ -1,0 +1,4 @@
+mode: auto
+prefer_gpu: true
+sequential_jobs: true
+low_memory_threshold_nodes: 250000

@@ -1,0 +1,4 @@
+mode: cuda
+prefer_gpu: true
+sequential_jobs: true
+require_cuda: true

@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "project": "MoGTAE",
+  "track1_protocol": "Clean-graph 14 topological features (+5 signed polarity features for Epinions) -> z-score -> Ding et al. (SDM 2019) seed=42 clique (m=15) + contextual swap (k=50) (~5% anomalies).",
+  "track2_protocol": "Extracted from GADAM/data/data.rar (.bin -> .npz). BlogCatalog_5K is PyGOD synthetic; Books, Disney, and Reddit are organic real-world anomalies.",
+  "datasets": {
+    "blogcatalog-88k": {"track": "Track 1", "nodes": 88784, "raw_edges": 4186390, "processed_edges": 2108732, "features": 14, "anomalies": 4440, "sha256": "AA0E3C11495B9E40461AB35E3DB38BFD39C49291E43F780615CD1FC6B933BC2F", "label_source": "synthetic_seed42"},
+    "email-enron":     {"track": "Track 1", "nodes": 36692, "raw_edges": 367662,  "processed_edges": 190235,  "features": 14, "anomalies": 1830, "sha256": "67903A385513FA7AEC00AC7F162585CDADF74C1F29930371C635EFC7B3C742AA", "label_source": "synthetic_seed42"},
+    "epinions":        {"track": "Track 1", "nodes": 131828,"raw_edges": 841372,  "processed_edges": 734307,  "features": 19, "anomalies": 6600, "sha256": "A17822EF0699C6D1E2D5B698BDA30E7ED1F31D0B8301B757B5417A05381F0D04", "label_source": "synthetic_seed42"},
+    "wiki-talk":       {"track": "Track 1", "nodes": 2394385,"raw_edges": 5021410,"processed_edges": 5078619, "features": 14, "anomalies": 119730,"sha256": "E924549064F0A505F0F87E64F8DC144A3D3D2471C88076BF3D402624637FDC0D", "label_source": "synthetic_seed42"},
+    "blogcatalog-5k":  {"track": "Track 2", "nodes": 5196,  "raw_edges": 345556,  "processed_edges": 345556,  "features": 8189,"anomalies": 300,  "sha256": "verify_via_track2_summary", "label_source": "pygod_synthetic"},
+    "books":           {"track": "Track 2", "nodes": 1418,  "raw_edges": 3695,    "processed_edges": 3695,    "features": 21,  "anomalies": 28,   "sha256": "verify_via_track2_summary", "label_source": "organic_real_world"},
+    "disney":          {"track": "Track 2", "nodes": 124,   "raw_edges": 335,     "processed_edges": 335,     "features": 28,  "anomalies": 6,    "sha256": "verify_via_track2_summary", "label_source": "organic_real_world"},
+    "reddit":          {"track": "Track 2", "nodes": 10984, "raw_edges": 168016,  "processed_edges": 168016,  "features": 64,  "anomalies": 366,  "sha256": "verify_via_track2_summary", "label_source": "organic_real_world"}
+  }
+}

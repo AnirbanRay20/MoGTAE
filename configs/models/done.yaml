@@ -1,0 +1,14 @@
+model_family: done
+display_name: DONE
+variant_t1: DONE (ExactDONENet)
+variant_t2: DONE (ExactDONENet)
+origin: contributions/anemone_done_prem/
+hid_dim: 64
+lr: 0.001
+wd: 0.0001
+wt_epochs: 15
+score_weights:
+  attr: 0.4
+  struct: 0.4
+  align: 0.2
+notes: "Applies clean setdiag(0) + eliminate_zeros() prior to sp.eye(n); preserves exact dual AE + exp weighting."

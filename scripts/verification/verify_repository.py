@@ -37,8 +37,8 @@ def check_master_results() -> tuple[bool, str]:
     ps = pd.read_csv(ROOT / "results/master/PER_SEED_RESULTS.csv")
     n_exec = int((mr["execution_status"] == "Completed").sum())
     n_runs = len(ps)
-    ok = (n_exec == 44 and n_runs == 290)
-    return ok, f"executed_cells={n_exec}/44, per_seed_runs={n_runs}/290"
+    ok = (n_exec == 80 and n_runs == 606)
+    return ok, f"executed_cells={n_exec}/80, per_seed_runs={n_runs}/606"
 
 
 def check_readme_links() -> list[str]:
