@@ -279,7 +279,7 @@ See [`CONTRIBUTING.md`](CONTRIBUTING.md) and [`CONTRIBUTORS.md`](CONTRIBUTORS.md
 | **Ankan Ghosh** | To be confirmed | To be added | To be added |
 | **Abir Pramanick** | Independent `ANEMONE`, `DONE`, and `PREM` contribution (`contributions/anemone_done_prem/`, commits `5f6d721` / `b306663`) | [@Abir-2005](https://github.com/Abir-2005) | To be added |
 
-**Research Supervisor / Corresponding Author:** Dr. Amrita Namtirtha, Associate Professor (`amrita.namtirth@jiscollege.ac.in`)
+**Research Supervisor / Corresponding Author:** Dr. Amrita Namtirtha, Associate Professor ([amrita.namtirth@jiscollege.ac.in](mailto:amrita.namtirth@jiscollege.ac.in))
 
 ---
 
