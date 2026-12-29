@@ -268,16 +268,19 @@ Automated tests cover model registration, label isolation, configuration validat
 
 ## 14. Contributing & Research Team
 
-See [`CONTRIBUTING.md`](CONTRIBUTING.md) and [`CONTRIBUTORS.md`](CONTRIBUTORS.md) for CRediT role tracking, branch/PR workflow, and the `MoGTAE-v2` integration contract.
+See [`CONTRIBUTING.md`](CONTRIBUTING.md) and [`CONTRIBUTORS.md`](CONTRIBUTORS.md) for detailed individual and collective contributions, the CRediT author contribution statement, branch/PR workflow, and the `MoGTAE-v2` integration contract.
 
-**Department of Computer Science and Engineering, JIS College of Engineering, Kalyani, West Bengal, India (Session 2026–2027)**
+**Department of Computer Science and Engineering, JIS College of Engineering, Kalyani, West Bengal, India**  
+**Academic Session:** 2026–2027 | **Project Team:** `T4-2026-025`
 
-| Team Member | Contribution (CRediT review pending) | GitHub | ORCID |
-|---|---|---|---|
-| **Anirban Ray** | Benchmark consolidation, Track 1/2 standardisation, scalability adapters, reproducibility pipeline, reporting | [@AnirbanRay20](https://github.com/AnirbanRay20) | To be added |
-| **Anusmita Ray Chaudhuri** | To be confirmed | To be added | To be added |
-| **Ankan Ghosh** | To be confirmed | To be added | To be added |
-| **Abir Pramanick** | Independent `ANEMONE`, `DONE`, and `PREM` contribution (`contributions/anemone_done_prem/`, commits `5f6d721` / `b306663`) | [@Abir-2005](https://github.com/Abir-2005) | To be added |
+| Team Member | Primary Role | Research Contributions | GitHub | ORCID |
+|---|---|---|---|---|
+| **Anirban Ray** | Team Lead & Benchmarking Lead | Project coordination, benchmark consolidation, Track 1/2 experimental standardisation, scalability adapters, dataset integration, reproducibility pipeline, comparative performance analysis and technical reporting. | [@AnirbanRay20](https://github.com/AnirbanRay20) | [Anirban Ray's ORCID]( Ray's]https://orcid.org/0009-0000-50)20-2653 |
+| **Anusmita Ray Chaudhuri** | Baseline Research & Evaluation | Investigation and compilation of literature-reported baseline model results from `ANIMATE` for Books, Disney and Reddit (excluding `ANEMONE`, `DONE` and `PREM`, handled by Abir), literature-based comparative analysis and baseline performance evaluation. | To be added | To be added |
+| **Ankan Ghosh** | Lead Model Developer | Primary design, development and implementation of the proposed `MoGTAE-v2` architecture (pending integration), with collaborative assistance from team members; model experimentation, refinement and methodological development. | To be added | To be added |
+| **Abir Pramanick** | Baseline Model Implementation & Evaluation | Independent implementation, execution and comparative evaluation of `ANEMONE`, `DONE` and `PREM` across Books, Disney, Reddit and extended large-scale graphs (BlogCatalog, Email-Enron, Epinions and Wiki-Talk; preserved in [`contributions/anemone_done_prem/`](contributions/anemone_done_prem/README.md), commits `5f6d721` / `b306663`). | [@Abir-2005](https://github.com/Abir-2005) | To be added |
+
+> *Literature-reported baseline results (compiled from the `ANIMATE` study for comparative context) are kept strictly distinct from independently executed experimental results under [`contributions/anemone_done_prem/`](contributions/anemone_done_prem/README.md) and standardised Track 1/2 runs under [`results/master/`](results/master/).*
 
 **Research Supervisor / Corresponding Author:** Dr. Amrita Namtirtha, Associate Professor ([amrita.namtirth@jiscollege.ac.in](mailto:amrita.namtirth@jiscollege.ac.in))
 
